@@ -2638,7 +2638,7 @@ main[data-show-myanmar="false"] .editor [lang="my"] { display: block; }
 .mock-review-option.correct { border-color: #75a88e; background: #e2f0e7; }
 .mock-review-option.incorrect { border-color: #ce8b7d; background: #fff0eb; }
 .mock-option-status { color: var(--mock-muted); font-size: .76rem; text-align: right; }
-.mock-explanation { margin: 16px 0 0; padding: 12px; border-radius: 9px; background: color-mix(in srgb, var(--mock-accent) 9%, white); line-height: 1.8; }
+.mock-explanation { margin: 16px 0 0; padding: 12px; border-radius: 9px; color: var(--ink, #202d32); background: var(--surface-muted, #f3f6f6); line-height: 1.8; }
 .mock-review-controls { margin-top: 16px; }
 .mock-exam-panel { min-width: 0; }
 .mock-exam-panel .mock-question-nav { display: block; overflow: visible; width: auto; min-width: 0; min-height: 0; }

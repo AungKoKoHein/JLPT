@@ -12,7 +12,7 @@ const server = await createServer({ configFile: false, logLevel: 'error', plugin
   configureServer(server) {
     server.middlewares.use('/__practice-check', async (_req, res) => {
       res.setHeader('Content-Type', 'text/html');
-      res.end(await server.transformIndexHtml('/__practice-check', `<html><head><meta name="viewport" content="width=device-width, initial-scale=1"></head><body><div id="root"></div><script type="module">import React from 'react';import{createRoot}from'react-dom/client';import Practice from '/src/MockExam.jsx';import{StudyAccountContext}from'/src/StudyAccount.jsx';localStorage.removeItem('jlpt:local-mock-exams:local-browser-check');import '/src/app.css';function Check(){const[readings,setReadings]=React.useState(false);window.toggleReadings=()=>setReadings(v=>!v);return React.createElement(StudyAccountContext.Provider,{value:{uid:'local-browser-check'}},React.createElement(Practice,{showReadings:readings}));}const root=createRoot(document.getElementById('root'));root.render(React.createElement(Check));window.openPracticeCheck=async()=>{const{default:Practice}=await import('/src/Practice.jsx');root.render(React.createElement(StudyAccountContext.Provider,{value:{uid:'local-browser-check'}},React.createElement(Practice)));};</script></body></html>`));
+      res.end(await server.transformIndexHtml('/__practice-check', `<html><head><meta name="viewport" content="width=device-width, initial-scale=1"></head><body><div id="root"></div><script type="module">import React from 'react';import{createRoot}from'react-dom/client';import Practice from '/src/MockExam.jsx';import{StudyAccountContext}from'/src/StudyAccount.jsx';localStorage.removeItem('jlpt:local-mock-exams:local-browser-check');import '/src/app.css';import '/src/design.css';function Check(){const[readings,setReadings]=React.useState(false);window.toggleReadings=()=>setReadings(v=>!v);return React.createElement(StudyAccountContext.Provider,{value:{uid:'local-browser-check'}},React.createElement(Practice,{showReadings:readings}));}const root=createRoot(document.getElementById('root'));root.render(React.createElement(Check));window.openPracticeCheck=async()=>{const{default:Practice}=await import('/src/Practice.jsx');root.render(React.createElement(StudyAccountContext.Provider,{value:{uid:'local-browser-check'}},React.createElement(Practice)));};</script></body></html>`));
     });
   },
 }], server: { host: '127.0.0.1', port: 0 } });
@@ -54,6 +54,17 @@ try {
     await click('Answer review');
     await until(`document.querySelector('.answer-review-dialog')?.open`);
     assert.equal(await evaluate(`document.querySelectorAll('.mock-review-nav button').length`),21);
+    for (const theme of ['dark', 'light']) {
+      const contrast = await evaluate(`(()=>{
+        document.documentElement.dataset.theme=${JSON.stringify(theme)};
+        const style=getComputedStyle(document.querySelector('.mock-explanation'));
+        const luminance=color=>color.match(/[\\d.]+/g).slice(0,3).map(Number).map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4}).reduce((sum,v,i)=>sum+v*[.2126,.7152,.0722][i],0);
+        const a=luminance(style.color),b=luminance(style.backgroundColor);
+        return (Math.max(a,b)+.05)/(Math.min(a,b)+.05);
+      })()`);
+      assert.ok(contrast>=4.5,`${theme} explanation contrast is ${contrast.toFixed(2)}:1`);
+    }
+
     await evaluate(`document.querySelector('.mock-review-nav button:nth-child(2)').click()`);
     assert.match(await evaluate(`document.querySelector('.mock-question-meta').textContent`),/Question 2 of 21/);
     await evaluate(`document.querySelector('.mock-review-heading select').value='Grammar';document.querySelector('.mock-review-heading select').dispatchEvent(new Event('change',{bubbles:true}))`);
