@@ -1,0 +1,26 @@
+.kanji-study .cards .kanji-study-item.layout-prototype { grid-column:1 / -1; }
+.kanji-study-item.layout-prototype .kanji-study-card { padding:24px; }
+.kanji-layout-prototype { display:grid; grid-template-columns:minmax(0,1fr) 224px; grid-template-rows:auto auto 1fr; gap:10px 28px; align-items:start; }
+.kanji-layout-prototype>.kanji-study-heading { grid-column:1; margin:0; }
+.kanji-layout-prototype>.kanji-study-readings { grid-column:1; }
+.kanji-layout-prototype>.kanji-examples { grid-column:1; margin-top:8px; }
+.kanji-layout-prototype>.kanji-writing { grid-column:2; grid-row:1 / span 3; }
+.kanji-layout-prototype:not(:has(>.kanji-writing)) { grid-template-columns:1fr; }
+.kanji-study-item.layout-prototype .kanji-examples { display:grid; grid-template-columns:1fr; gap:10px; }
+.kanji-study-item .kanji-examples li { min-width:0; }
+.kanji-writing { padding:12px; background:color-mix(in srgb,var(--surface,#fff) 90%,#e2e8f0); border:1px solid var(--line,#cbd5e1); border-radius:12px; }
+.kanji-card-top-tools { order:-1; display:flex; justify-content:flex-end; }
+.kanji-card-top-tools .kanji-writing { width:100%; border:0; }
+.kanji-writing-grid { display:flex; flex-wrap:wrap; gap:16px; margin:0; }
+.kanji-stroke-guide { width:220px; max-width:100%; }
+.kanji-stroke-guide h4 { font-size:24px; margin:0 0 6px; }
+.kanji-stroke-guide small { font-size:13px; font-weight:400; }
+.kanji-stroke-guide svg { display:block; width:180px; max-width:100%; background:#fff; border:1px solid #cbd5e1; border-radius:8px; }
+.kanji-stroke-controls { display:flex; align-items:center; gap:6px; margin-top:8px; }
+.kanji-stroke-controls button { min-width:40px; min-height:44px; border:1px solid var(--line,#cbd5e1); background:var(--surface,#fff); color:var(--ink,#172033); border-radius:6px; cursor:pointer; }
+.kanji-stroke-controls output { font-size:13px; }
+.kanji-writing-credit { font-size:10px; color:var(--muted,#475569); margin:10px 0 0; }
+.kanji-stroke-active { stroke-dasharray:1; animation:kanji-write .8s linear both; }
+@keyframes kanji-write { from { stroke-dashoffset:1; } to { stroke-dashoffset:0; } }
+@media(prefers-reduced-motion:reduce) { .kanji-stroke-active { animation:none; } }
+@media(max-width:700px) { .kanji-layout-prototype { grid-template-columns:1fr; } .kanji-layout-prototype>.kanji-writing { grid-column:1; grid-row:auto; width:fit-content; max-width:100%; } .kanji-study-item.layout-prototype .kanji-study-card { padding:16px; } }

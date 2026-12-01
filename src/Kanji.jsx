@@ -1,3 +1,4 @@
+import KanjiWriting from "./KanjiWriting.jsx";
 import { displayKanji, hideReadings } from "./studyText.js";
 import { kanjiExamples, kanjiExampleText, kanjiCardReadings } from "./kanjiContent.js";
 import { hasVisibleChapterContent } from "./chapterVisibility.js";
@@ -57,9 +58,9 @@ const matchesSearch = (value, query) => {
 const displayText = (text, showReadings, showKanji = true) =>
   displayKanji(showReadings ? text : hideReadings(text), showKanji);
 
-function KanjiBookEntry({ card, showReadings, showKanji, showKanjiReadings, showMyanmar }) {
+function KanjiBookEntry({ card, showReadings, showKanji, showKanjiReadings, showMyanmar, showKakikata, layoutPrototype }) {
   const readings = kanjiCardReadings(card);
-  return <div className="kanji-study-card">
+  return <div className={`kanji-study-card${layoutPrototype ? " kanji-layout-prototype" : ""}`}>
     <p className="kanji-study-heading"><strong lang="ja">{displayText(card.kanji, showReadings, showKanji)}</strong>{showMyanmar && <span lang="my"> - {card.meaning}</span>}</p>
     {showKanjiReadings && <div lang="ja" className="kanji-study-readings">
       <p>(on) - {readings.map((reading) => reading.on).filter(Boolean).join("・") || "—"}</p>
@@ -71,6 +72,7 @@ function KanjiBookEntry({ card, showReadings, showKanji, showKanjiReadings, show
         {showMyanmar && example.myanmar && <p lang="my">{example.myanmar}</p>}
       </li>)}
     </ol>
+    {showKanji && showKakikata && <KanjiWriting word={card.kanji} />}
   </div>;
 }
 
@@ -124,6 +126,7 @@ export default function Kanji({
   showReadings,
   showKanji,
   showKanjiReadings,
+  showKakikata = true,
   manageMode,
   canEdit,
   isEditor,
@@ -214,8 +217,9 @@ export default function Kanji({
   };
   const CardView = mode === "book" ? KanjiBookEntry : KanjiFlashcard;
   const renderCard = (card) => (
-      <div className={`managed-item kanji-study-item ${query.trim() ? "search-hit" : ""}`} key={card._id ?? card.id ?? card.kanji}>
-        <CardView card={card} showReadings={showReadings} showKanji={showKanji} showKanjiReadings={showKanjiReadings} showMyanmar={showMyanmar} />
+      <div className={`managed-item kanji-study-item ${showKakikata ? "card-layout-wide layout-prototype " : ""}${query.trim() ? "search-hit" : ""}`} key={card._id ?? card.id ?? card.kanji}>
+        <CardView card={card} showReadings={showReadings} showKanji={showKanji} showKanjiReadings={showKanjiReadings} showMyanmar={showMyanmar} showKakikata={showKakikata} layoutPrototype={showKakikata} />
+        {mode !== "book" && showKanji && showKakikata && <div className="kanji-card-top-tools"><KanjiWriting word={card.kanji} /></div>}
         {manageMode && isEditor && (
           <div className="item-actions">
             <button type="button" onClick={() => openEditor("kanji", "edit", card)}>Edit</button>

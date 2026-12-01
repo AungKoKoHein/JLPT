@@ -231,6 +231,20 @@ try {
   assert.deepEqual(await evaluate(`[...document.querySelectorAll('.aws-answer-letter[aria-pressed=true]')].map(b=>b.textContent)`),['D']);
   assert.equal(await evaluate(`document.querySelector('.aws-answer-letter.correct').textContent`),'A');
   assert.equal(await evaluate(`document.querySelector('.aws-answer-letter.incorrect').textContent`),'D');
+  const englishPrompt = await evaluate(`document.querySelector('.aws-prompt').textContent`);
+  const setPracticeLanguage = async language => {
+    await evaluate(`document.querySelector('.aws-practice-toolbar select').value=${JSON.stringify(language)};document.querySelector('.aws-practice-toolbar select').dispatchEvent(new Event('change',{bubbles:true}))`);
+    await until(`document.querySelector('.aws-practice-session').lang===${JSON.stringify(language)}`);
+  };
+  for (const language of ['my','ja','en']) {
+    await setPracticeLanguage(language);
+    const prompt = await evaluate(`document.querySelector('.aws-prompt').textContent`);
+    if (language === 'en') assert.equal(prompt, englishPrompt);
+    else assert.notEqual(prompt, englishPrompt, `${language} translates the question`);
+    assert.equal(await evaluate(`document.querySelector('.aws-answer-letter[aria-pressed=true]').textContent`),'D','Language changes preserve selected answers');
+    assert.equal(await evaluate(`document.querySelector('.aws-answer-letter.correct').textContent`),'A','Language changes preserve grading');
+    assert.equal(await evaluate(`localStorage.getItem('aws-exercise-language')`),language,'Practice and exercises share the saved language');
+  }
   assert.equal(await evaluate(`document.querySelector('.aws-answer-feedback, .aws-key-source')`),null);
   assert.equal(await evaluate(`document.body.textContent.includes('Your answer:') || document.body.textContent.includes('Answer key: supplied solution notes.')`),false);
   await click('A');
@@ -251,6 +265,11 @@ try {
   await click('B');
   assert.deepEqual(await evaluate(`[...document.querySelectorAll('.aws-answer-letter.correct')].map(b=>b.textContent)`),['A','B']);
   assert.equal(await evaluate(`document.querySelector('.aws-answer-panel fieldset').disabled`),true);
+  for (const language of ['my','ja','en']) {
+    await setPracticeLanguage(language);
+    assert.deepEqual(await evaluate(`[...document.querySelectorAll('.aws-answer-letter[aria-pressed=true]')].map(b=>b.textContent)`),['A','B']);
+    assert.equal(await evaluate(`document.querySelector('.aws-explanation p').lang`),language);
+  }
   await click('Results (2/684)');
   assert.ok(await evaluate(`document.querySelector('.aws-results').textContent.includes('Correct: 1 / 2 graded') && document.querySelector('.aws-results').textContent.includes('0 ungraded')`));
   await click('Back to questions');
@@ -260,16 +279,32 @@ try {
   assert.equal(await evaluate(`document.querySelector('.aws-answer-panel fieldset').disabled`),false);
   await click('F');
   assert.equal(await evaluate(`document.querySelector('.aws-answer-panel fieldset').disabled`),true);
+  for (const language of ['my','ja','en']) {
+    await setPracticeLanguage(language);
+    assert.equal(await evaluate(`document.querySelector('.aws-source-body').lang`),language,'Question 679 has translated text');
+    assert.deepEqual(await evaluate(`[...document.querySelectorAll('.aws-answer-letter[aria-pressed=true]')].map(b=>b.textContent)`),['A','B','F']);
+  }
   await jump(477);
   await until(`[...document.querySelectorAll('.aws-policy-image')].every(i=>i.complete&&i.naturalWidth>0)`);
   assert.equal(await evaluate(`document.querySelectorAll('.aws-policy-image').length`),5);
   for(const width of [1440,768,393,360]){
     await cdp('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:width<600});
+    for (const language of ['my','ja','en']) {
+      await setPracticeLanguage(language);
+      assert.equal(await evaluate(`document.querySelector('.aws-source-body').lang`),language,'Policy-image question has translated text');
+      assert.equal(await evaluate(`document.querySelectorAll('.aws-policy-image').length`),5,'Language changes preserve all policy images');
+      assert.ok(await evaluate(`document.documentElement.scrollWidth<=innerWidth`),`${language} practice fits ${width}px`);
+    }
     assert.ok(await evaluate(`document.querySelector('.study-session-content').scrollWidth<=innerWidth`),`No overflow at ${width}px`);
     if(width===1440) assert.ok(await evaluate(`document.querySelector('.aws-answer-panel').getBoundingClientRect().left>document.querySelector('.aws-source-card').getBoundingClientRect().right`),'Side-by-side on desktop');
     await cdp('Page.captureScreenshot',{format:'png'}).then(({data})=>fs.writeFileSync(path.resolve(`.tmp-python/aws-full-${width}.png`),Buffer.from(data,'base64')));
   }
-  await jump(684);await click('Finish');
+  await jump(684);
+  for (const language of ['my','ja','en']) {
+    await setPracticeLanguage(language);
+    assert.equal(await evaluate(`document.querySelector('.aws-source-body').lang`),language,'Last question has translated text');
+  }
+  await click('Finish');
   assert.ok(await evaluate(`document.querySelector('.aws-results').textContent.includes('3 / 684 submitted')`));
   await click('Start over');
   assert.equal(await evaluate(`document.querySelector('#aws-question-heading').textContent`),'Question #1');

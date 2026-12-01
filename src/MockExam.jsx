@@ -12,8 +12,9 @@ import { problemInstruction, scrollToQuestion, starLayout } from "./questionPres
 
 import { examRecordPath, localExamRecords, saveExamRecord } from "./mockExamStore.js";
 import { StudyAccountContext } from "./StudyAccount.jsx";
-import MockExamHistory, { SkillScores } from "./MockExamHistory.jsx";
+import MockExamHistory from "./MockExamHistory.jsx";
 import { scoreExam } from "./mockExamRecords.js";
+import AnswerReviewDialog from "./AnswerReviewDialog.jsx";
 import MockScoreReport from './MockScoreReport.jsx';
 import useN3FlaggedQuestions from "./useN3FlaggedQuestions.jsx";
 import { flaggedCollections } from "./n3FlaggedQuestions.js";
@@ -63,6 +64,9 @@ export default function MockExam() {
   const [secondsLeft, setSecondsLeft] = useState(36 * 60);
   const [paused, setPaused] = useState(false);
   const [hideTimer, setHideTimer] = useState(false);
+  const reviewButton = useRef(null);
+  const [reviewOpen, setReviewOpen] = useState(false);
+  useEffect(() => { if (mode !== "results") setReviewOpen(false); }, [mode]);
   const [reviewSection, setReviewSection] = useState("All");
   const [reviewIndex, setReviewIndex] = useState(0);
   const [confirmation, setConfirmation] = useState(null);
@@ -169,15 +173,13 @@ export default function MockExam() {
     const item = reviewQuestion || examQuestions[0];
     return (
       <StudySessionView label="Mock exam" onQuit={() => setMode("intro")}><article className="mock-exam-panel mock-results">
+        <div className="mock-results-tools"><button type="button" ref={reviewButton} className="secondary-button" aria-haspopup="dialog" onClick={() => setReviewOpen(true)}>Answer review</button></div>
         <MockScoreReport title={activeExam.title} completedAt={attempt.current?.record?.completedAt} questions={examQuestions} answers={answers} />
-        <section aria-label="Current exam strengths and weaknesses">
-          <h3>Current exam strengths and weaknesses</h3>
-          <SkillScores scores={scoreExam(examQuestions, answers)} />
-        </section>
-        <p role="status">{recordStatus}</p>
+        {recordError && <p role="alert">{recordStatus}</p>}
         {recordError && <button type="button" className="secondary-button" onClick={saveRecord}>Retry saving record</button>}
+        {reviewOpen && <AnswerReviewDialog returnFocusRef={reviewButton} onClose={() => setReviewOpen(false)}>
         <div className="mock-review-heading">
-          <div><h3>Answer review</h3></div>
+          <p>Review your answers and explanations.</p>
           <label>Section <select value={reviewSection} onChange={(event) => { setReviewSection(event.target.value); setReviewIndex(0); }}><option>All</option>{sections.map((section) => <option key={section}>{section}</option>)}</select></label>
         </div>
         <div className="mock-review-layout">
@@ -186,7 +188,7 @@ export default function MockExam() {
               {entry.index + 1}<span className={answers[entry.id] === entry.answer ? "review-correct" : "review-incorrect"} aria-label={answers[entry.id] === entry.answer ? "Correct" : "Incorrect or unanswered"}>{answers[entry.id] === entry.answer ? "✓" : "×"}</span>
             </button>)}
           </nav>
-          <section className="mock-question-card">
+          {reviewQuestion ? <section className="mock-question-card">
             <div className="mock-question-meta"><span>{item.section}</span><span>{display(item.type)}</span><strong>Question {reviewQuestion.index + 1} of {examQuestions.length}</strong></div>
             {problemInstruction(item) && <p className="mock-problem-instruction" lang="ja">{display(problemInstruction(item))}</p>}
             {item.passage && <div className="mock-reading-passage" lang="ja">{display(item.passage)}</div>}
@@ -199,8 +201,9 @@ export default function MockExam() {
             })}</div>
             <p className="mock-explanation" lang="my"><strong>ရှင်းလင်းချက် — </strong>{display(item.explanation)}</p>
             <div className="mock-review-controls"><button type="button" className="secondary-button" disabled={reviewIndex === 0} onClick={() => setReviewIndex((index) => index - 1)}>← Previous</button><span>{reviewIndex + 1} / {reviewQuestions.length}</span><button type="button" className="secondary-button" disabled={reviewIndex === reviewQuestions.length - 1} onClick={() => setReviewIndex((index) => index + 1)}>Next →</button></div>
-          </section>
+          </section> : <p>No questions in this section.</p>}
         </div>
+        </AnswerReviewDialog>}
         <div className="mock-exam-actions"><button type="button" className="primary-button" onClick={() => startExam(activeExam)}>Try again</button><button type="button" className="secondary-button" onClick={() => { setMode("intro"); setActiveExam(null); }}>Choose another test</button></div>
       </article></StudySessionView>
     );

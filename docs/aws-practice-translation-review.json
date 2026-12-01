@@ -1,0 +1,47 @@
+{
+  "providers": [
+    "Google Translate",
+    "Microsoft Translator (temporary anonymous guest session)"
+  ],
+  "qualityScope": "Machine translation with automated checks, terminology corrections, and sample review. This is not a complete human linguistic review.",
+  "sampleReview": {
+    "questionNumbers": [
+      1,
+      4,
+      18,
+      20,
+      40,
+      66,
+      71,
+      125,
+      127,
+      157,
+      232,
+      258,
+      279,
+      315,
+      390,
+      400,
+      410,
+      416,
+      420,
+      430,
+      477,
+      622,
+      651,
+      679,
+      684
+    ],
+    "scope": "Prompts and selected choices/explanations, including private connectivity, retention, multi-answer instructions, storage, quantities, stateless processing, and idempotency.",
+    "corrections": "Source-controlled terminology normalizations and explicit translation overrides are applied by the generator review pass."
+  },
+  "sourceFingerprint": "849ea19f6482dc21e12b904c49154f5daf24163711e5b60d5229d357fc989b43",
+  "questionCount": 684,
+  "translated": {
+    "my": 684,
+    "ja": 684
+  },
+  "missing": [],
+  "issues": [],
+  "complete": true
+}

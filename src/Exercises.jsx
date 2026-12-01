@@ -105,7 +105,7 @@ export default function Exercises({
                         <strong>Answer:</strong> {display(item.answer)}
                       </p>
                       {showMyanmar && item.answerMyanmar && (
-                        <p className="exercise-answer-translation" lang="my">
+                        <p className="exercise-answer-translation" lang="my" style={{ whiteSpace: "pre-line" }}>
                           <strong>အဖြေ:</strong> {item.answerMyanmar}
                         </p>
                       )}

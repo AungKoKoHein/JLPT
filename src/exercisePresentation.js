@@ -1,3 +1,4 @@
+import { cleanGrammarGuide } from "./studyExerciseExplanations.js";
 const normalized = value => String(value || '').normalize('NFKC').replace(/\s+/g, ' ').trim();
 
 export function presentExercise(item) {
@@ -16,7 +17,7 @@ export function presentExercise(item) {
     question = `「${grammar[2]}」 — 「${grammar[1]}」`;
     japaneseGuide = '指定した文法パターンを使って文を作ってください。';
   }
-  const myanmar = String(item.questionMyanmar || '').trim();
+  const myanmar = cleanGrammarGuide(item.questionMyanmar);
   // Keep actual sentence translations and question-specific grammar prompts in place.
   const isMyanmarGuide = !/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}「」]/u.test(myanmar)
     && /(?:ရွေး|ရေး|ဖြည့်|ဖတ်|ဖြေဆို|တွဲဖက်).*(?:ပါ[။.]?)$/u.test(myanmar);

@@ -83,7 +83,7 @@ export default function AwsApp() {
       revealLesson(id);
     });
   }
-  if (active) return <StudySessionView label="Practice" onQuit={() => setActive(false)}><AwsPracticeSession /></StudySessionView>;
+  if (active) return <StudySessionView label="Practice" onQuit={() => setActive(false)}><AwsPracticeSession language={exerciseLanguage} onLanguageChange={setExerciseLanguage} /></StudySessionView>;
 
   return <main className="study-dashboard aws-study-dashboard" data-show-sidebar={showSidebar}>
     <header className="study-page-header"><div className="study-page-heading">

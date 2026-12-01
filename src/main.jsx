@@ -1,3 +1,4 @@
+import { explainStudyExercises } from "./studyExerciseExplanations.js";
 import { displayKanji, hideReadings } from "./studyText.js";
 import { vocabularyText } from './vocabularyText.js';
 import useShuffledCards from "./useShuffledCards.js";
@@ -584,6 +585,10 @@ function App({ level }) {
   const [showKanji, setShowKanji] = useState(true);
   const [showReadings, setShowReadings] = useState(false);
   const [showKanjiReadings, setShowKanjiReadings] = useState(true);
+  const [showKakikata, setShowKakikata] = useState(() => {
+    try { return localStorage.getItem('jlpt-show-kakikata') !== 'false'; } catch { return true; }
+  });
+  useEffect(() => { try { localStorage.setItem('jlpt-show-kakikata', String(showKakikata)); } catch {} }, [showKakikata]);
   const [showJapanese, setShowJapanese] = useState(() => {
     try {
       return localStorage.getItem("jlpt-show-japanese") !== "false";
@@ -738,11 +743,11 @@ function App({ level }) {
     [content, vocabularyChapters, grammarSubchapters],
   );
 
-  const allExercises = useMemo(() => resolveExercises(
+  const allExercises = useMemo(() => explainStudyExercises(resolveExercises(
     level === "n2" ? [...n2KanjiLessonExercises(content.baselineKanjiChapters), ...content.baselineExercises] : content.baselineExercises,
     content,
     chapterOptions.flatMap((chapter) => chapter.subchapters ?? []),
-  ), [content, chapterOptions, level]);
+  ), level === "n3" ? allVocabularyCards.filter(card => card.studyTab === "Grammar") : [], resolveKanjiCards(content), allVocabularyCards), [content, chapterOptions, level, allVocabularyCards]);
   const userChapters = useMemo(() => chapterOptions
     .filter((chapter) => chapter.studyTab === studyTab)
     .filter((chapter) => hasVisibleChapterContent(chapter, allVocabularyCards, allExercises))
@@ -1357,6 +1362,7 @@ function App({ level }) {
               showMyanmar={showMyanmar}
               showReadings={showReadings} showKanji={showKanji}
               showKanjiReadings={showKanjiReadings}
+              showKakikata={showKakikata}
               manageMode={manageMode && cloud.isEditor}
               canEdit={cloud.canEdit}
               isEditor={cloud.isEditor}
@@ -1500,6 +1506,9 @@ function App({ level }) {
                 Example sentences <span>{showBookExamples ? "Shown" : "Hidden"}</span>
               </button>
             )}
+            {studyTab === "Kanji" && <button type="button" aria-pressed={showKakikata} onClick={() => setShowKakikata(value => !value)}>
+              Kakikata <span>{showKakikata ? "ON" : "OFF"}</span>
+            </button>}
             {studyTab === "Kanji" && (
               <button
                 type="button"

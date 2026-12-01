@@ -149,3 +149,18 @@
   .mock-exam-lobby .exam-history-top-actions { display:flex; flex-wrap:wrap; gap:8px; }
   .mock-exam-lobby .exam-history-top-actions button { flex:1; min-height:44px; }
 }
+
+.mock-results-tools { display:flex; justify-content:flex-end; margin:0 0 12px; }
+.answer-review-dialog { box-sizing:border-box; width:min(1100px,calc(100vw - 32px)); max-height:calc(100dvh - 32px); margin:auto; padding:20px; border:1px solid var(--line); border-radius:16px; background:var(--surface); color:var(--ink); overflow:auto; overscroll-behavior:contain; }
+.answer-review-dialog::backdrop { background:#10262e99; }
+.answer-review-dialog-header { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+.answer-review-dialog-header h2 { margin:0; }
+.answer-review-dialog .mock-review-heading { flex-wrap:wrap; }
+.answer-review-dialog .mock-review-layout { min-width:0; }
+.answer-review-dialog .mock-question-card { min-width:0; overflow-wrap:anywhere; }
+@media(max-width:600px) {
+  .answer-review-dialog { width:calc(100vw - 16px); max-height:calc(100dvh - 16px); padding:12px; }
+  .answer-review-dialog .mock-review-layout { grid-template-columns:minmax(0,1fr); }
+  .answer-review-dialog .mock-review-nav { grid-template-columns:repeat(8,minmax(0,1fr)); max-height:160px; }
+}
+@media print { .mock-results-tools,.answer-review-dialog { display:none !important; } }

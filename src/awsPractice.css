@@ -1,4 +1,8 @@
 .aws-practice-session { max-width: 1440px; margin: 0 auto; }
+.aws-practice-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-bottom: 20px; }
+.aws-practice-toolbar .reading-note { margin: 0; }
+.aws-practice-toolbar select { min-height: 44px; }
+.aws-practice-session[lang="my"] .aws-source-body { line-height: 2; }
 .aws-practice-layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 24px; align-items: start; }
 .aws-practice-layout > .aws-answer-panel { margin-top: 0; position: sticky; top: 16px; }
 .aws-session-heading { display: flex; justify-content: space-between; gap: 24px; align-items: center; margin-bottom: 24px; }

@@ -2,6 +2,90 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { awsQuestions, awsPracticeTitle, toggleAwsAnswer, awsAnswerStatus } from '../src/awsPractice.js';
+import { awsPracticeLanguages, awsPracticeLabels, hasAwsPracticeTranslation, localizeAwsQuestion } from '../src/awsPracticeLanguage.js';
+import translationGlossary from '../src/awsPracticeTranslationGlossary.json' with { type: 'json' };
+
+test('practice languages preserve question identities, answer order, and grading', () => {
+  assert.deepEqual(awsPracticeLanguages, ['my', 'en', 'ja']);
+  for (const labels of Object.values(awsPracticeLabels)) {
+    for (const language of awsPracticeLanguages) assert.ok(labels[language]?.trim());
+  }
+  for (const question of awsQuestions) {
+    for (const language of awsPracticeLanguages) {
+      const localized = localizeAwsQuestion(question, language);
+      assert.equal(localized.id, question.id);
+      assert.equal(localized.choices.length, question.choices.length);
+      assert.equal(localized.prompt.length, question.prompt.length);
+      assert.deepEqual(localized.answers, question.answers);
+      assert.equal(localized.promptImages, question.promptImages);
+      assert.equal(localized.choiceImages, question.choiceImages);
+      assert.equal(awsAnswerStatus(localized, question.answers, true), 'Correct');
+    }
+    assert.equal(localizeAwsQuestion(question, 'en'), question);
+  }
+});
+
+test('all 684 practice questions have complete Myanmar and Japanese text', () => {
+  const bank = JSON.parse(fs.readFileSync(new URL('../src/awsPracticeTranslations.json', import.meta.url), 'utf8'));
+  assert.equal(Object.keys(bank).length, 684);
+  const numbers = value => value.normalize('NFKC').match(/(?<!\w)\d+(?:[.,:/-]\d+)*/g) || [];
+  const ordinary = new Set(['MOST', 'LEAST', 'NOT', 'COST', 'EFFECTIVE', 'LOWEST', 'BEST', 'HIGHEST', 'MINIMUM', 'MAXIMUM', 'ONLY', 'ALL', 'ANY', 'AND', 'OR', 'THE', 'NO', 'NEW', 'EXCEPT', 'SMALLEST', 'NONE', 'FEWEST', 'CRITICAL']);
+  const timeUnits = [
+    [/\b\d+(?:\.\d+)?\s+seconds?\b/i, { my: /စက္ကန့်|စက္ကန့်|seconds?/i, ja: /秒|seconds?/i }],
+    [/\b\d+(?:\.\d+)?\s+minutes?\b/i, { my: /မိနစ်|minutes?/i, ja: /分|minutes?/i }],
+    [/\b\d+(?:\.\d+)?\s+hours?\b/i, { my: /နာရီ|hours?/i, ja: /時間|時|hours?/i }],
+    [/\b\d+(?:\.\d+)?\s+days?\b/i, { my: /ရက်|နေ့|days?/i, ja: /日|days?/i }],
+    [/\b\d+(?:\.\d+)?\s+weeks?\b/i, { my: /ပတ်|weeks?/i, ja: /週|weeks?/i }],
+    [/\b\d+(?:\.\d+)?\s+months?\b/i, { my: /လ|months?/i, ja: /月|months?/i }],
+    [/\b\d+(?:\.\d+)?\s+years?\b/i, { my: /နှစ်|years?/i, ja: /年|years?/i }],
+  ];
+  for (const question of awsQuestions) {
+    assert.deepEqual(Object.keys(bank[question.id]).sort(), ['ja', 'my']);
+    for (const language of ['my', 'ja']) {
+      const context = `${question.id} ${language}`;
+      assert.ok(hasAwsPracticeTranslation(question, language), context);
+      const localized = localizeAwsQuestion(question, language);
+      assert.match(localized.prompt.join(' '), language === 'my' ? /[\u1000-\u109f]/ : /[\u3040-\u30ff\u4e00-\u9fff]/, context);
+      if (question.selectCount > 1) {
+        const instructions = localized.prompt.join(' ').slice(-180);
+        const countPattern = language === 'ja'
+          ? question.selectCount === 2 ? /2|２|二/ : /3|３|三/
+          : question.selectCount === 2 ? /နှစ်|၂|2/ : /သုံး|၃|3/;
+        assert.match(instructions, countPattern, `${context} multiple-answer instruction`);
+      }
+      const originalFields = [...question.prompt, ...question.choices, question.explanation || '', question.sourceIssue || ''];
+      const translatedFields = [...localized.prompt, ...localized.choices, localized.explanation, localized.sourceIssue];
+      assert.equal(translatedFields.length, originalFields.length, context);
+      originalFields.forEach((source, index) => {
+        const target = translatedFields[index];
+        assert.equal(typeof target, 'string', `${context} field ${index}`);
+        assert.equal(Boolean(target.trim()), Boolean(source.trim()), `${context} field ${index} empty text`);
+        assert.doesNotMatch(target, /ZX(?:Q\d+QXZ|F\d+FXZ)|\ufffd/, `${context} unresolved translation token`);
+        const remaining = numbers(target);
+        for (const number of numbers(source)) {
+          const position = remaining.indexOf(number);
+          assert.ok(position >= 0, `${context} field ${index} missing numeric value ${number}`);
+          remaining.splice(position, 1);
+        }
+        for (const [sourceUnit, translatedUnit] of timeUnits) {
+          if (sourceUnit.test(source)) assert.match(target, translatedUnit[language], `${context} field ${index} missing time unit ${sourceUnit}`);
+        }
+        for (const acronym of source.match(/\b[A-Z][A-Z0-9]*(?:[-_][A-Z0-9]+)*\b/g) || []) {
+          if (acronym.length === 1) continue;
+          if (!ordinary.has(acronym)) assert.ok(target.includes(acronym), `${context} field ${index} missing ${acronym}`);
+        }
+        for (const service of [...translationGlossary.serviceNames, ...(language === 'my' ? translationGlossary.myanmarTerms : [])]) {
+          if (source.includes(service)) assert.ok(target.includes(service), `${context} field ${index} missing ${service}`);
+        }
+        if (language === 'my') {
+          for (const correction of translationGlossary.myanmarCorrections) {
+            if (source.toLowerCase().includes(correction.source) && !(correction.unlessSource && source.toLowerCase().includes(correction.unlessSource))) assert.ok(!target.includes(correction.from), `${context} incorrect technical meaning: ${correction.source}`);
+          }
+        }
+      });
+    }
+  }
+});
 
 test('AWS PDF import includes all 684 numbered questions, choices, and policy images', () => {
   assert.equal(awsPracticeTitle, 'AWS Certified Solutions Architect Associate SAA-C03 (1).pdf');
