@@ -566,13 +566,13 @@ function App({ level }) {
     setTab("vocabulary");
     setEditor(null);
     setDeleteType(null);
-    setShowReadings(false);
+    setShowReadings(level === "n3" && studyTab === "Vocab");
     setShowKanji(true);
     setShowKanjiReadings(studyTab === "Kanji");
     if (studyTab === "Grammar") setGrammarMode("card");
     if (studyTab === "Vocab") setVocabMode("book");
     if (studyTab === "Kanji") setKanjiMode("book");
-  }, [studyTab]);
+  }, [studyTab, level]);
   const [chapterQuery, setChapterQuery] = useState("");
   const [vocabQuery, setVocabQuery] = useState("");
   const [active, setActive] = useState("");
@@ -583,7 +583,7 @@ function App({ level }) {
   const bookMode = (studyTab === "Kanji" ? kanjiMode : studyTab === "Grammar" ? grammarMode : vocabMode) === "book";
   const setStudyMode = studyTab === "Kanji" ? setKanjiMode : studyTab === "Grammar" ? setGrammarMode : setVocabMode;
   const [showKanji, setShowKanji] = useState(true);
-  const [showReadings, setShowReadings] = useState(false);
+  const [showReadings, setShowReadings] = useState(() => level === "n3" && studyTab === "Vocab");
   const [showKanjiReadings, setShowKanjiReadings] = useState(true);
   const [showKakikata, setShowKakikata] = useState(() => {
     try { return localStorage.getItem('jlpt-show-kakikata') !== 'false'; } catch { return true; }
