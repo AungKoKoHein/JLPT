@@ -197,6 +197,7 @@ try {
   await until(`${grammarScope}.value===''&&${grammarScope}.options.length===2`);
   await tabClick('Vocab');
   await until(`location.pathname==='/n3/vocab'`);
+  assert.ok(await evaluate(`[...document.querySelectorAll('[role=tabpanel]:not([hidden]) .chapter-group-block')].every(group=>[...group.querySelectorAll('.chapter-compact-number')].every((number,index)=>number.textContent===String(index+1)))`),'Vocabulary chapter labels restart at 1 in each section without decimal prefixes');
   await evaluate(`[...document.querySelectorAll('[role=tabpanel]:not([hidden]) .tools button')].find(button=>button.textContent.trim()==='Exercises').click()`);
   const vocabScope=`document.querySelector('[role=tabpanel]:not([hidden]) .exercise-scope select')`;
   const vocabRows=`document.querySelectorAll('[role=tabpanel]:not([hidden]) [data-exercise-id]')`;

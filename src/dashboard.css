@@ -133,7 +133,7 @@ body:has(.study-dashboard) { background:#f1f5f7; }
 .study-dashboard aside button.sidebar-toggle[aria-expanded="false"] { color:var(--accent); background:var(--accent-soft); }
 .study-dashboard aside button.sidebar-toggle[aria-expanded="false"] .sidebar-content-lines { opacity:.4; }
 @media(min-width:761px) {
-  .study-dashboard[data-show-sidebar="false"] .layout { grid-template-columns:64px minmax(0,1fr); }
+  .study-dashboard[data-show-sidebar="false"] .layout { grid-template-columns:80px minmax(0,1fr); }
   .study-dashboard[data-show-sidebar="false"] .layout>aside { padding:8px; border-radius:13px; }
   .study-dashboard[data-show-sidebar="false"] .sidebar-heading { padding:0; margin:0; border:0; justify-content:center; }
   .study-dashboard[data-show-sidebar="false"] .sidebar-heading .count { display:none; }
@@ -277,6 +277,14 @@ body:has(.study-dashboard) { background:#f1f5f7; }
 }
 
 /* Collapsing keeps a useful chapter-number rail instead of an empty gutter. */
+.study-dashboard .chapter-section-divider { display:none; }
+.study-dashboard[data-show-sidebar="false"] .vocabulary-chapter-sections .chapter-section-divider {
+  display:block; margin:0 0 6px; padding:3px 0; color:var(--muted);
+  font-size:11px; font-weight:700; line-height:1.5; text-align:center; white-space:nowrap;
+}
+.study-dashboard[data-show-sidebar="false"] .vocabulary-chapter-sections .chapter-group-block + .chapter-group-block {
+  margin-top:12px; padding-top:8px; border-top:1px solid var(--line);
+}
 .study-dashboard[data-show-sidebar="false"] .layout>aside { height:auto; max-height:var(--chapter-sidebar-height,calc(100dvh - 32px)); }
 .study-dashboard[data-show-sidebar="false"] .layout>aside>.chapter-group { display:block; flex:0 1 auto; margin-top:8px; padding:2px 0; overflow-y:auto; scrollbar-gutter:auto; }
 .study-dashboard[data-show-sidebar="false"] .chapter-group-block { margin:0 0 8px; padding:0; border:0; }
@@ -294,4 +302,9 @@ body:has(.study-dashboard) { background:#f1f5f7; }
   .study-dashboard[data-show-sidebar="false"] .chapter-group-block,
   .study-dashboard[data-show-sidebar="false"] .chapter-group-cards { display:contents; }
   .study-dashboard[data-show-sidebar="false"] .layout>aside .chapter-group-cards>button { flex:0 0 40px; width:40px; }
+  .study-dashboard[data-show-sidebar="false"] .vocabulary-chapter-sections .chapter-section-divider {
+    display:flex; flex:0 0 auto; align-items:center; justify-content:center;
+    align-self:stretch; margin:0 3px; padding:0 8px;
+    border-left:1px solid var(--line); color:var(--accent); white-space:nowrap;
+  }
 }

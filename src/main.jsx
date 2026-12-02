@@ -771,9 +771,12 @@ function App({ level }) {
         : userChapters,
     [chapterQuery, userChapters],
   );
-  const chapterGroups = useMemo(() => groupChapters(userChapters, (content.groups || []).filter((group) => group.studyTab === studyTab))
+  const allChapterGroups = useMemo(() => groupChapters(userChapters, (content.groups || []).filter((group) => group.studyTab === studyTab)), [userChapters, content.groups, studyTab]);
+  const chapterDisplayNumbers = useMemo(() => new Map(allChapterGroups.flatMap(group => group.chapters.map((chapter, index) => [chapter.id, index + 1]))), [allChapterGroups]);
+  const displayChapterNumber = chapter => studyTab === "Vocab" ? chapterDisplayNumbers.get(chapter.id) ?? chapter.number : chapter.number;
+  const chapterGroups = useMemo(() => allChapterGroups
     .map((group) => ({ ...group, chapters: group.chapters.filter((chapter) => filteredChapters.some((item) => item.id === chapter.id)) }))
-    .filter((group) => !chapterQuery.trim() || group.chapters.length), [userChapters, content.groups, studyTab, filteredChapters, chapterQuery]);
+    .filter((group) => !chapterQuery.trim() || group.chapters.length), [allChapterGroups, filteredChapters, chapterQuery]);
   const selected =
     userChapters.find((c) => c.id === active) ?? filteredChapters[0] ?? userChapters[0];
   const vocabResults = useMemo(() => {
@@ -1111,10 +1114,13 @@ function App({ level }) {
               <p className="count">Total {filteredChapters.length} chapters</p>
               <SidebarToggle expanded={showSidebar} onToggle={() => setShowSidebar(value => !value)} controls="study-chapter-list" />
             </div>
-            <div className="chapter-group" id="study-chapter-list">
+            <div className={`chapter-group${studyTab === "Vocab" ? " vocabulary-chapter-sections" : ""}`} id="study-chapter-list">
               {chapterGroups.length ? (
                 chapterGroups.map((group) => (
                   <div className="chapter-group-block" key={group.id}>
+                    {studyTab === "Vocab" && allChapterGroups.length > 1 && <p className="chapter-section-divider" title={group.label}>
+                      Part {allChapterGroups.findIndex(section => section.id === group.id) + 1}
+                    </p>}
                     <p className="chapter-group-label">
                       <span className="chapter-group-title">{chapterTitle(group.label, false, showReadings, true, showKanji)}</span>
                       <span className="chapter-group-range">{displayKanji(showReadings ? group.range : hideReadings(group.range), showKanji)}</span>
@@ -1124,7 +1130,7 @@ function App({ level }) {
                       <button
                         className={chapter.id === selected?.id ? "active" : ""}
                         title={localizedChapterTitle(chapter, showMyanmar, showReadings, showJapanese, showKanji)}
-                        aria-label={`Chapter ${chapter.number}: ${localizedChapterTitle(chapter, showMyanmar, showReadings, showJapanese, showKanji)}`}
+                        aria-label={`Chapter ${displayChapterNumber(chapter)}: ${localizedChapterTitle(chapter, showMyanmar, showReadings, showJapanese, showKanji)}`}
                         aria-current={chapter.id === selected?.id ? "true" : undefined}
                         onClick={() => {
                           setActive(chapter.id);
@@ -1133,8 +1139,8 @@ function App({ level }) {
                         }}
                         key={chapter.id}
                       >
-                        <span className="chapter-compact-number" aria-hidden="true">{chapter.number || filteredChapters.findIndex(item => item.id === chapter.id) + 1}</span>
-                        <span className="chapter-full-label">Chapter {chapter.number}</span>
+                        <span className="chapter-compact-number" aria-hidden="true">{displayChapterNumber(chapter) || filteredChapters.findIndex(item => item.id === chapter.id) + 1}</span>
+                        <span className="chapter-full-label">Chapter {displayChapterNumber(chapter)}</span>
                         <strong>{localizedChapterTitle(chapter, showMyanmar, showReadings, showJapanese, showKanji)}</strong>
                       </button>
                     ))}
@@ -1167,7 +1173,7 @@ function App({ level }) {
                 <p className="eyebrow">
                   {isGlobalSearch
                     ? `${studyLabel} search`
-                    : `Chapter ${selected.number}`}
+                    : `Chapter ${displayChapterNumber(selected)}`}
                 </p>
                 <h2>
                   {isGlobalSearch
@@ -1234,7 +1240,7 @@ function App({ level }) {
                       aria-label="Dedicated exercises"
                     >
                       {!exerciseSection.isSubchapter && <p className="eyebrow">
-                        Chapter {exerciseSection.chapter.number}
+                        Chapter {displayChapterNumber(exerciseSection.chapter)}
                       </p>}
                       <h2 lang="ja">
                         {localizedChapterTitle(exerciseSection.chapter, showMyanmar, showReadings, showJapanese, showKanji)}
@@ -1342,7 +1348,7 @@ function App({ level }) {
                     Show Exercises For
                     <select value={activeChapterExerciseScope} onChange={event => setChapterExerciseScope(event.target.value)}>
                       <option value={ALL_CHAPTERS_SCOPE}>All Chapters - All Exercises</option>
-                      <option value="">Chapter {selected.number} - All Exercises</option>
+                      <option value="">Chapter {displayChapterNumber(selected)} - All Exercises</option>
                       {chapterExerciseSubchapters.map(section => <option key={section.id} value={section.id}>Sub Chapter {section.number}: {section.title}</option>)}
                     </select>
                   </label>}
