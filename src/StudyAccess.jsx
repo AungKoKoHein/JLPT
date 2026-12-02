@@ -49,6 +49,8 @@ export function PracticeUserManager() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [message, setMessage] = useState("");
+  const [viewerQuery, setViewerQuery] = useState("");
+  const [viewerStatus, setViewerStatus] = useState("all");
 
   useEffect(()=> {
     if(!open) return;
@@ -63,6 +65,10 @@ export function PracticeUserManager() {
   useEffect(() => onValue(ref(database, "practiceUsers"), (snapshot) => setUsers(snapshot.val() || {}), (reason) => setError(explainAuthError(reason))), []);
 
   const sortedUsers = useMemo(() => Object.entries(users).map(([uid, user]) => ({ uid, ...user })).sort((a, b) => (a.username || a.email || "").localeCompare(b.username || b.email || "")), [users]);
+  const activeUsers = sortedUsers.filter(user => user.active).length;
+  const visibleUsers = sortedUsers.filter(user =>
+    `${user.username || user.email || ''} ${user.displayName || ''}`.toLocaleLowerCase().includes(viewerQuery.trim().toLocaleLowerCase())
+    && (viewerStatus === 'all' || Boolean(user.active) === (viewerStatus === 'active')));
 
   const addUser = async (event) => {
     event.preventDefault();
@@ -126,9 +132,21 @@ export function PracticeUserManager() {
   return (
     <><button ref={launcher} type="button" className="viewer-manager-launcher" aria-haspopup="dialog" onClick={()=>setOpen(true)}>Manage viewer accounts</button>
       {open && createPortal(<dialog ref={modal} className="viewer-manager-modal" aria-labelledby="viewer-manager-title" onCancel={event=>{event.preventDefault();closeManager();}}>
-      <div className="viewer-manager-heading"><h2 id="viewer-manager-title">Viewer accounts</h2><button type="button" disabled={busy||Boolean(accountDialog)} onClick={closeManager} autoFocus>Close</button></div>
+      <div className="viewer-manager-heading">
+        <div className="viewer-manager-title"><span className="viewer-manager-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2m1-15a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 4v2"/></svg></span><div><p className="viewer-manager-eyebrow">Workspace access</p><h2 id="viewer-manager-title">Viewer accounts</h2><p>Create accounts and choose what each learner can access.</p></div></div>
+        <button type="button" className="viewer-manager-close" disabled={busy||Boolean(accountDialog)} onClick={closeManager} autoFocus><span aria-hidden="true">×</span> Close</button>
+      </div>
       <div className="practice-user-manager-content">
-        <p>These username/password accounts can view the study site. They do not need real email addresses and cannot edit study content. Google sign-in remains the editor sign-in.</p>
+        <div className="viewer-manager-stats" aria-label="Viewer account summary">
+          <div><span>Total viewers</span><strong>{sortedUsers.length}</strong></div>
+          <div><span><i className="viewer-status-dot" aria-hidden="true"/>Active access</span><strong>{activeUsers}</strong></div>
+          <div><span>Access removed</span><strong>{sortedUsers.length - activeUsers}</strong></div>
+        </div>
+        {error && <p className="practice-access-error" role="alert">{error}</p>}
+        {message && <p className="practice-access-message" role="status">{message}</p>}
+        <div className="viewer-manager-columns">
+        <section className="viewer-manager-card viewer-create-card" aria-labelledby="viewer-create-title">
+        <div className="viewer-card-heading"><h3 id="viewer-create-title">Add a viewer</h3><p>A username is all they need. No email required.</p></div>
         <form className="practice-user-form" onSubmit={addUser}>
           <label>Username<input type="text" autoComplete="off" minLength={3} maxLength={24} pattern="[a-zA-Z0-9._-]{3,24}" required value={username} onChange={(event) => setUsername(event.target.value)} /></label>
           <label>Name (optional)<input type="text" value={displayName} onChange={(event) => setDisplayName(event.target.value)} /></label>
@@ -136,24 +154,29 @@ export function PracticeUserManager() {
           <ViewerTabPermissions value={tabAccess} onChange={setTabAccess} disabled={busy} />
           <button type="submit" className="primary-button" disabled={busy}>{busy ? "Saving…" : "Add viewer"}</button>
         </form>
-        {error && <p className="practice-access-error" role="alert">{error}</p>}
-        {message && <p className="practice-access-message" role="status">{message}</p>}
+        <p className="viewer-create-note">Viewers can study and save their progress. Only editors can change study content.</p>
+        </section>
+        <section className="viewer-manager-card viewer-directory-card" aria-labelledby="viewer-directory-title">
+        <div className="viewer-card-heading"><h3 id="viewer-directory-title">Your viewers <span className="viewer-count-badge">{sortedUsers.length}</span></h3><p>Manage login details, study tabs, and viewing access.</p></div>
+        <div className="viewer-directory-filters"><label><span className="sr-only">Search viewers</span><input type="search" value={viewerQuery} onChange={event => setViewerQuery(event.target.value)} placeholder="Search name or username"/></label><label><span className="sr-only">Filter viewers by status</span><select value={viewerStatus} onChange={event => setViewerStatus(event.target.value)}><option value="all">All statuses</option><option value="active">Active access</option><option value="inactive">Access removed</option></select></label></div>
         <div className="practice-user-table-wrap">
           <table className="practice-user-table">
             <thead><tr><th>Username</th><th>Status</th><th>Allowed tabs</th><th>Actions</th></tr></thead>
-            <tbody>{sortedUsers.map((user) => <tr key={user.uid}>
-              <td data-label="Username">{user.username || user.email}<small>{user.displayName}</small></td>
+            <tbody>{visibleUsers.map((user) => <tr key={user.uid}>
+              <td data-label="Username"><div className="viewer-row-identity"><span className="viewer-row-avatar" aria-hidden="true">{String(user.displayName || user.username || '?').slice(0,1).toLocaleUpperCase()}</span><div><strong>{user.username || user.email}</strong><small>{user.displayName}</small></div></div></td>
               <td data-label="Status"><span className={`practice-user-status ${user.active ? "active" : "inactive"}`}>{user.active ? "Can view" : "Access removed"}</span></td>
               <td data-label="Allowed tabs"><span className="viewer-access-summary">{tabAccessSummary(user.tabAccess)}</span></td>
               <td data-label="Actions"><div className="practice-user-actions">
                 <button type="button" className="secondary-button" disabled={busy} onClick={()=>setAccountDialog({user,mode:'access'})}>Tab access</button>
                 <button type="button" className="secondary-button" disabled={busy} onClick={() => setAccountDialog({ user, mode: "edit" })}>Edit</button>
-                <button type="button" className="secondary-button" disabled={busy} onClick={() => setAccountDialog({ user, mode: "delete" })}>Delete permanently</button>
+                <button type="button" className="secondary-button viewer-delete-action" disabled={busy} onClick={() => setAccountDialog({ user, mode: "delete" })}>Delete permanently</button>
                 {user.active ? <button type="button" className="secondary-button" disabled={busy} onClick={() => setActive(user, false)}>Remove access</button> : <button type="button" className="secondary-button" disabled={busy} onClick={() => setActive(user, true)}>Restore access</button>}
               </div></td>
             </tr>)}</tbody>
           </table>
-          {!sortedUsers.length && <p className="practice-user-empty">No viewer accounts yet.</p>}
+          {!visibleUsers.length && <div className="practice-user-empty"><strong>{sortedUsers.length ? 'No matching viewers' : 'Your first viewer starts here'}</strong><p>{sortedUsers.length ? 'Try a different name or status filter.' : 'Add an account using the form to give someone study access.'}</p></div>}
+        </div>
+        </section>
         </div>
         {accountDialog && <ViewerAccountDialog user={accountDialog.user} mode={accountDialog.mode} onClose={() => setAccountDialog(null)} onSaved={text => { setMessage(text); setError(""); setAccountDialog(null); }} />}
         <p className="practice-user-note">Removing access disables the account in this site but keeps its record, so you can restore it later. Passwords are not stored in the user table. The Google editor account is managed separately.</p>

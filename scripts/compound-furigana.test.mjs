@@ -28,6 +28,20 @@ test('whole-word ruby survives dictionary fallback, including words with kana in
   assert.equal(annotateKanjiFurigana('木の根（ね）'), '木（き）の根（ね）');
 });
 
+test('furniture and other compounds never use only the suffix as the whole-word reading', () => {
+  for (const value of ['家具付き', '家具付き（つき）', '家具（かぐ）付き（つき）', '家具付（かぐつ）き']) {
+    assert.equal(vocabularyText(value, true), '家具付き（かぐつき）');
+    assert.equal(practiceText(value, true), '家具付き（かぐつき）');
+    assert.equal(vocabularyText(value, false, false), 'かぐつき');
+    assert.equal(hideReadings(vocabularyText(value, true)), '家具付き');
+  }
+  for (const [value, expected] of [['食事付き（つき）', 'しょくじつき'], ['酒気帯び（おび）', 'しゅきおび'], ['入学祝い（いわい）', 'にゅうがくいわい'], ['末永く（ながく）', 'すえながく']]) {
+    assert.equal(vocabularyText(value, false, false), expected);
+    const rendered = annotateKanjiFurigana(value);
+    assert.equal(annotateKanjiFurigana(rendered), rendered);
+  }
+});
+
 test('reviewed pronunciation errors are corrected without changing Japanese', () => {
   const examples = [
     ['実現（じげん）', '実現（じつげん）'],

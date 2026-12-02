@@ -1,6 +1,10 @@
 // Reviewed unambiguous compounds. Repair partial/character ruby as a word,
 // including legacy saved content, without changing the underlying Japanese.
 export const reviewedCompoundReadings = {
+  家具付き: 'かぐつき', 食事付き: 'しょくじつき', 大人顔負け: 'おとなかおまけ',
+  酒気帯び: 'しゅきおび', 年代: 'ねんだい', 日本代表: 'にほんだいひょう',
+  日本列島: 'にほんれっとう', 入学祝い: 'にゅうがくいわい', 末永く: 'すえながく',
+  一時間毎: 'いちじかんごと',
   再起動: 'さいきどう', 起動: 'きどう', 実現: 'じつげん', 現実的: 'げんじつてき',
   小数点: 'しょうすうてん', 火山活動: 'かざんかつどう', 日曜日: 'にちようび',
   火曜日: 'かようび', 天気予報: 'てんきよほう', 四階: 'よんかい',
@@ -20,6 +24,13 @@ const compoundPatterns = Object.entries(reviewedCompoundReadings)
   .map(([word, reading]) => ({ word, reading, pattern: new RegExp(String.raw`(?<![\p{Script=Han}々〆])${[...word].map(character => `${character}(?:${annotation})?`).join('')}`, 'gu') }));
 
 const corrections = [
+  ['毎日日記（にっき）', '毎日（まいにち）日記（にっき）'],
+  ['山田投手（とうしゅ）', '山田（やまだ）投手（とうしゅ）'],
+  ['間苦しんで（くるしんで）', '間（あいだ）苦しんで（くるしんで）'],
+  ['時苦労（くろう）', '時（とき）苦労（くろう）'],
+  ['突然涙声（なみだごえ）', '突然（とつぜん）涙声（なみだごえ）'],
+  ['来年結婚（けっこん）', '来年（らいねん）結婚（けっこん）'],
+  ['毎月貯金（ちょきん）', '毎月（まいつき）貯金（ちょきん）'],
   ['湖（うずうみ）', '湖（みずうみ）'],
   ['試合（しがい）', '試合（しあい）'],
   ['試合（しはい）', '試合（しあい）'],

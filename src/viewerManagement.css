@@ -9,3 +9,108 @@
 .viewer-manager-modal .practice-access-message { color:var(--accent); background:var(--accent-soft); border:1px solid var(--line); }
 .study-tab-restricted { max-width:720px; min-height:100svh; display:flex; flex-direction:column; justify-content:center; gap:18px; margin:auto; }.study-tab-restricted h1 { font-size:28px; margin:0; }.study-tab-restricted p { color:var(--muted); }.study-tab-restricted nav { display:flex; flex-wrap:wrap; gap:10px; }.study-tab-restricted nav a { padding:10px 14px; border:1px solid var(--line); border-radius:9px; color:var(--accent); background:var(--surface); }
 @media(max-width:600px) { .viewer-manager-modal { width:calc(100vw - 16px); max-height:calc(100dvh - 24px); border-radius:12px; }.viewer-manager-modal .viewer-manager-heading,.viewer-manager-modal .practice-user-manager-content { padding:16px; }.viewer-manager-modal .practice-user-form { grid-template-columns:minmax(0,1fr); }.viewer-manager-modal .practice-user-form>.viewer-tab-permissions { grid-column:auto; }.viewer-tab-permissions { padding:10px; }.viewer-tab-options { gap:12px; } }
+
+/* Account management has a separate, scrollable workspace inside the modal. */
+.viewer-manager-modal { width:min(1160px,calc(100vw - 40px)); max-height:calc(100dvh - 48px); overflow:hidden; border-radius:20px; }
+.viewer-manager-modal[open] { display:flex; flex-direction:column; }
+.viewer-manager-modal .viewer-manager-heading { flex-shrink:0; padding:20px 24px; gap:20px; }
+.viewer-manager-title { display:flex; align-items:center; gap:14px; min-width:0; }
+.viewer-manager-icon { display:grid; place-items:center; flex:0 0 48px; height:48px; background:var(--accent-soft); color:var(--accent); border:1px solid var(--line); border-radius:14px; }
+.viewer-manager-icon svg { width:25px; height:25px; }
+.viewer-manager-title .viewer-manager-eyebrow { margin:0 0 3px; font-size:10px; font-weight:750; color:var(--accent); letter-spacing:.1em; text-transform:uppercase; }
+.viewer-manager-title h2 { margin:0; font-size:23px; line-height:1.3; letter-spacing:-.025em; }
+.viewer-manager-title p:last-child { margin:6px 0 0; font-size:12px; line-height:1.5; color:var(--muted); }
+.viewer-manager-heading .viewer-manager-close { display:inline-flex; align-items:center; gap:7px; flex-shrink:0; min-height:38px; padding:7px 11px; font-size:12px; cursor:pointer; }
+.viewer-manager-close>span { font-size:20px; line-height:1; }
+.viewer-manager-modal .practice-user-manager-content { min-height:0; overflow-y:auto; padding:20px 24px; background:var(--surface-muted); }
+.viewer-manager-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-bottom:20px; }
+.viewer-manager-stats>div { display:flex; align-items:center; justify-content:space-between; gap:12px; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+.viewer-manager-stats span { display:flex; align-items:center; gap:6px; font-size:12px; color:var(--muted); }
+.viewer-manager-stats strong { font-size:24px; line-height:1; color:var(--ink); }
+.viewer-status-dot { width:7px; height:7px; border-radius:50%; background:var(--accent); }
+.viewer-manager-columns { display:grid; grid-template-columns:310px minmax(0,1fr); gap:18px; align-items:start; }
+.viewer-manager-card { min-width:0; padding:18px; border:1px solid var(--line); border-radius:15px; background:var(--surface); }
+.viewer-card-heading { margin-bottom:16px; }
+.viewer-card-heading h3 { display:flex; align-items:center; gap:9px; margin:0; font-size:16px; line-height:1.4; color:var(--ink); }
+.viewer-card-heading p { margin:5px 0 0; color:var(--muted); font-size:12px; line-height:1.6; }
+.viewer-count-badge { display:inline-grid; place-items:center; min-width:24px; min-height:24px; padding:1px 7px; border-radius:8px; background:var(--accent-soft); color:var(--accent); font-size:11px; }
+.viewer-manager-modal .practice-user-form { grid-template-columns:minmax(0,1fr); gap:12px; margin:0; }
+.viewer-manager-modal .practice-user-form label { font-size:12px; font-weight:650; }
+.viewer-manager-modal .practice-user-form input:not([type=checkbox]):not([type=radio]),
+.viewer-directory-filters :is(input,select) { width:100%; min-width:0; min-height:40px; padding:9px 11px; border:1px solid var(--line); border-radius:9px; background:var(--surface); color:var(--ink); font:inherit; font-size:12px; }
+.viewer-manager-modal .practice-user-form>button { justify-self:stretch; min-height:42px; border:0; border-radius:9px; background:var(--accent); color:var(--surface); font-size:13px; font-weight:700; cursor:pointer; }
+.viewer-create-note { margin:14px 0 0; padding-top:12px; border-top:1px solid var(--line); color:var(--muted); font-size:11px; line-height:1.7; }
+.viewer-directory-filters { display:grid; grid-template-columns:minmax(0,1fr) 140px; gap:10px; margin-bottom:16px; }
+.viewer-directory-filters label { min-width:0; }
+.viewer-directory-card .practice-user-table-wrap { max-height:none; overflow:auto; }
+.viewer-directory-card .practice-user-table { font-size:12px; table-layout:fixed; }
+.viewer-directory-card .practice-user-table th { padding:10px 8px; background:var(--surface-muted); color:var(--muted); font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; }
+.viewer-directory-card .practice-user-table th:first-child { width:26%; }
+.viewer-directory-card .practice-user-table th:nth-child(2) { width:17%; }
+.viewer-directory-card .practice-user-table th:nth-child(3) { width:22%; }
+.viewer-directory-card .practice-user-table td { padding:14px 8px; overflow-wrap:anywhere; vertical-align:top; }
+.viewer-directory-card .practice-user-table td small { margin-top:3px; font-size:11px; line-height:1.5; }
+.viewer-row-identity { display:flex; align-items:flex-start; gap:8px; min-width:0; }
+.viewer-row-identity>div { min-width:0; }
+.viewer-row-identity strong { font-size:12px; }
+.viewer-row-avatar { display:grid; place-items:center; flex:0 0 30px; height:30px; border-radius:9px; color:var(--accent); background:var(--accent-soft); font-size:12px; font-weight:700; }
+.viewer-directory-card .practice-user-status { display:inline-flex; max-width:100%; padding:3px 7px; border-radius:6px; font-size:10px; line-height:1.6; }
+.viewer-directory-card .viewer-access-summary { font-size:11px; line-height:1.6; }
+.viewer-directory-card .practice-user-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; }
+.viewer-directory-card .practice-user-actions button { min-width:0; min-height:32px; padding:5px 7px; border:1px solid var(--line); border-radius:7px; background:var(--surface); color:var(--ink); font:inherit; font-size:10px; line-height:1.4; cursor:pointer; }
+.viewer-directory-card .practice-user-actions .viewer-delete-action { color:#a34646; }
+[data-theme="dark"] .viewer-directory-card .practice-user-actions .viewer-delete-action { color:#f2b4b4; }
+.viewer-directory-card .practice-user-empty { padding:38px 12px; text-align:center; }
+.viewer-directory-card .practice-user-empty strong { color:var(--ink); font-size:14px; }
+.viewer-directory-card .practice-user-empty p { margin:6px 0 0; font-size:12px; }
+.viewer-manager-modal .practice-user-note { margin:18px 0 0; font-size:11px; }
+.viewer-manager-modal .practice-access-message,.viewer-manager-modal .practice-access-error { padding:10px 12px; border-radius:9px; font-size:12px; }
+.viewer-manager-modal :is(button,input,select):focus-visible,.viewer-account-dialog :is(button,input):focus-visible { outline:3px solid var(--focus); outline-offset:2px; }
+.viewer-manager-modal button:disabled { cursor:not-allowed; opacity:.55; }
+.viewer-tab-permissions { background:var(--surface); margin:3px 0; padding:12px; }
+.viewer-tab-permissions .viewer-access-mode { display:grid; grid-template-columns:minmax(0,1fr); gap:6px; }
+.viewer-tab-permissions .viewer-access-mode>label { padding:9px; border:1px solid var(--line); border-radius:8px; font-size:12px; }
+.viewer-access-mode>label:has(input:checked) { border-color:var(--accent); background:var(--accent-soft); }
+.viewer-tab-group { padding:10px; }
+.viewer-tab-group>div:first-child { margin-bottom:9px; }
+.viewer-tab-options { gap:8px 12px; }
+.viewer-tab-permissions .viewer-tab-options label { font-size:11px; }
+.viewer-account-dialog { width:min(94vw,680px); max-height:calc(100dvh - 40px); padding:0; border:1px solid var(--line); border-radius:18px; background:var(--surface); color:var(--ink); overflow:hidden; }
+.viewer-account-dialog form { display:flex; flex-direction:column; max-height:calc(100dvh - 42px); }
+.viewer-account-dialog .exam-confirm-body { min-height:0; padding:22px; overflow:auto; }
+.viewer-account-dialog .exam-confirm-body>h2 { margin:0 0 8px; font-size:22px; }
+.viewer-account-dialog .exam-confirm-body>p { font-size:13px; color:var(--muted); }
+.viewer-account-dialog .viewer-account-fields { margin-top:20px; gap:14px; }
+.viewer-account-dialog .viewer-account-fields>label { font-size:13px; }
+.viewer-account-dialog .viewer-account-fields input { background:var(--surface-muted); }
+.viewer-account-dialog .exam-confirm-actions { display:flex; flex-shrink:0; justify-content:flex-end; gap:8px; padding:14px 22px; border-top:1px solid var(--line); background:var(--surface-muted); }
+.viewer-account-dialog .exam-confirm-actions button { min-height:40px; border-radius:8px; font-size:13px; }
+.viewer-account-dialog .viewer-tab-groups { grid-template-columns:repeat(2,minmax(0,1fr)); }
+@media(max-width:1000px) {
+  .viewer-manager-columns { grid-template-columns:minmax(0,1fr); }
+  .viewer-manager-modal .practice-user-form { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .viewer-create-card .viewer-access-mode { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .viewer-create-card .viewer-tab-groups { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media(max-width:600px) {
+  .viewer-manager-modal { width:calc(100vw - 16px); max-height:calc(100dvh - 16px); border-radius:14px; }
+  .viewer-manager-modal .viewer-manager-heading { align-items:flex-start; padding:16px; gap:8px; }
+  .viewer-manager-title { gap:10px; }
+  .viewer-manager-icon { flex-basis:36px; height:36px; border-radius:10px; }
+  .viewer-manager-icon svg { width:21px; height:21px; }
+  .viewer-manager-title h2 { font-size:19px; }
+  .viewer-manager-title p:last-child { font-size:11px; }
+  .viewer-manager-heading .viewer-manager-close { padding:5px 7px; font-size:11px; }
+  .viewer-manager-modal .practice-user-manager-content { padding:12px; }
+  .viewer-manager-stats { gap:6px; margin-bottom:12px; }
+  .viewer-manager-stats>div { flex-direction:column; align-items:flex-start; padding:10px; gap:8px; }
+  .viewer-manager-stats span { font-size:10px; }
+  .viewer-manager-stats strong { font-size:21px; }
+  .viewer-manager-card { padding:14px; }
+  .viewer-manager-modal .practice-user-form { grid-template-columns:minmax(0,1fr); }
+  .viewer-create-card .viewer-access-mode,.viewer-create-card .viewer-tab-groups,.viewer-account-dialog .viewer-tab-groups { grid-template-columns:minmax(0,1fr); }
+  .viewer-directory-filters { grid-template-columns:minmax(0,1fr); }
+  .viewer-directory-card .practice-user-table td { grid-template-columns:76px minmax(0,1fr); padding:9px 0; }
+  .viewer-directory-card .practice-user-table tr { margin-bottom:12px; padding:10px; border:1px solid var(--line); border-radius:10px; }
+  .viewer-account-dialog .exam-confirm-body { padding:18px; }
+}

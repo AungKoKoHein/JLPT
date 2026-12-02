@@ -1723,5 +1723,5 @@ export function annotateKanjiFurigana(value = "") {
       index = best.end;
     }
   }
-  return output;
+  return repairReviewedFurigana(output);
 }
