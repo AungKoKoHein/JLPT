@@ -110,6 +110,12 @@ try {
   const url=`http://127.0.0.1:${server.config.server.port}/__restricted-check?${new URLSearchParams({level:'n3',path:'/n3/kanji',tabs:tabs.map(tab=>tab.key).join(',')})}`;
   await cdp('Page.navigate',{url});
   await until(`document.querySelector('.kanji-study-card')!==null`);
+  const chapterToggle=`document.querySelector('[aria-controls="kanji-chapter-list"]')`;
+  assert.equal(await evaluate(`${chapterToggle}.getAttribute('aria-expanded')`),'false','Chapters start minimized');
+  await evaluate(`${chapterToggle}.click()`);
+  await until(`${chapterToggle}.getAttribute('aria-expanded')==='true'`);
+  await evaluate(`${chapterToggle}.click()`);
+  await until(`${chapterToggle}.getAttribute('aria-expanded')==='false'`);
   await evaluate(`document.querySelector('.controls-launcher').click()`);
   assert.ok(await evaluate(`[...document.querySelectorAll('.controls-panel button[aria-pressed]')].filter(button=>!['Card mode','Book mode'].includes(button.textContent.trim())).every(button=>button.getAttribute('aria-pressed')==='true')`),'Kanji starts with all controls ON despite previous OFF preferences');
   await evaluate(`document.querySelector('.controls-launcher').click()`);

@@ -611,7 +611,7 @@ function App({ level }) {
       return true;
     }
   });
-  const [showSidebar, setShowSidebar] = useState(true);
+  const [showSidebar, setShowSidebar] = useState(false);
   const [controlsOpen, setControlsOpen] = useState(false);
   const [manageMode, setManageMode] = useState(false);
   const [shuffleMode, setShuffleMode] = useState(false);

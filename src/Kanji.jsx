@@ -119,7 +119,7 @@ function KanjiFlashcard({ card, showReadings, showKanji, showKanjiReadings, show
 
 export default function Kanji({
   layoutRef,
-  showSidebar = true,
+  showSidebar = false,
   onToggleSidebar,
   isActive,
   mode = "book",
