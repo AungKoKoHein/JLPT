@@ -1,4 +1,5 @@
 import { explainStudyExercises } from "./studyExerciseExplanations.js";
+import { kanjiChapterTitle } from './chapterMyanmar.js';
 import { displayKanji, hideReadings } from "./studyText.js";
 import { vocabularyText } from './vocabularyText.js';
 import useShuffledCards from "./useShuffledCards.js";
@@ -13,7 +14,7 @@ import { routesForLevel, levelFromPath, studyTabFromPath } from "./studyRoutes.j
 import { moveVocabularyCard, resolveVocabularyCards, resolveVocabularySubchapters } from "./vocabularyContent.js";
 import Exercises from "./Exercises.jsx";
 import SubchapterNav, { subchapterTargetId } from "./SubchapterNav.jsx";
-import { resolveExercises, exercisesForView, saveExercise, unassignExercises } from "./exerciseContent.js";
+import { ALL_CHAPTERS_SCOPE, resolveExercises, exercisesForScope, exercisesForView, saveExercise, unassignExercises } from "./exerciseContent.js";
 import Kanji, { getKanjiChapterOptions, resolveKanjiCards } from "./Kanji.jsx";
 import { useCloudContent } from "./useCloudContent.js";
 import CloudStatus from "./CloudStatus.jsx";
@@ -56,11 +57,11 @@ const chapterTitle = (
         .split(" / ")
         .filter((part) => /\p{Script=Myanmar}/u.test(part))
         .join(" / ");
-  return displayKanji(showReadings ? text : hideReadings(text), showKanji);
+  return vocabularyText(text, showReadings, showKanji);
 };
 const localizedChapterTitle = (chapter, showMyanmar, showReadings, showJapanese = true, showKanji = true) =>
   chapterTitle(
-    [chapter.title, chapter.titleMyanmar].filter(Boolean).join(" / "),
+    kanjiChapterTitle(chapter, true),
     showMyanmar,
     showReadings,
     showJapanese,
@@ -126,7 +127,7 @@ const grammarExamples = (card) => {
 };
 
 function GrammarDetails({ card, showReadings, showKanji, showMyanmar, showJapanese, showExamples = true, showMoreButton = false }) {
-  const display = (value) => displayKanji(showReadings ? value : hideReadings(value), showKanji);
+  const display = (value) => vocabularyText(value, showReadings, showKanji);
   const [expanded, setExpanded] = useState(false);
   const examples = grammarExamples(card);
   const hasMoreExamples = examples.length > 1;
@@ -164,9 +165,7 @@ function Flashcard({
   chapterLabel,
 }) {
   const [flipped, setFlipped] = useState(false);
-  const display = (value) => card.studyTab === 'Grammar'
-    ? displayKanji(showReadings ? value : hideReadings(value), showKanji)
-    : vocabularyText(value,showReadings,showKanji);
+  const display = (value) => vocabularyText(value, showReadings, showKanji);
   if (card.studyTab === "Grammar") return (
     <div className="grammar-card">
       {chapterLabel && <p className="chapter-tag">{chapterTitle(chapterLabel, showMyanmar, showReadings, showJapanese, showKanji)}</p>}
@@ -232,7 +231,7 @@ function Flashcard({
 }
 
 function VocabularyBook({ entries, showReadings, showKanji, showMyanmar, showJapanese, showExamples = true, showChapterLabels = false, manageMode = false, isEditor = false, onEdit, onDelete }) {
-  const display = (value = "") => displayKanji(showReadings ? value : hideReadings(value), showKanji);
+  const display = (value = "") => vocabularyText(value, showReadings, showKanji);
   return (
     <ol className="vocabulary-book">
       {entries.map(({ card, chapter }) => (
@@ -566,9 +565,15 @@ function App({ level }) {
     setTab("vocabulary");
     setEditor(null);
     setDeleteType(null);
-    setShowReadings(level === "n3" && studyTab === "Vocab");
+    setShowReadings(["Grammar", "Kanji"].includes(studyTab) || (level === "n3" && studyTab === "Vocab"));
     setShowKanji(true);
     setShowKanjiReadings(studyTab === "Kanji");
+    if (["Grammar", "Kanji"].includes(studyTab)) {
+      setShowJapanese(true);
+      setShowMyanmar(true);
+      setShowBookExamples(true);
+      setShowKakikata(true);
+    }
     if (studyTab === "Grammar") setGrammarMode("card");
     if (studyTab === "Vocab") setVocabMode("book");
     if (studyTab === "Kanji") setKanjiMode("book");
@@ -583,13 +588,15 @@ function App({ level }) {
   const bookMode = (studyTab === "Kanji" ? kanjiMode : studyTab === "Grammar" ? grammarMode : vocabMode) === "book";
   const setStudyMode = studyTab === "Kanji" ? setKanjiMode : studyTab === "Grammar" ? setGrammarMode : setVocabMode;
   const [showKanji, setShowKanji] = useState(true);
-  const [showReadings, setShowReadings] = useState(() => level === "n3" && studyTab === "Vocab");
+  const [showReadings, setShowReadings] = useState(() => ["Grammar", "Kanji"].includes(studyTab) || (level === "n3" && studyTab === "Vocab"));
   const [showKanjiReadings, setShowKanjiReadings] = useState(true);
   const [showKakikata, setShowKakikata] = useState(() => {
+    if (["Grammar", "Kanji"].includes(studyTab)) return true;
     try { return localStorage.getItem('jlpt-show-kakikata') !== 'false'; } catch { return true; }
   });
   useEffect(() => { try { localStorage.setItem('jlpt-show-kakikata', String(showKakikata)); } catch {} }, [showKakikata]);
   const [showJapanese, setShowJapanese] = useState(() => {
+    if (["Grammar", "Kanji"].includes(studyTab)) return true;
     try {
       return localStorage.getItem("jlpt-show-japanese") !== "false";
     } catch {
@@ -597,6 +604,7 @@ function App({ level }) {
     }
   });
   const [showBookExamples, setShowBookExamples] = useState(() => {
+    if (["Grammar", "Kanji"].includes(studyTab)) return true;
     try {
       return localStorage.getItem("jlpt-show-book-examples") !== "false";
     } catch {
@@ -609,6 +617,7 @@ function App({ level }) {
   const [shuffleMode, setShuffleMode] = useState(false);
   const [positionMode, setPositionMode] = useState(false);
   const [exerciseSectionId, setExerciseSectionId] = useState(null);
+  const [chapterExerciseScope, setChapterExerciseScope] = useState("");
   const cloud = useCloudContent(level);
   const { content, updateContent: setContent } = cloud;
   const chapters = content.baselineChapters;
@@ -655,6 +664,7 @@ function App({ level }) {
     } catch {}
   }, [showBookExamples]);
   const [showMyanmar, setShowMyanmar] = useState(() => {
+    if (["Grammar", "Kanji"].includes(studyTab)) return true;
     try {
       return localStorage.getItem("jlpt-show-myanmar") !== "false";
     } catch {
@@ -796,7 +806,12 @@ function App({ level }) {
   const displayedVocabSections = shuffleVocabulary && selected
     ? [{ chapter: selected, isSubchapter: false, cards: shuffledVocabulary }]
     : vocabSections.filter((section) => section.isSubchapter || section.cards.length > 0);
-  const exercises = selected ? exercisesForView(allExercises, studyTab, selected.id) : [];
+  const chapterExerciseSubchapters = ["Vocab", "Grammar"].includes(studyTab) ? sortChapters(selected?.subchapters ?? []) : [];
+  const chapterExerciseAssignment = chapterExerciseSubchapters.find(section => section.id === chapterExerciseScope);
+  const allChapterExercises = ["Vocab", "Grammar"].includes(studyTab) && chapterExerciseScope === ALL_CHAPTERS_SCOPE;
+  const activeChapterExerciseScope = allChapterExercises ? ALL_CHAPTERS_SCOPE : chapterExerciseAssignment?.id ?? "";
+  useEffect(() => { setChapterExerciseScope(""); }, [selected?.id, studyTab, level]);
+  const exercises = selected ? exercisesForScope(allExercises, studyTab, selected.id, activeChapterExerciseScope, userChapters) : [];
   const exercisesForSection = (section) => exercisesForView(
     allExercises, studyTab, selected?.id, section.id === selected?.id ? "" : section.id,
   );
@@ -1108,8 +1123,8 @@ function App({ level }) {
                     {group.chapters.map((chapter) => (
                       <button
                         className={chapter.id === selected?.id ? "active" : ""}
-                        title={localizedChapterTitle(chapter, false, showReadings, true, showKanji)}
-                        aria-label={`Chapter ${chapter.number}: ${localizedChapterTitle(chapter, false, showReadings, true, showKanji)}`}
+                        title={localizedChapterTitle(chapter, showMyanmar, showReadings, showJapanese, showKanji)}
+                        aria-label={`Chapter ${chapter.number}: ${localizedChapterTitle(chapter, showMyanmar, showReadings, showJapanese, showKanji)}`}
                         aria-current={chapter.id === selected?.id ? "true" : undefined}
                         onClick={() => {
                           setActive(chapter.id);
@@ -1120,7 +1135,7 @@ function App({ level }) {
                       >
                         <span className="chapter-compact-number" aria-hidden="true">{chapter.number || filteredChapters.findIndex(item => item.id === chapter.id) + 1}</span>
                         <span className="chapter-full-label">Chapter {chapter.number}</span>
-                        <strong>{localizedChapterTitle(chapter, false, showReadings, true, showKanji)}</strong>
+                        <strong>{localizedChapterTitle(chapter, showMyanmar, showReadings, showJapanese, showKanji)}</strong>
                       </button>
                     ))}
                     </div>
@@ -1178,7 +1193,7 @@ function App({ level }) {
                     </button>
                     <button
                       className={tab === "exercises" ? "selected" : ""}
-                      onClick={() => setTab("exercises")}
+                      onClick={() => { setTab("exercises"); setChapterExerciseScope(""); }}
                     >
                       Exercises
                     </button>
@@ -1322,15 +1337,26 @@ function App({ level }) {
                     </div>
                   )
                 ) : (
+                  <>
+                  {["Vocab", "Grammar"].includes(studyTab) && <label className="exercise-scope">
+                    Show Exercises For
+                    <select value={activeChapterExerciseScope} onChange={event => setChapterExerciseScope(event.target.value)}>
+                      <option value={ALL_CHAPTERS_SCOPE}>All Chapters - All Exercises</option>
+                      <option value="">Chapter {selected.number} - All Exercises</option>
+                      {chapterExerciseSubchapters.map(section => <option key={section.id} value={section.id}>Sub Chapter {section.number}: {section.title}</option>)}
+                    </select>
+                  </label>}
                   <Exercises
-                    key={selected.id}
+                    key={`${selected.id}:${activeChapterExerciseScope || "chapter"}`}
                     exercises={exercises}
                     showReadings={showReadings} showKanji={showKanji}
                     showMyanmar={showMyanmar}
-                    onAdd={!bookMode && cloud.canEdit ? () => openEditor("exercise", "add", { studyTab, chapterId: selected.id }) : undefined}
+                    assignmentLabel={allChapterExercises ? "All chapters" : chapterExerciseAssignment?.title}
+                    onAdd={!bookMode && cloud.canEdit ? () => openEditor("exercise", "add", { studyTab, chapterId: selected.id, subchapterId: chapterExerciseAssignment?.id ?? "" }) : undefined}
                     onEdit={!bookMode && manageMode && cloud.isEditor ? (item) => openEditor("exercise", "edit", item) : undefined}
                     onDelete={!bookMode && manageMode && cloud.isEditor ? (item) => deleteRecord("exercise", item) : undefined}
                   />
+                  </>
                 )}
               </>
             ) : (
@@ -1428,7 +1454,7 @@ function App({ level }) {
         id={`study-panel-${studyTabs.indexOf("Listening")}`}
         aria-labelledby={`study-tab-${studyTabs.indexOf("Listening")}`}
         tabIndex={0}
-      ><ListeningPractice /></section>}
+      ><ListeningPractice showReadings={showReadings} showKanji={showKanji} /></section>}
       {level === "n3" && studyTab === "Reading" && <section
         role="tabpanel"
         id={`study-panel-${studyTabs.indexOf("Reading")}`}
@@ -1440,7 +1466,7 @@ function App({ level }) {
         id={`study-panel-${studyTabs.indexOf("Practice")}`}
         aria-labelledby={`study-tab-${studyTabs.indexOf("Practice")}`}
         tabIndex={0}
-      ><Practice isEditor={cloud.isEditor} showReadings={showReadings} showKanji={showKanji} /></section>}
+      ><Practice isEditor={cloud.isEditor} showReadings={showReadings} showKanji={showKanji} showMyanmar={showMyanmar} /></section>}
       {deleteType && cloud.isEditor && <DeleteDialog key={`${studyTab}-${deleteType}`} type={deleteType} options={deletionOptions} selectedId={deleteId} onSelect={setDeleteId} onClose={() => setDeleteType(null)} onDelete={deleteSelected} saving={cloud.saving} canDelete={cloud.canEdit} error={cloud.error} />}
       {editor && cloud.isEditor && <ContentEditor saving={cloud.saving} canSave={cloud.canEdit} error={cloud.error || (!cloud.connected ? "Connection lost. Keep this form open and reconnect to save." : "")} editor={editor} setEditor={setEditor} chapterOptions={chapterOptions} groups={content.groups || []} studyTabs={studyTabs} onSave={saveContent} onClose={() => setEditor(null)} />}
       {["Vocab", "Grammar"].includes(studyTab) && selected && !isGlobalSearch && (tab === "exercises" || exerciseSection) && <button

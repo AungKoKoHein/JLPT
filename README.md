@@ -24,6 +24,10 @@ N3 Listening at `/n3/listening` includes the supplied December 2016, 2017 and 20
 
 Vocabulary book and flashcard views fill missing furigana from `src/vocabularyFurigana.json`, preserving the saved sentences and explicit authored readings. Its offline generator is `node scripts/build-vocabulary-furigana.mjs [read-only-n3-snapshot.json]`; it audits the migration catalog plus the optional current-content snapshot. The dictionary is not loaded into the browser. The current audit covers 1,796 visible vocabulary cards and 1,223 distinct example sentences.
 
+Kanji book and flashcard views show two distinct examples per card: one on-reading sentence and one kun-reading sentence when both readings exist. Characters with only one reading type use two examples of that type. Extra saved examples remain available in the editor. Grammar, chapter exercises, headings, and listening text also fill missing furigana from `src/studyFurigana.json`, generated offline with `node scripts/build-study-furigana.mjs`. Coverage checks include 7,934 study fields, 1,808 kanji reading examples, and 2,484 contextual kanji sentences.
+
+Compound furigana is consumed as a complete word before dictionary fallback, including words with kana inside them and PDF spacing. Reviewed corrections in `src/reviewedFurigana.js` repair legacy annotations such as 再（さい）起（お）動（きどう） to 再起動（さいきどう）. Run `node scripts/repair-study-furigana.mjs` to reconcile bundled maps with the current renderer after regenerating study data. The compound regression checks exercise 21,388 bundled annotated entries for stable repeated rendering and unchanged underlying text, plus the actual Kanji card in Chrome. These checks establish rendering stability and reviewed corrections; dictionary comparisons alone cannot certify context-dependent readings, names, or the correctness of source OCR.
+
 The existing `akkh-jlpt` project and database are used:
 
 | Level | Content path |

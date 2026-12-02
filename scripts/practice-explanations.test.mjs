@@ -82,7 +82,7 @@ test("imported IDs use the saved source ID, and edited questions do not receive 
 });
 
 test("unwritten sets show a truthful message rather than call AI", async () => {
-  const question = practiceCategories(bank).find(set => set.id === "n3-4").questions[0];
+  const question = practiceCategories(bank).find(set => set.id === "n3-4").questions.find(question => question.topic !== 'Vocabulary');
   assert.equal(savedPracticeExplanation(question), null);
   await assert.rejects(loadPracticeExplanation(question), {
     code: "explanation-not-ready",

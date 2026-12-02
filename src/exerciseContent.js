@@ -62,6 +62,14 @@ export function resolveExercises(base, content, subchapters = []) {
     });
 }
 
+export const ALL_CHAPTERS_SCOPE = "all-chapters";
+
+export function exercisesForScope(exercises, studyTab, chapterId, scope, chapters) {
+  if (scope !== ALL_CHAPTERS_SCOPE) return exercisesForView(exercises, studyTab, chapterId, scope);
+  const available = new Set(chapters.map(chapter => chapter.id));
+  return exercises.filter(item => item.studyTab === studyTab && available.has(item.chapterId));
+}
+
 export function exercisesForView(
   exercises,
   studyTab,

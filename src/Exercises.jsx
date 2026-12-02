@@ -1,4 +1,5 @@
-import { displayKanji } from "./studyText.js";
+import { vocabularyText } from "./vocabularyText.js";
+import { hideReadings } from "./studyText.js";
 import React, { useId, useState } from "react";
 import { groupExercisesByType } from "./exercisePresentation.js";
 import "./exercises.css";
@@ -17,19 +18,17 @@ export default function Exercises({
   const answerPrefix = useId();
   const showAnswers = exercises.length > 0 && exercises.every(item => answerVisibility[item._id]);
   const groups = groupExercisesByType(exercises, showMyanmar);
-  const display = (text = "") =>
-    displayKanji(showReadings
-      ? text
-      : text
-          .replace(/（[ぁ-ゖァ-ヶー]+）/g, "")
-          .replace(/\s*\([ぁ-ゖァ-ヶー]+\)/g, ""), showKanji);
+  const display = (text = "") => vocabularyText(text, showReadings, showKanji);
+  // Keep the tested word visible without giving away its pronunciation,
+  // even when Furigana is ON or the surrounding sentence is kana-only.
+  const displayTarget = (item, text = "") => item.studyTab === "Kanji" ? hideReadings(text) : display(text);
   const question = (item) => {
     if (item.questionParts?.join("") === item.question) {
       const [before, target, after] = item.questionParts;
       return (
         <>
           {display(before)}
-          <u>{display(target)}</u>
+          <u>{displayTarget(item, target)}</u>
           {display(after)}
         </>
       );
@@ -38,7 +37,7 @@ export default function Exercises({
       .split(/(\|[^|]+\|)/g)
       .map((part, index) =>
         part.startsWith("|") && part.endsWith("|") ? (
-          <u key={index}>{display(part.slice(1, -1))}</u>
+          <u key={index}>{displayTarget(item, part.slice(1, -1))}</u>
         ) : (
           display(part)
         ),
@@ -102,7 +101,7 @@ export default function Exercises({
                   <div id={answerId} hidden={!shown}>{shown && (
                     <>
                       <p className="exercise-answer" lang="ja">
-                        <strong>Answer:</strong> {display(item.answer)}
+                        <strong>Answer:</strong> {displayTarget(item, item.answer)}
                       </p>
                       {showMyanmar && item.answerMyanmar && (
                         <p className="exercise-answer-translation" lang="my" style={{ whiteSpace: "pre-line" }}>

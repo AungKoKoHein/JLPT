@@ -1,5 +1,8 @@
 import { annotateKanjiFurigana } from "./kanjiFurigana.js";
 import characterReadings from "./kanjiReadings.json" with { type: "json" };
+import contextualFurigana from './kanjiSentenceFurigana.json' with { type: 'json' };
+import { hideReadings } from './studyText.js';
+import { repairReviewedFurigana } from './reviewedFurigana.js';
 
 // Saved/imported cards may omit readings even when the bundled catalog has them.
 // Fill each character independently; never use a compound word's pronunciation.
@@ -33,6 +36,9 @@ const firstReading = (value = "") =>
  */
 export function kanjiExampleText(card, example) {
   let text = String(example?.japanese ?? "");
+  if (example?.annotated) return repairReviewedFurigana(example.annotated);
+  const contextual=contextualFurigana[hideReadings(text)];
+  if (contextual) return repairReviewedFurigana(contextual);
   // An explicitly annotated study word already has its complete pronunciation.
   // Adding the card character's kun reading inside it would corrupt the word.
   if (example?.term && example?.reading && text === `${example.term}（${example.reading}）`) return text;
@@ -51,14 +57,8 @@ export function kanjiExampleText(card, example) {
     addCandidate(word.term ?? word.word, word.reading ?? word.furigana ?? word.kana);
   }
 
-  const primaryTerm = card.kanji ?? "";
-  const matchingReading = (card.readings ?? []).find(
-    (reading) => !reading.kanji || reading.kanji === primaryTerm,
-  ) ?? card.readings?.[0];
-  const primaryReading =
-    matchingReading?.kun || matchingReading?.on || card.kun || card.on || "";
-  addCandidate(primaryTerm, primaryReading);
-
+  // A character's first Kun reading is not the reading of every compound
+  // containing it. Let the longest-word dictionary handle character fallback.
   for (const { term, reading } of candidates) {
     let cursor = 0;
     let result = "";

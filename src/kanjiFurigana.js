@@ -1,6 +1,10 @@
 // Readings are collected from the Kanji Master catalog and the N3 vocabulary source.
 // Longest-match lookup keeps complete compounds together before character-level fallback.
+import { repairReviewedFurigana, reviewedCompoundReadings } from './reviewedFurigana.js';
+import { authoredReadingAt } from './studyText.js';
 const readings = {
+  "再起動": "さいきどう",
+  "起動": "きどう",
   "私": "わたし",
   "長男": "ちょうなん",
   "長女": "ちょうじょ",
@@ -752,7 +756,6 @@ const readings = {
   "電話": "でんわ",
   "連絡": "れんらく",
   "電源": "でんげん",
-  "和守": "まも",
   "再生": "さいせい",
   "郵便番号": "ゆうびんばんごう",
   "住所": "じゅうしょ",
@@ -803,7 +806,7 @@ const readings = {
   "投票": "とうひょう",
   "決": "き",
   "権利": "けんり",
-  "実現": "じげん",
+  "実現": "じつげん",
   "平等": "びょうどう",
   "公平": "こうへい",
   "批判": "ひはん",
@@ -849,7 +852,7 @@ const readings = {
   "中学": "ちゅうがく",
   "働": "はたら",
   "水道代": "すいどうだい",
-  "週間": "いっしゅうかん",
+  "週間": "しゅうかん",
   "回": "いっかい",
   "行事": "ぎょうじ",
   "誕生": "たんじょう",
@@ -1082,7 +1085,7 @@ const readings = {
   "目指": "めざ",
   "求": "もと",
   "練習時間": "れんしゅうじかん",
-  "一日": "いちじかん",
+  "一日": "いちにち",
   "家族": "かぞく",
   "機械": "きかい",
   "発明": "はつめい",
@@ -1187,7 +1190,7 @@ const readings = {
   "感動的": "かんどうてき",
   "基本的": "きほんてき",
   "質問": "しつもん",
-  "現実的": "げんじてき",
+  "現実的": "げんじつてき",
   "伝統的": "でんとうてき",
   "文化": "ぶんか",
   "平均的": "へいきんてき",
@@ -1652,7 +1655,7 @@ const readings = {
 };
 
 const trie = {};
-for (const [word, reading] of Object.entries(readings)) {
+for (const [word, reading] of Object.entries({ ...readings, ...reviewedCompoundReadings })) {
   let node = trie;
   for (const character of word) node = node[character] ??= {};
   node.$reading = reading;
@@ -1669,9 +1672,23 @@ const ruby = (word, reading) => {
 };
 
 export function annotateKanjiFurigana(value = "") {
-  const text = String(value);
+  const text = repairReviewedFurigana(value).replace(/(?:[\p{Script=Han}々]+(?:[（(][ぁ-ゖァ-ヶー]+[）)])?)+/gu, part => {
+    // Repair legacy character ruby inside a known complete compound. Preserve
+    // authored full-word readings and unknown names instead of guessing them.
+    if (!/[）)][\p{Script=Han}々]/u.test(part)) return part;
+    const word = part.replace(/[（(][ぁ-ゖァ-ヶー]+[）)]/gu, '');
+    return readings[word] ? ruby(word, readings[word]) : part;
+  });
   let output = "";
   for (let index = 0; index < text.length;) {
+    // A complete authored word must be consumed before dictionary fallback.
+    // Otherwise a shorter match (起 → お) is inserted inside 起動（きどう）.
+    const authored = authoredReadingAt(text, index);
+    if (authored) {
+      output += authored.text;
+      index += authored.text.length;
+      continue;
+    }
     const character = String.fromCodePoint(text.codePointAt(index));
     if (!isHan(character)) {
       output += character;

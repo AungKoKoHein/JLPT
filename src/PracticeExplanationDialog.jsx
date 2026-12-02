@@ -1,4 +1,5 @@
 import React, { useEffect, useId, useRef, useState } from "react";
+import { explanationBody } from './practiceChoiceExplanations.js';
 import {
   loadPracticeExplanation,
   explanationError,
@@ -113,7 +114,10 @@ export default function PracticeExplanationDialog({
                   className={
                     index === (state.result.suggestedAnswer ?? question.answer)
                       ? "answer-correct"
-                      : ""
+                      : index === question.answer && state.result.suggestedAnswer != null
+                        ? "answer-key-issue"
+                        : Number.isInteger(state.result.suggestedAnswer ?? question.answer)
+                          ? "answer-incorrect" : "answer-unscored"
                   }
                 >
                   <div className="practice-explanation-choice">
@@ -131,7 +135,7 @@ export default function PracticeExplanationDialog({
                       {index === selectedAnswer ? " · သင်ရွေးထားသောအဖြေ" : ""}
                     </span>
                   </div>
-                  <p lang="my">{explanation}</p>
+                  <p lang="my">{explanationBody(explanation)}</p>
                 </li>
               ))}
             </ol>

@@ -10,9 +10,33 @@ import {
   kanjiExercises,
   resolveExercises,
   exercisesForView,
+  exercisesForScope,
+  ALL_CHAPTERS_SCOPE,
   saveExercise,
   unassignExercises,
 } from "../src/exerciseContent.js";
+
+test("exercise scope selects the current chapter, its subchapter, or all available chapters of one study tab", () => {
+  const records = [
+    { _id: "first", chapterId: "one", studyTab: "Grammar" },
+    { _id: "section", chapterId: "one", subchapterId: "one-a", studyTab: "Grammar" },
+    { _id: "second", chapterId: "two", studyTab: "Grammar" },
+    { _id: "deleted", chapterId: "gone", studyTab: "Grammar" },
+    { _id: "kanji", chapterId: "one", studyTab: "Kanji" },
+    { _id: "vocab-first", chapterId: "one", studyTab: "Vocab" },
+    { _id: "vocab-section", chapterId: "one", subchapterId: "one-a", studyTab: "Vocab" },
+    { _id: "vocab-second", chapterId: "two", studyTab: "Vocab" },
+  ];
+  const chapters = [{ id: "one" }, { id: "two" }];
+  const ids = (scope, tab = "Grammar") => exercisesForScope(records, tab, "one", scope, chapters).map(item => item._id);
+  assert.deepEqual(ids(""), ["first", "section"]);
+  assert.deepEqual(ids("one-a"), ["section"]);
+  assert.deepEqual(ids(ALL_CHAPTERS_SCOPE), ["first", "section", "second"]);
+  assert.deepEqual(ids(ALL_CHAPTERS_SCOPE, "Kanji"), ["kanji"]);
+  assert.deepEqual(ids("", "Vocab"), ["vocab-first", "vocab-section"]);
+  assert.deepEqual(ids("one-a", "Vocab"), ["vocab-section"]);
+  assert.deepEqual(ids(ALL_CHAPTERS_SCOPE, "Vocab"), ["vocab-first", "vocab-section", "vocab-second"]);
+});
 
 const base = vocabularyExercises({
   main: [

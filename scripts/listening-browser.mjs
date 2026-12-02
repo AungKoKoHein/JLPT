@@ -12,7 +12,7 @@ const server = await createServer({ configFile: false, logLevel: 'error', plugin
   configureServer(server) {
     server.middlewares.use('/__practice-check', async (_req, res) => {
       res.setHeader('Content-Type', 'text/html');
-      res.end(await server.transformIndexHtml('/__practice-check', `<html><head><meta name="viewport" content="width=device-width, initial-scale=1"></head><body><div id="root"></div><script type="module">import React from 'react';import{createRoot}from'react-dom/client';import AwsApp from '/src/ListeningPractice.jsx';import '/src/app.css';import '/src/design.css';createRoot(document.getElementById('root')).render(React.createElement(AwsApp));</script></body></html>`));
+      res.end(await server.transformIndexHtml('/__practice-check', `<html><head><meta name="viewport" content="width=device-width, initial-scale=1"></head><body><div id="root"></div><script type="module">import React from 'react';import{createRoot}from'react-dom/client';import AwsApp from '/src/ListeningPractice.jsx';import '/src/app.css';import '/src/design.css';const root=createRoot(document.getElementById('root'));window.renderListening=(props={})=>root.render(React.createElement(AwsApp,props));window.renderListening();</script></body></html>`));
     });
   },
 }], server: { host: '127.0.0.1', port: 0 } });
@@ -38,6 +38,7 @@ try {
   const until = async (expression) => { for (let i = 0; i < 100; i++) { if (await evaluate(expression)) return; await new Promise(resolve => setTimeout(resolve, 100)); } throw Error(`Timed out: ${expression}`); };
   const click = (text) => evaluate(`[...document.querySelectorAll('button')].find(b=>b.textContent.trim()===${JSON.stringify(text)}).click()`);
   await cdp('Page.enable');
+  await cdp('Runtime.enable');
   await cdp('Emulation.setDeviceMetricsOverride', { width: 1440, height: 1000, deviceScaleFactor: 1, mobile: false });
   await cdp('Page.navigate', { url: `http://127.0.0.1:${server.config.server.port}/__practice-check` });
 
@@ -59,6 +60,15 @@ try {
   await click('← Previous');
   assert.equal(await evaluate(`document.querySelector('.listening-options input').checked`),true);
   assert.equal(await evaluate(`document.querySelector('.listening-notes textarea').value`),'Test listening note');
+  // Rerender the real child with each control state; keep the saved answer.
+  await evaluate('window.renderListening({showReadings:true,showKanji:true})');
+  await until("document.querySelector('.listening-directions').textContent.includes('（')");
+  assert.equal(await evaluate("document.querySelector('.listening-options input').checked"),true);
+  await evaluate('window.renderListening({showReadings:false,showKanji:false})');
+  await until("!/[\u3400-\u9fff]/u.test(document.querySelector('.listening-directions').textContent)");
+  assert.equal(await evaluate("document.querySelector('.listening-notes textarea').value"),'Test listening note');
+  await evaluate('window.renderListening({showReadings:false,showKanji:true})');
+  await until("document.querySelector('.listening-directions').textContent.includes('問題')");
   const manifest=JSON.parse(fs.readFileSync(path.resolve('src/n3Listening201612.json'),'utf8'));
   for(const section of manifest.sections) {
     await evaluate(`document.querySelectorAll('.listening-sections button')[${section.number-1}].click()`);

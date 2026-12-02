@@ -32,7 +32,7 @@ function validateBank(value) {
   }));
 }
 
-export default function Practice({ isEditor = false, showReadings = false, showKanji = true }) {
+export default function Practice({ isEditor = false, showReadings = false, showKanji = true, showMyanmar = true }) {
   const { questions: flaggedQuestions } = useN3FlaggedQuestions();
   const [activeFlagged, setActiveFlagged] = useState(null);
   const [sets, setSets] = useState(bundledSets);
@@ -79,7 +79,7 @@ export default function Practice({ isEditor = false, showReadings = false, showK
   };
 
   if (active?.questions.length) return <StudySessionView label="Practice" onQuit={() => { setActiveId(null); setActiveFlagged(null); }}>
-    <PracticeSession key={active.id} autoScroll showReadings={showReadings} showKanji={showKanji} questions={active.questions} title={`JLPT N3 · ${active.title}`} source={active.sourceRange ? `FULL-26-DE-日本語能力試験N3.pdf · pages ${active.sourceRange}` : null} />
+    <PracticeSession key={active.id} autoScroll showReadings={showReadings} showKanji={showKanji} showMyanmar={showMyanmar} questions={active.questions} title={`JLPT N3 · ${active.title}`} source={active.sourceRange ? `FULL-26-DE-日本語能力試験N3.pdf · pages ${active.sourceRange}` : null} />
   </StudySessionView>;
 
   if (!availableSets.length) return <article className="mock-exam-panel"><h2>Practice categories</h2><p>No questions available.</p></article>;

@@ -1,8 +1,9 @@
+import { practiceChoiceExplanation } from "./practiceChoiceExplanations.js";
 import { savedPracticeExplanation } from "./savedPracticeExplanations.js";
 
 // All explanations are bundled study content. Opening this modal never calls AI.
 export async function loadPracticeExplanation(question) {
-  const result = savedPracticeExplanation(question);
+  const result = savedPracticeExplanation(question) ?? practiceChoiceExplanation(question);
   if (result) return result;
   const error = new Error("explanation-not-ready");
   error.code = "explanation-not-ready";

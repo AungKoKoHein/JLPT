@@ -24,3 +24,5 @@
 @keyframes kanji-write { from { stroke-dashoffset:1; } to { stroke-dashoffset:0; } }
 @media(prefers-reduced-motion:reduce) { .kanji-stroke-active { animation:none; } }
 @media(max-width:700px) { .kanji-layout-prototype { grid-template-columns:1fr; } .kanji-layout-prototype>.kanji-writing { grid-column:1; grid-row:auto; width:fit-content; max-width:100%; } .kanji-study-item.layout-prototype .kanji-study-card { padding:16px; } }
+.kanji-example-reading-type { display:inline-block; margin:0 8px 6px 0; color:var(--accent); font-size:12px; font-weight:700; }
+.kanji-example-usage-note { display:inline-block; color:var(--muted); font-size:12px; }

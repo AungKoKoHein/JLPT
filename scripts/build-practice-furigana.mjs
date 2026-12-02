@@ -1,3 +1,4 @@
+import { repairReviewedFurigana } from '../src/reviewedFurigana.js';
 // Offline generation keeps the morphological dictionary out of the browser.
 import fs from "node:fs/promises";
 import kuromoji from "kuromoji";
@@ -121,4 +122,5 @@ visit(archivePracticeSets);
 visit("正解");
 console.log(JSON.stringify({ strings: Object.keys(output).length, unknown: [...unknown] }));
 if (unknown.size) throw new Error("Add reviewed readings for the unknown tokens above.");
+for (const key of Object.keys(output)) output[key] = repairReviewedFurigana(output[key]);
 await fs.writeFile("src/practiceFurigana.json", JSON.stringify(output, null, 2) + "\n");

@@ -1,5 +1,7 @@
+import { vocabularyText } from './vocabularyText.js';
 import KanjiWriting from "./KanjiWriting.jsx";
-import { displayKanji, hideReadings } from "./studyText.js";
+import { kanjiChapterTitle } from './chapterMyanmar.js';
+import { kanjiStudyExamples, kanjiStudyMeaning } from './kanjiStudyExamples.js';
 import { kanjiExamples, kanjiExampleText, kanjiCardReadings } from "./kanjiContent.js";
 import { hasVisibleChapterContent } from "./chapterVisibility.js";
 import useShuffledCards from "./useShuffledCards.js";
@@ -9,9 +11,7 @@ import Exercises from "./Exercises.jsx";
 import SidebarToggle from "./SidebarToggle.jsx";
 import SearchFeedback from "./SearchFeedback.jsx";
 import SubchapterNav, { subchapterTargetId } from "./SubchapterNav.jsx";
-import { exercisesForView } from "./exerciseContent.js";
-import { getN2KanjiLessons } from "./n2KanjiLessons.js";
-import { N2LessonExamples } from "./N2KanjiLessonContent.jsx";
+import { ALL_CHAPTERS_SCOPE, exercisesForScope } from "./exerciseContent.js";
 export const getKanjiChapterOptions = (chapters) => chapters.map(({ id, number, title, sections }) => ({
   id,
   number,
@@ -56,18 +56,20 @@ const matchesSearch = (value, query) => {
   return normalizeSearchText(value).includes(q);
 };
 const displayText = (text, showReadings, showKanji = true) =>
-  displayKanji(showReadings ? text : hideReadings(text), showKanji);
+  vocabularyText(text, showReadings, showKanji);
 
 function KanjiBookEntry({ card, showReadings, showKanji, showKanjiReadings, showMyanmar, showKakikata, layoutPrototype }) {
   const readings = kanjiCardReadings(card);
   return <div className={`kanji-study-card${layoutPrototype ? " kanji-layout-prototype" : ""}`}>
-    <p className="kanji-study-heading"><strong lang="ja">{displayText(card.kanji, showReadings, showKanji)}</strong>{showMyanmar && <span lang="my"> - {card.meaning}</span>}</p>
+    <p className="kanji-study-heading"><strong lang="ja">{displayText(card.kanji, false, showKanji)}</strong>{showMyanmar && <span lang="my"> - {kanjiStudyMeaning(card)}</span>}</p>
     {showKanjiReadings && <div lang="ja" className="kanji-study-readings">
       <p>(on) - {readings.map((reading) => reading.on).filter(Boolean).join("・") || "—"}</p>
       <p>(kun) - {readings.map((reading) => reading.kun).filter(Boolean).join("・") || "—"}</p>
     </div>}
     <ol className="kanji-examples">
-      {kanjiExamples(card).filter((example) => example.japanese || example.myanmar).map((example, index) => <li key={index}>
+      {kanjiStudyExamples(card).filter((example) => example.japanese || example.myanmar).map((example, index) => <li key={index}>
+        {showKanjiReadings && example.readingType && <span className="kanji-example-reading-type">{example.readingType==='on'?'(on) 音読み':'(kun) 訓読み'} · {example.readingCharacter}</span>}
+        {showMyanmar && example.usageNote && <span className="kanji-example-usage-note" lang="my">အဘိဓာန် / စာပေအသုံး</span>}
         <p lang="ja">{displayText(kanjiExampleText(card, example), showReadings, showKanji)}</p>
         {showMyanmar && example.myanmar && <p lang="my">{example.myanmar}</p>}
       </li>)}
@@ -89,8 +91,8 @@ function KanjiFlashcard({ card, showReadings, showKanji, showKanjiReadings, show
     >
       <span className="flash-inner">
         <span className="face front" aria-hidden={flipped}>
-          <strong lang="ja" className="kanji-character">{displayText(card.kanji, showReadings, showKanji)}</strong>
-          {showMyanmar && <span className="meaning" lang="my">{card.meaning}</span>}
+          <strong lang="ja" className="kanji-character">{displayText(card.kanji, false, showKanji)}</strong>
+          {showMyanmar && <span className="meaning" lang="my">{kanjiStudyMeaning(card)}</span>}
           {card.strokes && <span className="hint">{card.strokes} strokes</span>}
           {showKanjiReadings && readings.map((reading, index) => (
             <span className="kanji-reading-summary" key={index}>
@@ -102,8 +104,9 @@ function KanjiFlashcard({ card, showReadings, showKanji, showKanjiReadings, show
           ))}
         </span>
         <span className="face back" aria-hidden={!flipped}>
-          {kanjiExamples(card).map((example, index) => (
+          {kanjiStudyExamples(card).map((example, index) => (
             <span className="kanji-word" key={index}>
+              {showKanjiReadings && example.readingType && <span className="kanji-example-reading-type">{example.readingType==='on'?'(on) 音読み':'(kun) 訓読み'} · {example.readingCharacter}</span>}
               {example.japanese && <span className="example" lang="ja">{displayText(kanjiExampleText(card, example), showReadings, showKanji)}</span>}
               {showMyanmar && example.myanmar && <span className="kanji-word-explanation" lang="my">{example.myanmar}</span>}
             </span>
@@ -172,7 +175,6 @@ export default function Kanji({
   const selected =
     filteredChapters.find((chapter) => chapter.id === active) ??
     filteredChapters[0];
-  const n2Lessons = getN2KanjiLessons(selected);
   const baseCards = [];
   const customCards = resolvedCards.filter((card) => card.chapterId === selected?.id && !card.subchapterId);
   const customSubchapters = (content.subchapters ?? []).filter(
@@ -184,7 +186,9 @@ export default function Kanji({
     ...customSubchapters,
   ].filter((section) => !content.deletedSubchapters.includes(section.id)).map((section) => ({ ...section, ...content.chapterOverrides[section.id] }));
   const exerciseAssignment = exerciseSubchapters.find((section) => section.id === exerciseScope);
-  const exercises = exercisesForView(allExercises, "Kanji", selected?.id, exerciseAssignment?.id);
+  const allChapterExercises = exerciseScope === ALL_CHAPTERS_SCOPE;
+  const activeExerciseScope = allChapterExercises ? ALL_CHAPTERS_SCOPE : exerciseAssignment?.id ?? "";
+  const exercises = exercisesForScope(allExercises, "Kanji", selected?.id, activeExerciseScope, allChapters);
   const cards = [...baseCards, ...customCards, ...customSubchapters.flatMap((section) => customCardsForSubchapter(section.id))]
     .filter((card) => !(content.deletedKanjiCards ?? []).includes(card._id))
     .filter((card) =>
@@ -281,7 +285,7 @@ export default function Kanji({
               <span className="chapter-compact-number" aria-hidden="true">{chapter.number || filteredChapters.findIndex(item => item.id === chapter.id) + 1}</span>
               <span className="chapter-full-label">Chapter {chapter.number}</span>
               <strong>
-                {displayText(chapter.title.split(" / ").filter((part) => !/\p{Script=Myanmar}/u.test(part)).join(" / "), showReadings, showKanji)}
+                {displayText(kanjiChapterTitle(chapter, showMyanmar), showReadings, showKanji)}
               </strong>
             </button>
           ))}
@@ -291,7 +295,7 @@ export default function Kanji({
           {selected ? (
             <>
               <p className="eyebrow">Chapter {selected.number} · Kanji</p>
-              <h2>{displayText([selected.title, showMyanmar ? selected.titleMyanmar : ""].filter(Boolean).join(" / ").split(" / ").filter((part) => showMyanmar || !/\p{Script=Myanmar}/u.test(part)).join(" / "), showReadings, showKanji)}</h2>
+              <h2>{displayText(kanjiChapterTitle(selected, showMyanmar), showReadings, showKanji)}</h2>
               <div className="tools">
                 <button
                   type="button"
@@ -385,26 +389,17 @@ export default function Kanji({
                             <div className="vocab-section-heading">
                               <div>
                             <h3 lang="ja" id={subchapterTargetId(`${selected.id}-section-${section.page}`)} tabIndex={-1}>
-                              {displayText(section.title, showReadings, showKanji)}
+                              {displayText(kanjiChapterTitle(section, showMyanmar), showReadings, showKanji)}
                             </h3>
                               </div>
                               {renderSubchapterActions(`${selected.id}-section-${section.page}`)}
                             </div>
                             <p className="note" lang="ja">
-                              {lessonCards.map((card) => card.kanji).join("、")}
+                              {displayText(lessonCards.map((card) => card.kanji).join("、"), showReadings, showKanji)}
                             </p>
                             <div className="cards">
                               {lessonCards.map(renderCard)}
                             </div>
-                            <N2LessonExamples
-                              lesson={n2Lessons.find(lesson => lesson.page === section.page)}
-                              showJapanese={showJapanese} showMyanmar={showMyanmar}
-                              showReadings={showReadings} showKanji={showKanji}
-                              onExercises={() => {
-                                setTab("exercises"); setExerciseScope(`${selected.id}-section-${section.page}`); setQuery("");
-                                requestAnimationFrame(() => { exerciseViewRef.current?.focus({ preventScroll: true }); exerciseViewRef.current?.scrollIntoView({ block: 'start', behavior: 'instant' }); });
-                              }}
-                            />
                           </section>
                         );
                       })
@@ -420,7 +415,7 @@ export default function Kanji({
                       <section className="kanji-lesson-group vocab-section" key={subchapter.id}>
                         <div className="vocab-section-heading">
                           <div>
-                            <h3 lang="ja" id={subchapterTargetId(subchapter.id)} tabIndex={-1}>{displayText(subchapter.title, showReadings, showKanji)}</h3>
+                            <h3 lang="ja" id={subchapterTargetId(subchapter.id)} tabIndex={-1}>{displayText(kanjiChapterTitle(subchapter, showMyanmar), showReadings, showKanji)}</h3>
                           </div>
                           {manageMode && isEditor && (
                             <div className="item-actions">
@@ -445,18 +440,19 @@ export default function Kanji({
                 <>
                   <label className="exercise-scope">
                     Show Exercises For
-                    <select value={exerciseAssignment?.id ?? ""} onChange={(event) => setExerciseScope(event.target.value)}>
-                      <option value="">Main Chapter - All Exercises</option>
+                    <select value={activeExerciseScope} onChange={(event) => setExerciseScope(event.target.value)}>
+                      <option value={ALL_CHAPTERS_SCOPE}>All Chapters - All Exercises</option>
+                      <option value="">Chapter {selected.number} - All Exercises</option>
                       {exerciseSubchapters.map((section) => <option key={section.id} value={section.id}>Sub Chapter {section.number}: {section.title}</option>)}
                     </select>
                   </label>
                   <div ref={exerciseViewRef} tabIndex={-1}>
                   <Exercises
-                    key={`${selected.id}:${exerciseAssignment?.id ?? "all"}`}
+                    key={`${selected.id}:${activeExerciseScope || "chapter"}`}
                     exercises={exercises}
                     showReadings={showReadings} showKanji={showKanji}
                     showMyanmar={showMyanmar}
-                    assignmentLabel={exerciseAssignment?.title}
+                    assignmentLabel={allChapterExercises ? "All chapters" : exerciseAssignment?.title}
                     onAdd={canEdit ? () => openEditor("exercise", "add", { studyTab: "Kanji", chapterId: selected.id, subchapterId: exerciseAssignment?.id ?? "" }) : undefined}
                     onEdit={manageMode && isEditor ? (item) => openEditor("exercise", "edit", item) : undefined}
                     onDelete={manageMode && isEditor ? (item) => deleteRecord("exercise", item) : undefined}

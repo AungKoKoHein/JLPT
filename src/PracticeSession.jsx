@@ -7,8 +7,10 @@ import { practiceQuestionGroups, problemInstruction, scrollToQuestion, starLayou
 import './n3QuestionLayout.css';
 import useN3FlaggedQuestions from './useN3FlaggedQuestions.jsx';
 import useQuestionNavigation from './useQuestionNavigation.js';
+import { n3PracticeMyanmar, n3PracticeChoiceMyanmar } from './n3PracticeMyanmar.js';
+import { explanationBody, practiceChoiceExplanation } from './practiceChoiceExplanations.js';
 
-export default function PracticeSession({ questions, title, showReadings = false, showKanji = true, autoScroll = false }) {
+export default function PracticeSession({ questions, title, showReadings = false, showKanji = true, showMyanmar = true, autoScroll = false }) {
   const display = (text) => practiceText(text, showReadings, showKanji);
   const { isFlagged, toggleFlag, error: flagError } = useN3FlaggedQuestions();
   const [selected, setSelected] = useState(0);
@@ -22,6 +24,8 @@ export default function PracticeSession({ questions, title, showReadings = false
   useQuestionNavigation(questionCard, selected, !results);
   useEffect(() => { if (autoScroll) scrollToQuestion(questionCard.current); }, [autoScroll]);
   const question = questions[selected];
+  const explanationAnswer = Number.isInteger(question.answer)
+    ? practiceChoiceExplanation(question)?.suggestedAnswer ?? question.answer : null;
   const completed = questions.filter((item) => checked[item.id]).length;
   const correct = questions.filter((item) => checked[item.id] && answers[item.id] === item.answer).length;
   const isChecked = Boolean(checked[question.id]);
@@ -59,13 +63,22 @@ export default function PracticeSession({ questions, title, showReadings = false
         <button type="button" className="reading-finish-button" onClick={() => setResults(true)}>Finish and view results</button>
       </nav></details></div>
           {question.problem && <h4 lang="ja" className="practice-problem-heading">{display(problemInstruction(question))}</h4>}
+          {showMyanmar && n3PracticeMyanmar(problemInstruction(question)) && <p className="practice-myanmar" lang="my">{n3PracticeMyanmar(problemInstruction(question))}</p>}
           <h4 lang="ja" className="practice-question-prompt"><QuestionPrompt question={question} showReadings={showReadings} showKanji={showKanji} /></h4>
+          {showMyanmar && (question.promptMyanmar || n3PracticeMyanmar(question.prompt)) && <p className="practice-myanmar practice-question-myanmar" lang="my">{question.promptMyanmar || n3PracticeMyanmar(question.prompt)}</p>}
           {question.questionImage && <img className="practice-key-image" src={question.questionImage} alt={`Question ${question.number} and its four choices`} />}
 
           {question.sourceIssue && <p className="reading-note" role="note">{question.sourceIssue}</p>}
           {question.passage && <div className="reading-passage-text" lang="ja">{display(question.passage)}</div>}
+          {showMyanmar && question.passage && (question.passageMyanmar || n3PracticeMyanmar(question.passage)) && <div className="reading-passage-text practice-myanmar" lang="my">{question.passageMyanmar || n3PracticeMyanmar(question.passage)}</div>}
           {question.target && !question.prompt.includes(question.target) && <p className="mock-target" lang="ja">{display(question.target)}</p>}
-          {!starLayout(question.prompt) && <ol className="n3-source-options" type="A" lang="ja">{question.choices.map((choice, index) => <li key={index}>{display(choice)}</li>)}</ol>}
+          {(!starLayout(question.prompt) || showMyanmar || isChecked) && <ol className="n3-source-options" type="A" lang="ja">{question.choices.map((choice, index) => <li key={index}>{display(choice)}{isChecked && n3PracticeChoiceMyanmar(question,index) && <div className={`practice-myanmar practice-choice-explanation ${explanationAnswer == null ? 'answer-unscored' : index === explanationAnswer ? 'answer-correct' : 'answer-incorrect'}`} lang="my">
+            <div className="practice-choice-explanation-heading">
+              <span className="practice-explanation-status" lang="en">{explanationAnswer == null ? 'Explanation' : index === explanationAnswer ? '✓ Correct answer' : '× Incorrect choice'}</span>
+              {index === answers[question.id] && <span className="practice-explanation-selected" lang="en">Your choice</span>}
+            </div>
+            <p>{explanationBody(n3PracticeChoiceMyanmar(question,index))}</p>
+          </div>}</li>)}</ol>}
           </div><div className="practice-response-panel"><div className="practice-response-heading"><strong>Choose your answer</strong><div className="practice-response-tools"><button type="button" ref={explanationButton} className="secondary-button practice-explanation-button" disabled={!isChecked} aria-haspopup="dialog" onClick={() => setExplanationOpen(true)}>Show explanations</button><span className="practice-mode-badge">Practice mode</span></div></div>
           {starLayout(question.prompt) ? <StarAnswer key={question.id} question={question} value={arrangements[question.id]} disabled={isChecked} checked={isChecked} display={display} onChange={(order, answer) => { setArrangements(current => ({ ...current, [question.id]: order })); setAnswers(current => ({ ...current, [question.id]: answer })); if (order.every(item => item != null)) setChecked(current => ({ ...current, [question.id]: true })); }} /> : <fieldset className={`reading-answer-list${compactChoices ? " practice-short-answers" : ""}`} disabled={isChecked}>
             <legend>Select one answer</legend>

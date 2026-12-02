@@ -1,3 +1,4 @@
+import { repairReviewedFurigana } from '../src/reviewedFurigana.js';
 // Offline contextual readings: no dictionary download or tokenization in the UI.
 // Optional argument: a read-only Firebase snapshot, including current owner edits.
 import fs from 'node:fs/promises';
@@ -71,4 +72,5 @@ for(const content of sources) {
 }
 console.log(JSON.stringify({liveCards,liveExampleSentences:liveExamples.size,uniqueJapaneseFields:Object.keys(output).length,unknown:[...unknown]},null,2));
 if(unknown.size) throw Error('Review unknown vocabulary readings before generating the map.');
+for (const key of Object.keys(output)) output[key] = repairReviewedFurigana(output[key]);
 await fs.writeFile('src/vocabularyFurigana.json',JSON.stringify(output,null,2)+'\n');
