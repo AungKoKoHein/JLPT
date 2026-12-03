@@ -1095,7 +1095,7 @@ function App({ level }) {
             <SearchFeedback query={chapterQuery} count={filteredChapters.length} noun="chapter" />
           </label>
           <label htmlFor="vocab-search" className="desktop-vocab-search">
-            Search every {studyLabel} card
+            Search {studyLabel}
             <input
               id="vocab-search"
               className={`${vocabQuery.trim() ? (vocabResults.length ? "search-box has-results" : "search-box no-results") : "search-box"}${tab === "exercises" ? " search-box-readonly" : ""}`}
@@ -1155,7 +1155,7 @@ function App({ level }) {
             </div>
           </aside>
           <label htmlFor="mobile-vocab-search" className="mobile-vocab-search">
-            Search every {studyLabel} card
+            Search {studyLabel}
             <input
               id="mobile-vocab-search"
               className={`${vocabQuery.trim() ? (vocabResults.length ? "search-box has-results" : "search-box no-results") : "search-box"}${tab === "exercises" ? " search-box-readonly" : ""}`}

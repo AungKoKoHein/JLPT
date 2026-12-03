@@ -3,7 +3,7 @@ import { routesForLevel, levelFromPath, studyTabFromPath } from './studyRoutes.j
 export const viewerTabGroups = [
   {level:'n3',label:'JLPT N3',tabs:['Vocab','Grammar','Kanji','Listening','Reading','Mock exam','Practice']},
   {level:'n2',label:'JLPT N2',tabs:['Vocab','Grammar','Kanji','Reading','Mock exam']},
-  {level:'aws',label:'AWS',tabs:['Part 1','Part 2','Part 3','Part 4','Practice']},
+  {level:'aws',label:'AWS',tabs:['Part 1','Part 2','Part 3','Part 4','Practice','Mock exam']},
 ].map(group=>({...group,tabs:group.tabs.map(label=>({label,path:routesForLevel(group.level)[label],key:routesForLevel(group.level)[label].slice(1).replaceAll('/','-')}))}));
 const knownKeys=new Set(viewerTabGroups.flatMap(group=>group.tabs.map(tab=>tab.key)));
 export function validateTabAccess(value) {

@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
 import ThemeToggle from "./ThemeToggle.jsx";
 
-export default function StudySessionView({ label, onQuit, children }) {
+export default function StudySessionView({ label, onQuit, children, quitLabel }) {
   const quitButton = useRef(null);
   useEffect(() => {
     const previousFocus = document.activeElement;
@@ -24,7 +24,7 @@ export default function StudySessionView({ label, onQuit, children }) {
       <strong>{label}</strong>
       <div className="study-session-toolbar-actions"><div data-session-controls />
       <ThemeToggle />
-      <button ref={quitButton} type="button" className="secondary-button" onClick={onQuit}>Quit {label === "Practice" ? "practice" : label === "Reading" ? "reading" : "exam"}</button>
+      <button ref={quitButton} type="button" className="secondary-button" onClick={onQuit}>{quitLabel || `Quit ${label === "Practice" ? "practice" : label === "Reading" ? "reading" : "exam"}`}</button>
       </div>
     </header>
     <div className="study-session-content">{children}</div>

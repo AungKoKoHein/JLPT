@@ -1,4 +1,9 @@
 .aws-practice-session { max-width: 1440px; margin: 0 auto; }
+.aws-mock-exam .aws-source-body { padding: 0; }
+.aws-mock-exam .mock-answer-list label.correct { background: #e5f5eb; border: 2px solid #19804a; color: #155d39; }
+.aws-mock-exam .mock-answer-list label.incorrect { background: #fbeaea; border: 2px solid #b23b3b; color: #942d2d; }
+.aws-mock-exam .mock-answer-list:disabled label { cursor: default; }
+.aws-mock-exam .mock-question-meta h3 { margin: 0; }
 .aws-practice-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-bottom: 20px; }
 .aws-practice-toolbar .reading-note { margin: 0; }
 .aws-practice-toolbar select { min-height: 44px; }

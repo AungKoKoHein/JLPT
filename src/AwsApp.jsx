@@ -2,6 +2,7 @@ import React, { useContext, useEffect, useRef, useState } from 'react';
 import { StudyAccountControls, StudyAccountContext } from './StudyAccount.jsx';
 import StudySessionView from './StudySessionView.jsx';
 import AwsPracticeSession from './AwsPracticeSession.jsx';
+import AwsMockExam from './AwsMockExam.jsx';
 import { awsPracticeTitle, awsQuestions } from './awsPractice.js';
 import { routesForLevel, studyTabFromPath } from './studyRoutes.js';
 import SidebarToggle from './SidebarToggle.jsx';
@@ -14,7 +15,7 @@ import AwsExercises from './AwsExercises.jsx';
 import './dashboard.css';
 import './awsHandbook.css';
 
-const allTabs = ['Part 1', 'Part 2', 'Part 3', 'Part 4', 'Practice'];
+const allTabs = ['Part 1', 'Part 2', 'Part 3', 'Part 4', 'Practice', 'Mock exam'];
 const parts = {
   'Part 1': { chapters:awsChapters, title:'DESIGN SECURE ARCHITECTURES', my:'လုံခြုံသော AWS စနစ်ကို အဆင့်ဆင့် တည်ဆောက်ခြင်း', count:'အခန်း ၉ ခန်း' },
   'Part 2': { chapters:awsPart2Chapters, title:'DESIGN RESILIENT ARCHITECTURES', my:'Failure ဖြစ်သော်လည်း ဆက်လက်အသုံးပြုနိုင်သော AWS စနစ် တည်ဆောက်ခြင်း', count:'အခန်း ၈ ခန်း · Chapter 10–17' },
@@ -83,7 +84,7 @@ export default function AwsApp() {
       revealLesson(id);
     });
   }
-  if (active) return <StudySessionView label="Practice" onQuit={() => setActive(false)}><AwsPracticeSession language={exerciseLanguage} onLanguageChange={setExerciseLanguage} /></StudySessionView>;
+  if (active) return <StudySessionView label={tab === 'Mock exam' ? 'အစမ်းစာမေးပွဲ' : 'Practice'} quitLabel={tab === 'Mock exam' ? 'Quit exam' : undefined} onQuit={() => setActive(false)}>{tab === 'Mock exam' ? <AwsMockExam language={exerciseLanguage} onLanguageChange={setExerciseLanguage} /> : <AwsPracticeSession language={exerciseLanguage} onLanguageChange={setExerciseLanguage} />}</StudySessionView>;
 
   return <main className="study-dashboard aws-study-dashboard" data-show-sidebar={showSidebar}>
     <header className="study-page-header"><div className="study-page-heading">
@@ -100,7 +101,7 @@ export default function AwsApp() {
         }}>{item}</button>)}
     </nav>
     <section role="tabpanel" id="aws-study-panel" aria-labelledby={`aws-tab-${tabs.indexOf(tab)}`}>
-      {tab === 'Practice' ? <article className="mock-exam-panel">
+      {tab === 'Mock exam' ? <article className="mock-exam-panel mock-exam-lobby" lang="my"><header className="mock-lobby-hero"><div><div className="mock-exam-eyebrow">AWS SAA-C03</div><h2>အစမ်းစာမေးပွဲ</h2><p>လေ့ကျင့်ခန်းမေးခွန်းဘဏ်မှ မေးခွန်း ၆၀ ကို စာမေးပွဲ၏ ဘာသာရပ်အပိုင်းအလိုက် အချိုးကျ ရွေးချယ်ပေးပါသည်။ ဖြေဆိုမှုအသစ်တိုင်းတွင် မေးခွန်းများကို ကျပန်းအသစ်ရွေးပြီး အပိုင်းများကို ရောနှောစီစဉ်ပေးပါသည်။</p></div></header><div className="mock-exam-overview"><div><strong>၆၀</strong><span>မေးခွန်းအရေအတွက်</span></div><div><strong>၁၂၀ မိနစ်</strong><span>ဖြေဆိုချိန်</span></div><div><strong>အဖြေလွှာတင်ပြီးမှ</strong><span>အဖြေနှင့် ရှင်းလင်းချက်များကို ကြည့်နိုင်ပါသည်</span></div></div><p>လုံခြုံရေး ၁၈ ပုဒ်၊ စနစ်ခံနိုင်ရည် ၁၆ ပုဒ်၊ စွမ်းဆောင်ရည် ၁၄ ပုဒ်နှင့် ကုန်ကျစရိတ် ၁၂ ပုဒ် ပါဝင်ပါသည်။ ဘာသာရပ်အပိုင်းကို မေးခွန်းအကြောင်းအရာပေါ် အခြေခံ၍ ခန့်မှန်းခွဲခြားထားပါသည်။</p><p className="reading-note">ဤအစမ်းစာမေးပွဲတွင် မေးခွန်းတစ်ပုဒ်လျှင် နှစ်မိနစ်နှုန်းဖြင့် မေးခွန်း ၆၀ ကို ဖြေဆိုရပါမည်။ တရားဝင်စာမေးပွဲတွင် မေးခွန်း ၆၅ ပုဒ်ကို မိနစ် ၁၃၀ အတွင်း ဖြေဆိုရပါသည်။ အဖြေလွှာမတင်မီ မေးခွန်းများအကြား ပြောင်းကြည့်ခြင်း၊ အဖြေပြင်ခြင်းနှင့် ပြန်စစ်ရန် အမှတ်အသားပြုခြင်းတို့ လုပ်နိုင်ပါသည်။ ဖြေဆိုမှုမှ ထွက်လိုက်ပါက ယခုဖြေထားသမျှ ပျက်သွားပါမည်။</p><div className="mock-exam-actions"><button type="button" className="primary-button" onClick={() => setActive(true)}>Start mock exam</button></div></article> : tab === 'Practice' ? <article className="mock-exam-panel">
         <div className="mock-exam-eyebrow">AWS SAA-C03</div><h2>{awsPracticeTitle}</h2>
         <p>All {awsQuestions.length} questions from the PDF, including policy diagrams and multiple-answer questions.</p>
         <div className="mock-exam-overview"><div><strong>{awsQuestions.length}</strong><span>practice questions</span></div><div><strong>A–F</strong><span>Only each question’s options</span></div><div><strong>At your pace</strong><span>Letter-only answers</span></div></div>

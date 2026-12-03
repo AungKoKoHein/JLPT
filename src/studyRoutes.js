@@ -19,7 +19,7 @@ export function levelFromPath(pathname) {
   return /^\/n2(?:\/|$)/.test(pathname) ? "n2" : "n3";
 }
 export function routesForLevel(level) {
-  if (level === 'aws') return { 'Part 1': '/aws/part-1', 'Part 2': '/aws/part-2', 'Part 3': '/aws/part-3', 'Part 4': '/aws/part-4', Practice: '/aws/practice' };
+  if (level === 'aws') return { 'Part 1': '/aws/part-1', 'Part 2': '/aws/part-2', 'Part 3': '/aws/part-3', 'Part 4': '/aws/part-4', Practice: '/aws/practice', 'Mock exam': '/aws/mock-exam' };
   if (!["n2", "n3"].includes(level)) throw new Error("Unknown JLPT level");
   const routes = Object.fromEntries(Object.entries(studyRoutes).map(([tab, path]) => [tab, '/' + level + path]));
   if (level === "n3") {
