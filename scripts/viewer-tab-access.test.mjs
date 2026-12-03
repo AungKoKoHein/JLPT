@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {canViewTab,canViewPath,effectiveTabAccess,permittedTabs,validateTabAccess,viewerTabGroups} from '../src/viewerTabAccess.js';
 import {validateAccountEdit} from '../server/viewerAccountValidation.js';
+const totalTabs = viewerTabGroups.reduce((total, group) => total + group.tabs.length, 0);
 
 test('every permission combination applies identically to existing and newly saved profiles',()=> {
   for(const group of viewerTabGroups) for(let mask=0;mask<2**group.tabs.length;mask++) {
@@ -16,11 +17,11 @@ test('every permission combination applies identically to existing and newly sav
       assert.equal(canViewPath(stored,tab.path),expected);
     }
   }
-  for(const policy of [undefined,null,{mode:'all'}]) assert.equal(permittedTabs(policy).length,17);
+  for(const policy of [undefined,null,{mode:'all'}]) assert.equal(permittedTabs(policy).length,totalTabs);
 });
 
 test('legacy viewers retain access, explicit restrictions are subject-specific, and malformed policies fail closed',()=> {
-  assert.equal(permittedTabs(undefined).length,17);
+  assert.equal(permittedTabs(undefined).length,totalTabs);
   const access={mode:'selected',tabs:{'n3-listening':true,'aws-part-3':true,'n3-vocab':false}};
   assert.deepEqual(permittedTabs(access).map(tab=>tab.path),['/n3/listening','/aws/part-3']);
   assert.equal(canViewTab(access,'n3','Listening'),true);

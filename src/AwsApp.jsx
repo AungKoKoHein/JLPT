@@ -11,6 +11,7 @@ import { awsHandbookSource as source, awsChapters } from './awsChapters.js';
 import { awsPart2Chapters } from './awsPart2Chapters.js';
 import { awsPart3Chapters, awsPart4Chapters } from './awsPerformanceCostChapters.js';
 import AwsChapterBody from './AwsChapterBody.jsx';
+import AwsBeginnerGuide from './AwsBeginnerGuide.jsx';
 import AwsExercises from './AwsExercises.jsx';
 import './dashboard.css';
 import './awsHandbook.css';
@@ -22,6 +23,8 @@ const parts = {
   'Part 3': { chapters:awsPart3Chapters, title:'DESIGN HIGH-PERFORMING ARCHITECTURES', my:'စွမ်းဆောင်ရည်ကောင်းသော AWS စနစ် တည်ဆောက်ခြင်း', count:'အခန်း ၈ ခန်း · Chapter 18–25' },
   'Part 4': { chapters:awsPart4Chapters, title:'DESIGN COST-OPTIMIZED ARCHITECTURES', my:'ကုန်ကျစရိတ်ကို ထိရောက်စွာ စီမံထားသော AWS စနစ် တည်ဆောက်ခြင်း', count:'အခန်း ၅ ခန်း · Chapter 26–30' },
 };
+const allAwsChapters = Object.values(parts).flatMap(part => part.chapters);
+const partForChapter = id => Object.keys(parts).find(part => parts[part].chapters.some(chapter => chapter.id === id));
 
 export default function AwsApp() {
   const account=useContext(StudyAccountContext);
@@ -84,6 +87,17 @@ export default function AwsApp() {
       revealLesson(id);
     });
   }
+  function openBeginnerChapter(id) {
+    const nextPart = partForChapter(id);
+    if (!nextPart || !canView('aws', nextPart)) return;
+    setSelectedChapters(current => ({...current, [nextPart]: id}));
+    setLessonView('lesson');
+    if (nextPart !== tab) selectTab(nextPart);
+    requestAnimationFrame(() => {
+      lessonHeading.current?.focus({preventScroll: true});
+      lessonHeading.current?.scrollIntoView({block: 'start'});
+    });
+  }
   if (active) return <StudySessionView label={tab === 'Mock exam' ? 'အစမ်းစာမေးပွဲ' : 'Practice'} quitLabel={tab === 'Mock exam' ? 'Quit exam' : undefined} onQuit={() => setActive(false)}>{tab === 'Mock exam' ? <AwsMockExam language={exerciseLanguage} onLanguageChange={setExerciseLanguage} /> : <AwsPracticeSession language={exerciseLanguage} onLanguageChange={setExerciseLanguage} />}</StudySessionView>;
 
   return <main className="study-dashboard aws-study-dashboard" data-show-sidebar={showSidebar}>
@@ -122,7 +136,7 @@ export default function AwsApp() {
                 onClick={() => setLessonView('exercises')} onKeyDown={event => { if (['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) { event.preventDefault(); const view=event.key==='End'?'exercises':'lesson'; setLessonView(view); document.getElementById(`aws-view-${view}`)?.focus(); } }}>{({my:'လေ့ကျင့်ခန်းများ',en:'Exercises',ja:'練習問題'})[exerciseLanguage]}</button>
             </div>
             <div id="aws-chapter-view" role="tabpanel" aria-labelledby={`aws-view-${lessonView}`}>
-              {lessonView==='lesson' ? <AwsChapterBody key={lesson.id} blocks={lesson.blocks} /> :
+              {lessonView==='lesson' ? <React.Fragment key={lesson.id}><AwsBeginnerGuide chapter={lesson} part={tab} chapters={allAwsChapters} onOpenChapter={openBeginnerChapter} canOpenChapter={id => canView('aws', partForChapter(id))} /><AwsChapterBody blocks={lesson.blocks} /></React.Fragment> :
                 <AwsExercises chapter={lesson} language={exerciseLanguage} onLanguageChange={setExerciseLanguage} progress={exerciseProgress} onProgressChange={setExerciseProgress} />}
             </div>
             <nav className="aws-lesson-pagination" aria-label="Chapter navigation"><button type="button" disabled={lessonIndex === 0} onClick={() => selectLesson(chapters[lessonIndex - 1].id)}>ရှေ့အခန်း</button><span>{lessonIndex + 1} / {chapters.length}</span><button type="button" disabled={lessonIndex === chapters.length - 1} onClick={() => selectLesson(chapters[lessonIndex + 1].id)}>နောက်အခန်း</button></nav>

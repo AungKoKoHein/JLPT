@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-03",
+  "target": "https://japanese-study-akkh.vercel.app",
+  "assessmentType": "Bounded non-destructive external checks plus local source and dependency review",
+  "summary": "No anonymous database access or unauthorized account mutation was demonstrated in the checks performed. Public study-content exposure and missing browser hardening were confirmed. Dependency advisories and authenticated-control weaknesses require remediation and further validation. This is not a complete penetration test or a certification that the site is secure.",
+  "scope": {
+    "live": ["HTTPS redirect and response headers", "Six sensitive-file paths", "Account endpoint methods without credentials and with an invalid bearer token", "Seven anonymous Realtime Database paths", "Public JavaScript bundles and one source-map URL"],
+    "local": ["Realtime Database rules", "Account-management authorization and validation", "Client session and tab controls", "Production dependency tree and npm advisory database", "13 account-management and tab-access tests"],
+    "excluded": ["Valid user sessions or authenticated production exploitation", "Account creation", "Production data writes", "Password guessing or brute force", "Load or denial-of-service payloads", "Cloud IAM and Firebase Authentication console configuration", "Full git-history secret scan", "All static-media and storage-bucket access policies"],
+    "workingTreeNote": "The beginner-guide changes remain local. Live observations describe the currently deployed site; source-review findings are identified separately."
+  },
+  "findings": [
+    {
+      "id": "SEC-01",
+      "severity": "moderate",
+      "status": "confirmed live; documented design limitation",
+      "check": "Study-content confidentiality and tab restrictions",
+      "issue": "An anonymous request received the AWS JavaScript chunk with HTTP 200; it contained the first practice question's full prompt. Bundled lessons and question data can be downloaded independently of the sign-in screen. Shared database catalog reads check active membership but not individual tab grants. README explicitly documents that tab permissions are application navigation controls rather than data isolation.",
+      "impact": "The sign-in screen and selected-tab policy do not keep bundled study content private. This does not demonstrate exposure of user profiles, passwords, or personal exam histories.",
+      "evidence": ["artifacts/security-check-2026-12-03.json: Anonymous AWS lesson and question bundle; containsPracticeQuestionText=true", "src/awsPractice.js", "src/viewerTabAccess.js:18", "database.rules.json:51", "README.md:42"],
+      "recommendation": "If private course content is required, deliver it through authenticated APIs or appropriately partitioned database/storage paths that enforce membership and tab access. Keep protected material out of public bundles. If the existing sharing model is intentional, describe tab access as a navigation restriction."
+    },
+    {
+      "id": "SEC-02",
+      "severity": "moderate",
+      "status": "confirmed missing headers; exploit not performed",
+      "check": "Browser security headers",
+      "issue": "The production HTML response lacks Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, and Permissions-Policy. HTTPS redirection and HSTS are present.",
+      "impact": "No frame-ancestor policy was observed to prevent clickjacking. The missing CSP also removes a defense against script injection; absence alone is not proof of an XSS vulnerability.",
+      "evidence": ["artifacts/security-check-2026-12-03.json: Production home and headers", "vercel.json"],
+      "recommendation": "Set CSP frame-ancestors 'none' and a compatible X-Frame-Options policy, nosniff, and appropriate referrer and permissions policies. Design and test the remaining CSP directives with Firebase authentication, network connections, media, and app styling before enforcing them.",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/frame-ancestors"
+    },
+    {
+      "id": "SEC-03",
+      "severity": "high",
+      "status": "dependency advisories confirmed locally; production exploitability unproven",
+      "check": "Known vulnerable dependencies",
+      "issue": "npm audit --omit=dev reports 10 affected dependency entries: 2 critical and 8 high, including aggregate parent-package findings. These are package findings, not 10 independently demonstrated exploitable flaws. Installed versions include cross-spawn 7.0.6, websocket-driver 0.7.5, Vite 8.3.0, source-map-js 1.2.1, re2js 2.8.6, and an affected @grpc/grpc-js 1.9.16 under the Firebase Firestore dependency.",
+      "impact": "The cross-spawn advisory concerns Windows command spawning and is reached through @vercel/oidc -> @vercel/cli-exec -> execa; attacker-controlled command arguments were not found or demonstrated in the app. Vite and source-map tooling findings primarily concern development/build contexts here. The app uses browser Firebase Auth/Realtime Database and server Firebase Admin Auth; it does not expose a custom WebSocket server or an observed Firestore/gRPC endpoint. Direct production reachability remains to be validated.",
+      "evidence": ["artifacts/dependency-audit-2026-12-03.json", "package-lock.json", "npm ls cross-spawn websocket-driver @grpc/grpc-js re2js source-map-js vite --all", "src/firebase.js", "server/firebaseAdmin.js"],
+      "recommendation": "Update direct dependencies and supported transitive fixes, inspect any necessary overrides for compatibility, rebuild, and rerun functional and dependency checks. Prioritize critical advisories and tools used on the Windows development machine. Do not use npm audit fix --force blindly.",
+      "references": ["https://github.com/advisories/GHSA-ghv9-86vm-4v8m", "https://github.com/advisories/GHSA-c4gv-fww2-jp3r", "https://github.com/advisories/GHSA-m9gg-hp2v-232j"]
+    },
+    {
+      "id": "SEC-04",
+      "severity": "moderate",
+      "status": "source-review finding; authenticated test outstanding",
+      "check": "Server enforcement of device limits",
+      "issue": "The five-device gate is enforced by client registration code. Content reads and account API authorization are not bound to an admitted device slot. Slot IDs are client supplied and a user may delete their own slots. The database session fields also permit client-chosen startedAt numbers.",
+      "impact": "An otherwise authorized viewer can bypass browser registration logic when accessing resources they are already allowed to read. This is a device/account-sharing policy weakness, not an unauthenticated login or administrator bypass.",
+      "evidence": ["src/StudyAccess.jsx:259", "src/StudyAccess.jsx:277", "database.rules.json:110", "database.rules.json:115", "server/viewerAccounts.js:11"],
+      "recommendation": "If the device cap must be enforceable, admit and revoke sessions through a trusted backend and bind protected requests to that session. Treat a client-only cap as a usability feature rather than an access boundary."
+    },
+    {
+      "id": "SEC-05",
+      "severity": "moderate",
+      "status": "source-review finding; no oversized writes attempted",
+      "check": "Storage abuse, type safety, and field allowlists",
+      "issue": "Session slots validate required children but omit a child-field allowlist and a length bound on sessionId. Slot writes do not require an active profile. Personal exam records have per-field bounds, including a 1,000,000-character review bound, but no per-user record-count or write-rate quota. Profile fields and editor-owned content payload strings also lack several size bounds; those paths require elevated privileges.",
+      "impact": "An authenticated user can potentially consume excessive storage or write bandwidth in their own permitted subtree. This does not establish cross-user data access. Elevated-only unbounded fields have a smaller trust scope.",
+      "evidence": ["database.rules.json:107", "database.rules.json:111", "database.rules.json:112", "database.rules.json:183", "database.rules.json:66", "database.rules.json:90"],
+      "recommendation": "Add bounds and unknown-field rejection to user-writable session data, require active membership where appropriate, constrain timestamps, and enforce record retention and per-user quotas through a trusted backend. Preserve intentional deletion paths when tightening rules."
+    }
+  ],
+  "firebaseRulesAssessment": {
+    "score": 3,
+    "scale": "1 critical to 5 secure; source review only, not an emulator-verified score",
+    "summary": "Root defaults deny reads and writes. Role authority lives in protected editor/admin paths rather than user-submitted role fields. User histories are owner-scoped. Device controls and resource bounds need hardening; selected tabs are intentionally not database data isolation.",
+    "findings": [
+      {"check": "Authority source", "severity": "minor", "issue": "No self-assigned editor/admin grant was identified in the reviewed rules.", "recommendation": "Preserve protected role paths; test viewer, manager, inactive-user, and cross-user cases in the Realtime Database emulator."},
+      {"check": "Resource exhaustion/DoS", "severity": "moderate", "issue": "User-controlled session subtrees and per-user record volume lack comprehensive bounds.", "recommendation": "Apply the session schema and quota recommendations in SEC-05."}
+    ]
+  },
+  "passedChecks": [
+    "HTTP requests redirect to HTTPS; HSTS is present.",
+    "Missing and invalid account API credentials return 401 before account mutation.",
+    "Unsupported account endpoint methods return 405.",
+    "Initial anonymous reads to all seven tested database paths returned 401; six paths again returned 401 on retest. The mockExamRecords retest returned 429 and is not counted as an authorization result.",
+    "Six tested sensitive-file URLs returned 404.",
+    "The tested main-bundle source-map URL returned 404.",
+    "Nine local account-management tests and four local tab-access tests passed. These use mocks/source assertions and do not substitute for authenticated production or emulator testing."
+  ],
+  "changesMade": [
+    "Added a repeatable, bounded anonymous HTTP check script.",
+    "Corrected stale tab-access tests from a fixed 17-tab expectation to the current registered tab count after the AWS mock exam addition.",
+    "No application security fixes, dependency upgrades, cloud settings, or production data were changed during this assessment."
+  ],
+  "evidenceFiles": ["artifacts/security-check-2026-12-03.json", "artifacts/dependency-audit-2026-12-03.json", "scripts/security-check.mjs"]
+}

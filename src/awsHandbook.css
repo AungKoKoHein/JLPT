@@ -1,4 +1,24 @@
 .aws-study-dashboard #aws-study-panel { min-width:0; }
+.aws-beginner-guide { margin: 0 0 28px; padding: clamp(16px, 3vw, 26px); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 12px; background: var(--surface-muted); font-size: 1rem; line-height: 2; overflow-wrap: anywhere; }
+.aws-beginner-guide header h3 { margin: 4px 0 12px; font-size: 1.25rem; }
+.aws-beginner-guide > header { display: block; margin: 0 0 18px; padding: 0; min-height: 0; background: none; color: var(--ink); border: 0; border-radius: 0; box-shadow: none; text-align: left; }
+.aws-beginner-guide > header p { color: var(--muted); }
+.aws-beginner-guide h4 { margin: 24px 0 8px; font-size: 1.05rem; }
+.aws-beginner-guide p { margin: 8px 0 14px; }
+.aws-beginner-guide dl { margin: 12px 0; }
+.aws-beginner-guide dt { margin-top: 14px; font-weight: 700; color: var(--accent); }
+.aws-beginner-guide dd { margin: 4px 0 0; }
+.aws-beginner-guide ol { padding-left: 28px; }
+.aws-beginner-guide li { margin-bottom: 12px; }
+.aws-beginner-guide summary { cursor: pointer; font-weight: 650; }
+.aws-foundation-guide { padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.aws-beginner-prerequisites { margin-top: 18px; }
+.aws-beginner-prerequisites > div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.aws-beginner-prerequisites button { max-width: 100%; text-align: left; white-space: normal; font-size: .9rem; line-height: 1.9; }
+.aws-beginner-mistake, .aws-beginner-check { margin-top: 20px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.aws-beginner-check h4 { margin-top: 0; }
+.aws-beginner-guide .aws-beginner-next { margin: 22px 0 0; padding-top: 16px; border-top: 1px solid var(--line); }
+.aws-beginner-sources { padding-left: 22px; font-size: .9rem; }
 .aws-course-intro { display:flex; justify-content:space-between; align-items:center; gap:20px; margin:12px 0; }
 .aws-kicker { color:var(--accent); font-size:11px; font-weight:750; letter-spacing:.07em; }
 .aws-course-intro h2 { font-size:clamp(19px,2vw,26px); margin:5px 0 0; line-height:1.8; }
