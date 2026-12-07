@@ -1,6 +1,9 @@
 node_modules/
 dist/
 
+# Local screenshots, test logs, audits, and presentation exports.
+/artifacts/
+
 .migration-backups/
 firebase-debug.log
 .tmp-python/
