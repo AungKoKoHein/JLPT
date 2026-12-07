@@ -8,6 +8,7 @@ import ThemeToggle from "./ThemeToggle.jsx";
 import { enableHttpsDatabase, usesHttpsDatabase } from "./studyDatabase.js";
 import { releaseExpiredDeviceSlot } from "./studySession.js";
 import StudyLoading from './StudyLoading.jsx';
+import StudyAccessRecovery from './StudyAccessRecovery.jsx';
 import "./studyLogin.css";
 import ViewerAccountDialog from "./ViewerAccountDialog.jsx";
 import {
@@ -392,18 +393,16 @@ export default function StudyAccess({ children }) {
     finally { setBusy(false); }
   };
 
-  if (accessFailure) return <main className="study-access-screen"><section className="study-access-card" role="alert">
-    <h1>Unable to verify your access</h1><p>{accessFailure}</p>
-    <button type="button" className="primary-button" onClick={() => location.reload()}>Retry</button>
-    <button type="button" className="secondary-button" onClick={() => {
+  if (accessFailure) return <StudyAccessRecovery message={accessFailure}
+    onRetry={() => location.reload()}
+    onCompatibility={() => {
       if (!enableHttpsDatabase()) { setAccessFailure("Your browser blocked connection settings. Allow site storage and retry."); return; }
       location.reload();
-    }}>Retry in connection compatibility mode</button>
-    <button type="button" className="secondary-button" onClick={() => {
+    }}
+    onSignOut={() => {
       signOut(auth).then(() => { setAccessFailure(""); setError("Please sign in again to verify your access."); })
         .catch(reason => setAccessFailure(explainAuthError(reason)));
-    }}>Sign out and sign in again</button>
-  </section></main>;
+    }} />;
   if (checking || (user && allowed && sessionStatus === "checking")) return <StudyLoading />;
   if (!user || !allowed || sessionStatus !== "ready") return (
     <main className="study-access-screen study-login-screen" ref={loginScreenRef}>
