@@ -1,6 +1,6 @@
 import { initializeApp } from "firebase/app";
 import { getAuth, GoogleAuthProvider } from "firebase/auth";
-import { getDatabase } from "firebase/database";
+import { forceLongPolling, getDatabase } from "firebase/database";
 
 // Firebase web configuration is public. Database rules enforce write access.
 export const firebaseConfig = {
@@ -17,6 +17,10 @@ export const firebaseConfig = {
 
 export const firebaseApp = initializeApp(firebaseConfig);
 export const auth = getAuth(firebaseApp);
+// A user-selected fallback for networks that interrupt Firebase WebSockets.
+try {
+  if (sessionStorage.getItem("study-long-polling") === "true") forceLongPolling();
+} catch { /* Storage may be unavailable in private browsers. */ }
 export const database = getDatabase(firebaseApp);
 export const googleProvider = new GoogleAuthProvider();
 googleProvider.setCustomParameters({ prompt: "select_account" });

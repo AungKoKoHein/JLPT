@@ -5,6 +5,7 @@ import ViewerTabPermissions from './ViewerTabPermissions.jsx';
 import { canViewPath, canViewTab, effectiveTabAccess, permittedTabs, tabAccessSummary, validateTabAccess } from './viewerTabAccess.js';
 import './viewerManagement.css';
 import ThemeToggle from "./ThemeToggle.jsx";
+import { releaseExpiredDeviceSlot } from "./studySession.js";
 import StudyLoading from './StudyLoading.jsx';
 import "./studyLogin.css";
 import ViewerAccountDialog from "./ViewerAccountDialog.jsx";
@@ -29,7 +30,9 @@ const explainAuthError = (error) => ({
   "auth/weak-password": "Use a password with at least 6 characters.",
   "auth/unauthorized-domain": "Add this website's domain in Firebase Authentication → Settings → Authorized domains.",
   "auth/operation-not-allowed": "Enable Email/Password sign-in in Firebase Authentication.",
-  PERMISSION_DENIED: "Firebase denied this request. Deploy the updated database rules and check the user permissions.",
+  PERMISSION_DENIED: "Firebase could not authorize access. Sign out and sign in again. If it continues, your account manager must check your account access and deployed database rules.",
+  "permission-denied": "Firebase could not authorize access. Sign out and sign in again, then contact your account manager if it continues.",
+  "auth/network-request-failed": "The sign-in service could not be reached. Check your internet or VPN connection and try again.",
 }[error?.code] || error?.message || "Authentication could not be completed.");
 
 const SESSION_MILLISECONDS = 7 * 24 * 60 * 60 * 1000;
@@ -199,6 +202,7 @@ export default function StudyAccess({ children }) {
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [accessFailure, setAccessFailure] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const loginScreenRef = useRef(null);
   const loginShellRef = useRef(null);
@@ -223,7 +227,16 @@ export default function StudyAccess({ children }) {
     return () => observer.disconnect();
   }, [checking, user, allowed, sessionStatus]);
 
+  useEffect(() => {
+    if (!checking) return undefined;
+    const deadline = window.setTimeout(() => {
+      setAccessFailure("Sign-in verification is taking too long. Check your connection and retry, or use connection compatibility mode.");
+    }, 25000);
+    return () => window.clearTimeout(deadline);
+  }, [checking]);
+
   useEffect(() => onAuthStateChanged(auth, (nextUser) => {
+    setAccessFailure("");
     setUser(nextUser);
     setClaims(null);
     setChecking(Boolean(nextUser));
@@ -235,30 +248,69 @@ export default function StudyAccess({ children }) {
     // The initial null user must not expose the login form while it is pending.
     if (!user) { setClaims(null); return undefined; }
     setChecking(true);
-    const state = { profile: undefined, editor: undefined, admin: undefined };
-    const updateClaim = (key, value) => {
-      state[key] = value;
-      if (Object.values(state).every((entry) => entry !== undefined)) {
-        setClaims({ ...state });
+    setAccessFailure("");
+    let stopped = false;
+    const stops = [];
+    const deadline = window.setTimeout(() => {
+      if (!stopped) {
+        setAccessFailure("We could not verify access on this connection. Try again, or use connection compatibility mode if your internet or VPN blocks the connection.");
         setChecking(false);
       }
+    }, 20000);
+    const fail = (reason) => {
+      if (stopped) return;
+      window.clearTimeout(deadline);
+      setAccessFailure(explainAuthError(reason));
+      setChecking(false);
+      stops.forEach(stop => stop());
     };
-    const stops = [
-      onValue(ref(database, `practiceUsers/${user.uid}`), (snapshot) => updateClaim("profile", snapshot.val()), (reason) => { updateClaim("profile", null); setError(explainAuthError(reason)); }),
-      onValue(ref(database, `editors/${user.uid}`), (snapshot) => updateClaim("editor", snapshot.val() === true), (reason) => { updateClaim("editor", false); setError(explainAuthError(reason)); }),
-      onValue(ref(database, `practiceAdmins/${user.uid}`), (snapshot) => updateClaim("admin", snapshot.val() === true), (reason) => updateClaim("admin", false)),
-    ];
-    return () => stops.forEach((stop) => stop());
+    const verify = async () => {
+      try {
+        // Check session age before database rules reject an expired login.
+        const token = await getIdTokenResult(user);
+        if (stopped) return;
+        if (Number(token.claims.auth_time || 0) * 1000 + SESSION_MILLISECONDS <= Date.now()) {
+          await signOut(auth);
+          if (!stopped) setError("Your seven-day session has expired. Please sign in again.");
+          return;
+        }
+        const state = { profile: undefined, editor: undefined, admin: undefined };
+        const updateClaim = (key, value) => {
+          if (stopped) return;
+          state[key] = value;
+          if (Object.values(state).every(entry => entry !== undefined)) {
+            window.clearTimeout(deadline);
+            setAccessFailure("");
+            setClaims({ ...state });
+            setChecking(false);
+          }
+        };
+        for (const [key, path] of [["profile", "practiceUsers"], ["editor", "editors"], ["admin", "practiceAdmins"]]) {
+          stops.push(onValue(ref(database, `${path}/${user.uid}`), snapshot =>
+            updateClaim(key, key === "profile" ? snapshot.val() : snapshot.val() === true), fail));
+        }
+      } catch (reason) { fail(reason); }
+    };
+    verify();
+    return () => { stopped = true; window.clearTimeout(deadline); stops.forEach(stop => stop()); };
   }, [user]);
 
   useEffect(() => {
     if (!user || !allowed) return undefined;
     let stopped = false;
     let timeoutId;
+    const deadline = window.setTimeout(() => {
+      if (!stopped) {
+        stopped = true;
+        setAccessFailure("Device verification timed out. Check your connection and retry. Connection compatibility mode may help on this network.");
+        setSessionStatus("error");
+      }
+    }, 20000);
     setSessionStatus("checking");
     const registerDevice = async () => {
       try {
         const token = await getIdTokenResult(user);
+        if (stopped) return;
         const expiresAt = Number(token.claims.auth_time || 0) * 1000 + SESSION_MILLISECONDS;
         const remaining = expiresAt - Date.now();
         if (remaining <= 0) { await signOut(auth); return; }
@@ -271,13 +323,22 @@ export default function StudyAccess({ children }) {
         }
         const slotsPath = `practiceSessions/${user.uid}/slots`;
         const slotsSnapshot = await get(ref(database, slotsPath));
+        if (stopped) return;
         const slots = slotsSnapshot.val() || {};
         const now = Date.now();
         const currentSlot = Object.keys(slots).find((slot) => slots[slot]?.sessionId === sessionId);
         const candidates = currentSlot ? [currentSlot] : DEVICE_SLOTS.filter((slot) => !slots[slot] || slots[slot].startedAt <= now - SESSION_MILLISECONDS);
         let registered = false;
         for (const slot of candidates) {
+          if (stopped) return;
           const slotRef = ref(database, `${slotsPath}/${slot}`);
+          // Rules permit deleting an owned expired slot, but reject replacing a
+          // different session ID directly. Recheck inside the transaction so a
+          // concurrently renewed slot cannot be deleted using our stale read.
+          if (slots[slot] && slots[slot].sessionId !== sessionId) {
+            await runTransaction(slotRef, current => releaseExpiredDeviceSlot(current, now));
+            if (stopped) return;
+          }
           const result = await runTransaction(slotRef, (current) => {
             const active = current?.startedAt > now - SESSION_MILLISECONDS;
             if (active && current.sessionId !== sessionId) return;
@@ -289,13 +350,13 @@ export default function StudyAccess({ children }) {
         if (!stopped) setSessionStatus("ready");
       } catch (reason) {
         if (!stopped) {
-          setError(reason.message || explainAuthError(reason));
+          setAccessFailure(explainAuthError(reason));
           setSessionStatus("error");
         }
-      }
+      } finally { window.clearTimeout(deadline); }
     };
     registerDevice();
-    return () => { stopped = true; window.clearTimeout(timeoutId); };
+    return () => { stopped = true; window.clearTimeout(deadline); window.clearTimeout(timeoutId); };
   }, [user, allowed]);
 
   const submitLogin = async (event) => {
@@ -327,6 +388,19 @@ export default function StudyAccess({ children }) {
     finally { setBusy(false); }
   };
 
+  if (accessFailure) return <main className="study-access-screen"><section className="study-access-card" role="alert">
+    <h1>Unable to verify your access</h1><p>{accessFailure}</p>
+    <button type="button" className="primary-button" onClick={() => location.reload()}>Retry</button>
+    <button type="button" className="secondary-button" onClick={() => {
+      try { sessionStorage.setItem("study-long-polling", "true"); }
+      catch { setAccessFailure("Your browser blocked connection settings. Allow site storage and retry."); return; }
+      location.reload();
+    }}>Retry in connection compatibility mode</button>
+    <button type="button" className="secondary-button" onClick={() => {
+      signOut(auth).then(() => { setAccessFailure(""); setError("Please sign in again to verify your access."); })
+        .catch(reason => setAccessFailure(explainAuthError(reason)));
+    }}>Sign out and sign in again</button>
+  </section></main>;
   if (checking || (user && allowed && sessionStatus === "checking")) return <StudyLoading />;
   if (!user || !allowed || sessionStatus !== "ready") return (
     <main className="study-access-screen study-login-screen" ref={loginScreenRef}>
