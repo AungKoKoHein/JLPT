@@ -1,4 +1,4 @@
-import { onValue, push, ref, remove, set } from 'firebase/database';
+import { onValue, push, ref, remove, set } from './studyDatabase.js';
 import { database } from './firebase.js';
 
 export const localExamRecords = import.meta.env.DEV && ['localhost', '127.0.0.1', '[::1]'].includes(window.location.hostname);

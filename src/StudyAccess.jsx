@@ -5,6 +5,7 @@ import ViewerTabPermissions from './ViewerTabPermissions.jsx';
 import { canViewPath, canViewTab, effectiveTabAccess, permittedTabs, tabAccessSummary, validateTabAccess } from './viewerTabAccess.js';
 import './viewerManagement.css';
 import ThemeToggle from "./ThemeToggle.jsx";
+import { enableHttpsDatabase, usesHttpsDatabase } from "./studyDatabase.js";
 import { releaseExpiredDeviceSlot } from "./studySession.js";
 import StudyLoading from './StudyLoading.jsx';
 import "./studyLogin.css";
@@ -19,7 +20,7 @@ import {
   signOut,
   updateProfile,
 } from "firebase/auth";
-import { get, onValue, ref, runTransaction, set, update } from "firebase/database";
+import { get, onValue, ref, runTransaction, set, update } from "./studyDatabase.js";
 import { auth, database, googleProvider, practiceProvisioningAuth } from "./firebase.js";
 
 const explainAuthError = (error) => ({
@@ -253,10 +254,11 @@ export default function StudyAccess({ children }) {
     const stops = [];
     const deadline = window.setTimeout(() => {
       if (!stopped) {
+        if (!usesHttpsDatabase() && enableHttpsDatabase()) { location.reload(); return; }
         setAccessFailure("We could not verify access on this connection. Try again, or use connection compatibility mode if your internet or VPN blocks the connection.");
         setChecking(false);
       }
-    }, 20000);
+    }, usesHttpsDatabase() ? 20000 : 8000);
     const fail = (reason) => {
       if (stopped) return;
       window.clearTimeout(deadline);
@@ -302,6 +304,7 @@ export default function StudyAccess({ children }) {
     const deadline = window.setTimeout(() => {
       if (!stopped) {
         stopped = true;
+        if (!usesHttpsDatabase() && enableHttpsDatabase()) { location.reload(); return; }
         setAccessFailure("Device verification timed out. Check your connection and retry. Connection compatibility mode may help on this network.");
         setSessionStatus("error");
       }
@@ -340,6 +343,7 @@ export default function StudyAccess({ children }) {
             if (stopped) return;
           }
           const result = await runTransaction(slotRef, (current) => {
+            if (stopped) return;
             const active = current?.startedAt > now - SESSION_MILLISECONDS;
             if (active && current.sessionId !== sessionId) return;
             return { sessionId, startedAt: active ? current.startedAt : now, device: "browser" };
@@ -392,8 +396,7 @@ export default function StudyAccess({ children }) {
     <h1>Unable to verify your access</h1><p>{accessFailure}</p>
     <button type="button" className="primary-button" onClick={() => location.reload()}>Retry</button>
     <button type="button" className="secondary-button" onClick={() => {
-      try { sessionStorage.setItem("study-long-polling", "true"); }
-      catch { setAccessFailure("Your browser blocked connection settings. Allow site storage and retry."); return; }
+      if (!enableHttpsDatabase()) { setAccessFailure("Your browser blocked connection settings. Allow site storage and retry."); return; }
       location.reload();
     }}>Retry in connection compatibility mode</button>
     <button type="button" className="secondary-button" onClick={() => {

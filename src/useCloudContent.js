@@ -5,7 +5,7 @@ import {
   ref,
   runTransaction,
   serverTimestamp,
-} from "firebase/database";
+} from "./studyDatabase.js";
 import { auth, database, googleProvider } from "./firebase.js";
 import {
   createCloudUpdate,

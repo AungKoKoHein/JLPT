@@ -1,7 +1,7 @@
 ﻿import React, { useEffect, useRef, useState } from 'react';
 import { auth } from './firebase.js';
 import { database } from './firebase.js';
-import { ref, update } from 'firebase/database';
+import { ref, update } from './studyDatabase.js';
 import ViewerTabPermissions from './ViewerTabPermissions.jsx';
 import { effectiveTabAccess, validateTabAccess } from './viewerTabAccess.js';
 import './viewerManagement.css';

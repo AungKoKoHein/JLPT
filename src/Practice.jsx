@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { onValue, ref, set } from "firebase/database";
+import { onValue, ref, set } from "./studyDatabase.js";
 import { database } from "./firebase.js";
 import ConfirmDialog from "./ConfirmDialog.jsx";
 import StartStudyDialog from "./StartStudyDialog.jsx";
