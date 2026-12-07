@@ -13,6 +13,7 @@ export function enableHttpsDatabase() {
 }
 const rest = createRestDatabase({
   baseURL: firebaseConfig.databaseURL,
+  relayURL: '/api/study-database',
   getToken: () => auth.currentUser?.getIdToken(),
 });
 const pathOf = reference => decodeURIComponent(new URL(reference.toString()).pathname.slice(1));

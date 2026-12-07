@@ -5,6 +5,20 @@ import { createRestDatabase } from '../src/databaseRest.js';
 const make = request => createRestDatabase({ baseURL: 'https://example.test', getToken: async () => 'test-token', request });
 const json = (value, status = 200, etag) => new Response(JSON.stringify(value), { status, headers: etag ? { etag } : {} });
 
+test('same-origin fallback keeps tokens out of URLs and preserves conditional writes', async () => {
+  const calls = [];
+  const db = createRestDatabase({ baseURL: 'https://example.test', getToken: async () => 'test-token', relayURL: '/api/study-database', request: async (url, options) => {
+    assert.equal(url, '/api/study-database');
+    assert.equal(options.headers.Authorization, 'Bearer test-token');
+    const body = JSON.parse(options.body);
+    calls.push(body);
+    return body.method === 'GET' ? json(null, 200, 'v1') : json({ sessionId: 'mine' });
+  } });
+  assert.equal((await db.transaction('practiceSessions/me/slots/0', () => ({ sessionId: 'mine' }))).committed, true);
+  assert.equal(calls[0].requestETag, true);
+  assert.equal(calls[1].etag, 'v1');
+});
+
 test('HTTPS reads authenticate against the configured database and never use a shard host', async () => {
   const db = make(async (url, options) => {
     const parsed = new URL(url);

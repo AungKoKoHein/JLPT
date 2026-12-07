@@ -1,6 +1,6 @@
 // Authenticated HTTPS fallback when a network cannot reach RTDB's shard host.
 // Conditional writes retain Firebase's transaction conflict protection.
-export function createRestDatabase({ baseURL, getToken, request = fetch }) {
+export function createRestDatabase({ baseURL, getToken, request = fetch, relayURL }) {
   const snapshot = value => ({ val: () => value, exists: () => value !== null });
   async function send(path, { method = 'GET', value, headers = {}, signal } = {}) {
     const token = await getToken();
@@ -9,9 +9,18 @@ export function createRestDatabase({ baseURL, getToken, request = fetch }) {
     url.searchParams.set('auth', token);
     let response;
     try {
-      response = await request(url.toString(), {
+      const options = relayURL ? {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ path, method, ...(value !== undefined ? { value } : {}),
+          ...(headers['X-Firebase-ETag'] ? { requestETag: true } : {}),
+          ...(headers['if-match'] !== undefined ? { etag: headers['if-match'] } : {}) }),
+      } : {
         method, headers: { 'Content-Type': 'application/json', ...headers },
         ...(value !== undefined ? { body: JSON.stringify(value) } : {}),
+      };
+      response = await request(relayURL || url.toString(), {
+        ...options,
         cache: 'no-store', referrerPolicy: 'no-referrer',
         signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(12000)]) : AbortSignal.timeout(12000),
       });
