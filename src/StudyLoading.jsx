@@ -4,22 +4,22 @@ import './studyLoading.css';
 export default function StudyLoading({ phase = 'session' }) {
   const aws = typeof window !== 'undefined' && window.location.pathname.startsWith('/aws');
   const level = typeof window !== 'undefined' && window.location.pathname.startsWith('/n2') ? 'N2' : 'N3';
-  return <main className="study-loading-screen">
-    <div className="study-loading-brand"><span className="study-loading-brand-icon" aria-hidden="true">学</span><span>AKKH <span>STUDY</span></span></div>
+  return <main className="study-loading-screen" lang="my">
+    <div className="study-loading-brand"><span className="study-loading-brand-icon" aria-hidden="true">学</span><span>AKKH <span>လေ့လာရေး</span></span></div>
     <section className="study-loading-content" role="status" aria-live="polite" aria-atomic="true">
       <div className="study-loading-art" aria-hidden="true">
         <div className="study-loading-orbit" />
         <div className="study-loading-sheet study-loading-sheet-back" />
         <div className="study-loading-sheet study-loading-sheet-middle" />
-        <div className="study-loading-sheet study-loading-sheet-front"><span className="study-loading-sheet-label">{aws ? 'CLOUD NOTES' : '日本語ノート'}</span><strong>{aws ? '雲' : '学'}</strong><span className="study-loading-sheet-lines"><i /><i /><i /></span><span className="study-loading-seal">{aws ? 'AWS' : level}</span></div>
+        <div className="study-loading-sheet study-loading-sheet-front"><span className="study-loading-sheet-label">{aws ? 'နည်းပညာမှတ်စု' : '日本語ノート'}</span><strong>{aws ? '雲' : '学'}</strong><span className="study-loading-sheet-lines"><i /><i /><i /></span><span className="study-loading-seal">{aws ? 'AWS' : level}</span></div>
         <span className="study-loading-spark study-loading-spark-one">✦</span><span className="study-loading-spark study-loading-spark-two">✧</span>
       </div>
-      <p className="study-loading-eyebrow">{aws ? 'YOUR CLOUD STUDY SPACE' : 'YOUR JAPANESE STUDY SPACE'}</p>
-      <h1>A little closer<br />to <em>understanding.</em></h1>
+      <p className="study-loading-eyebrow">{aws ? 'သင့်ရဲ့ နည်းပညာလေ့လာရာနေရာ' : 'သင့်ရဲ့ ဂျပန်စာလေ့လာရာနေရာ'}</p>
+      <h1>တစ်လှမ်းချင်း<br /><em>ပိုနားလည်လာဖို့။</em></h1>
       <p className="study-loading-caption" lang="ja">{aws ? '学びを、ひとつずつ。' : '一歩ずつ、自分のペースで。'}</p>
       <div className="study-loading-progress" aria-hidden="true"><span /></div>
-      <p className="study-loading-status"><span aria-hidden="true" />{phase === 'session' ? 'Restoring your study session' : 'Preparing your study notes'}<span className="study-loading-dots" aria-hidden="true">…</span></p>
+      <p className="study-loading-status"><span aria-hidden="true" />{phase === 'session' ? 'သင့်လေ့လာမှုကို ပြန်လည်ချိတ်ဆက်နေပါတယ်' : 'လေ့လာရေးမှတ်စုများကို ပြင်ဆင်နေပါတယ်'}<span className="study-loading-dots" aria-hidden="true">…</span></p>
     </section>
-    <p className="study-loading-footer">A quiet moment before your next discovery.</p>
+    <p className="study-loading-footer">လေ့လာမှုအသစ်တွေ စတင်ဖို့ ခဏလေး စောင့်ပေးပါ။</p>
   </main>;
 }
