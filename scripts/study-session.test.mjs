@@ -13,5 +13,10 @@ test('expired device slots are removed before claiming them with a different ses
 test('a concurrent renewal or claim prevents deletion of an active device slot', () => {
   assert.equal(releaseExpiredDeviceSlot({ sessionId: 'renewed', startedAt: now }, now), undefined);
   assert.equal(releaseExpiredDeviceSlot({ sessionId: 'recent', startedAt: now - week + 1 }, now), undefined);
-  assert.equal(releaseExpiredDeviceSlot(null, now), undefined);
+});
+
+test('an uncached initial null lets Firebase read and retry against the server slot', () => {
+  assert.equal(releaseExpiredDeviceSlot(null, now), null);
+  assert.equal(releaseExpiredDeviceSlot({ sessionId: 'expired-on-server', startedAt: 0 }, now), null);
+  assert.equal(releaseExpiredDeviceSlot({ sessionId: 'active-on-server', startedAt: now }, now), undefined);
 });
