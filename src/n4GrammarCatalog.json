@@ -1,0 +1,4833 @@
+{
+  "chapters": [
+    {
+      "id": "n4-minna-grammar-26",
+      "number": 26,
+      "title": "第26課 · 説明・依頼",
+      "titleJapanese": "第26課 · 説明・依頼",
+      "titleMyanmar": "သင်ခန်းစာ 26 · ရှင်းပြခြင်းနှင့် အကူအညီတောင်းခြင်း",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-27",
+      "number": 27,
+      "title": "第27課 · 可能・対比",
+      "titleJapanese": "第27課 · 可能・対比",
+      "titleMyanmar": "သင်ခန်းစာ 27 · လုပ်နိုင်စွမ်းနှင့် နှိုင်းယှဉ်ခြင်း",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-28",
+      "number": 28,
+      "title": "第28課 · 習慣・理由",
+      "titleJapanese": "第28課 · 習慣・理由",
+      "titleMyanmar": "သင်ခန်းစာ 28 · အလေ့အထနှင့် အကြောင်းရင်းများ",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-29",
+      "number": 29,
+      "title": "第29課 · 状態・完了",
+      "titleJapanese": "第29課 · 状態・完了",
+      "titleMyanmar": "သင်ခန်းစာ 29 · အခြေအနေနှင့် ပြီးစီးမှု",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-30",
+      "number": 30,
+      "title": "第30課 · 準備・結果",
+      "titleJapanese": "第30課 · 準備・結果",
+      "titleMyanmar": "သင်ခန်းစာ 30 · ကြိုတင်ပြင်ဆင်မှုနှင့် ရလဒ်",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-31",
+      "number": 31,
+      "title": "第31課 · 意向・予定",
+      "titleJapanese": "第31課 · 意向・予定",
+      "titleMyanmar": "သင်ခန်းစာ 31 · ရည်ရွယ်ချက်နှင့် အစီအစဉ်",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-32",
+      "number": 32,
+      "title": "第32課 · 助言・推量",
+      "titleJapanese": "第32課 · 助言・推量",
+      "titleMyanmar": "သင်ခန်းစာ 32 · အကြံပေးခြင်းနှင့် ခန့်မှန်းခြင်း",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-33",
+      "number": 33,
+      "title": "第33課 · 命令・伝言",
+      "titleJapanese": "第33課 · 命令・伝言",
+      "titleMyanmar": "သင်ခန်းစာ 33 · အမိန့်နှင့် စကားပါးခြင်း",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-34",
+      "number": 34,
+      "title": "第34課 · 順序・方法",
+      "titleJapanese": "第34課 · 順序・方法",
+      "titleMyanmar": "သင်ခန်းစာ 34 · လုပ်ဆောင်မှုအစီအစဉ်နှင့် နည်းလမ်း",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-35",
+      "number": 35,
+      "title": "第35課 · 条件・助言",
+      "titleJapanese": "第35課 · 条件・助言",
+      "titleMyanmar": "သင်ခန်းစာ 35 · အခြေအနေနှင့် အကြံဉာဏ်",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-36",
+      "number": 36,
+      "title": "第36課 · 目的・変化",
+      "titleJapanese": "第36課 · 目的・変化",
+      "titleMyanmar": "သင်ခန်းစာ 36 · ရည်ရွယ်ချက်နှင့် ပြောင်းလဲမှု",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-37",
+      "number": 37,
+      "title": "第37課 · 受身",
+      "titleJapanese": "第37課 · 受身",
+      "titleMyanmar": "သင်ခန်းစာ 37 · ခံရပုံစံ",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-38",
+      "number": 38,
+      "title": "第38課 · 動詞の名詞化",
+      "titleJapanese": "第38課 · 動詞の名詞化",
+      "titleMyanmar": "သင်ခန်းစာ 38 · ကြိယာကို နာမ်သဘောပြောင်းခြင်း",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-39",
+      "number": 39,
+      "title": "第39課 · 原因・理由",
+      "titleJapanese": "第39課 · 原因・理由",
+      "titleMyanmar": "သင်ခန်းစာ 39 · အကြောင်းရင်း ရှင်းပြခြင်း",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-40",
+      "number": 40,
+      "title": "第40課 · 疑問・試行",
+      "titleJapanese": "第40課 · 疑問・試行",
+      "titleMyanmar": "သင်ခန်းစာ 40 · ဝါကျတွင်းမေးခွန်းနှင့် စမ်းလုပ်ခြင်း",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-41",
+      "number": 41,
+      "title": "第41課 · 授受・敬語",
+      "titleJapanese": "第41課 · 授受・敬語",
+      "titleMyanmar": "သင်ခန်းစာ 41 · ပေးကမ်းမှုနှင့် လေးစားစကား",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-42",
+      "number": 42,
+      "title": "第42課 · 目的・用途",
+      "titleJapanese": "第42課 · 目的・用途",
+      "titleMyanmar": "သင်ခန်းစာ 42 · ရည်ရွယ်ချက်နှင့် အသုံးဝင်မှု",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-43",
+      "number": 43,
+      "title": "第43課 · 様子・移動",
+      "titleJapanese": "第43課 · 様子・移動",
+      "titleMyanmar": "သင်ခန်းစာ 43 · ပုံသဏ္ဌာန်နှင့် သွားလာမှု",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-44",
+      "number": 44,
+      "title": "第44課 · 程度・変化",
+      "titleJapanese": "第44課 · 程度・変化",
+      "titleMyanmar": "သင်ခန်းစာ 44 · အတိုင်းအတာနှင့် ပြောင်းလဲစေခြင်း",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-45",
+      "number": 45,
+      "title": "第45課 · 場合・逆接",
+      "titleJapanese": "第45課 · 場合・逆接",
+      "titleMyanmar": "သင်ခန်းစာ 45 · အခြေအနေနှင့် မျှော်လင့်ချက်ဆန့်ကျင်မှု",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-46",
+      "number": 46,
+      "title": "第46課 · 段階・確信",
+      "titleJapanese": "第46課 · 段階・確信",
+      "titleMyanmar": "သင်ခန်းစာ 46 · လုပ်ဆောင်မှုအဆင့်နှင့် ယုံကြည်ချက်",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-47",
+      "number": 47,
+      "title": "第47課 · 伝聞・判断",
+      "titleJapanese": "第47課 · 伝聞・判断",
+      "titleMyanmar": "သင်ခန်းစာ 47 · ကြားသိသတင်းနှင့် သုံးသပ်ချက်",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-48",
+      "number": 48,
+      "title": "第48課 · 使役・許可",
+      "titleJapanese": "第48課 · 使役・許可",
+      "titleMyanmar": "သင်ခန်းစာ 48 · ခိုင်းစေခြင်းနှင့် ခွင့်ပြုခြင်း",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-49",
+      "number": 49,
+      "title": "第49課 · 尊敬語",
+      "titleJapanese": "第49課 · 尊敬語",
+      "titleMyanmar": "သင်ခန်းစာ 49 · လေးစားသုံးစကား",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-50",
+      "number": 50,
+      "title": "第50課 · 謙譲語",
+      "titleJapanese": "第50課 · 謙譲語",
+      "titleMyanmar": "သင်ခန်းစာ 50 · နှိမ့်ချသုံးစကား",
+      "studyTab": "Grammar",
+      "groupTitle": "みんなの日本語 II · 練習A"
+    },
+    {
+      "id": "n4-minna-grammar-forms",
+      "number": "形",
+      "title": "動詞の形 · まとめ",
+      "titleJapanese": "動詞の形 · まとめ",
+      "titleMyanmar": "ကြိယာပုံစံ အကျဉ်းချုပ်",
+      "studyTab": "Grammar",
+      "groupTitle": "動詞のフォーム"
+    }
+  ],
+  "cards": [
+    {
+      "id": "n4-minna-grammar-26-a-1",
+      "_id": "n4-minna-grammar-26-a-1",
+      "chapterId": "n4-minna-grammar-26",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "普通形（ふつうけい）＋んです",
+      "meaning": "အကြောင်းရင်းနှင့် နောက်ခံကို ရှင်းပြခြင်း",
+      "grammarExplanation": "ကြိယာနှင့် い形容詞၏ ရိုးရိုးပုံစံနောက်တွင် んです ထည့်ပါ။ な形容詞နှင့် နာမ်၏ ပစ္စုပ္ပန်အတည်ပုံတွင် な＋んです သုံးပါ။ 行くんです／行かないんです／行ったんです／行かなかったんです ဟု ပြောင်းနိုင်သည်။",
+      "examples": [
+        {
+          "japanese": "明日（あした）から旅行（りょこう）なんです。",
+          "myanmar": "မနက်ဖြန်ကစပြီး ခရီးသွားမှာပါ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 26,
+          "section": "練習A",
+          "number": 1,
+          "page": 4,
+          "pdfPage": 27
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-26-a-2",
+      "_id": "n4-minna-grammar-26-a-2",
+      "chapterId": "n4-minna-grammar-26",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "疑問詞（ぎもんし）＋んですか",
+      "meaning": "အခြေအနေကို သိလို၍ မေးခြင်း",
+      "grammarExplanation": "အကြောင်းရင်း သို့မဟုတ် နောက်ခံကို သိလိုသည့်အခါ ရိုးရိုးပုံစံ＋んですか သုံးသည်။ သာမန်အချက်အလက်မေးခွန်းထက် စိတ်ဝင်စားမှု ပိုပါသဖြင့် စစ်မေးသကဲ့သို့ မဖြစ်အောင် သတိပြုပါ။",
+      "examples": [
+        {
+          "japanese": "いつ日本（にほん）へ来（き）たんですか。",
+          "myanmar": "ဘယ်တုန်းက ဂျပန်ကို ရောက်လာတာလဲ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 26,
+          "section": "練習A",
+          "number": 2,
+          "page": 4,
+          "pdfPage": 27
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-26-a-3",
+      "_id": "n4-minna-grammar-26-a-3",
+      "chapterId": "n4-minna-grammar-26",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "どうして～んですか / ～んです",
+      "meaning": "ဘာကြောင့်…တာလဲ / …လို့ပါ",
+      "grammarExplanation": "どうして ဖြင့် အကြောင်းရင်းမေးပြီး အဖြေကို んです ဖြင့် ရှင်းပြနိုင်သည်။ နာမ်နှင့် な形容詞၏ အတည်ပုံတွင် なんです ဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "どうして会社（かいしゃ）を休ん（やすん）だんですか。",
+          "myanmar": "ဘာကြောင့် အလုပ်နားခဲ့တာလဲ။"
+        },
+        {
+          "japanese": "頭（あたま）が痛かっ（いたかっ）たんです。",
+          "myanmar": "ခေါင်းကိုက်ခဲ့လို့ပါ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 26,
+          "section": "練習A",
+          "number": 3,
+          "page": 4,
+          "pdfPage": 27
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-26-a-4",
+      "_id": "n4-minna-grammar-26-a-4",
+      "chapterId": "n4-minna-grammar-26",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "～ません。～んです",
+      "meaning": "မလုပ်နိုင်သည့် အကြောင်းရင်းကို ရှင်းပြခြင်း",
+      "grammarExplanation": "ငြင်းဆိုချက် သို့မဟုတ် ဆုံးဖြတ်ချက်နောက်တွင် んです ဖြင့် နောက်ခံအကြောင်းရင်းကို ဆက်ရှင်းပြသည်။ から ကို မထည့်ဘဲလည်း အကြောင်းရင်းဆက်နွယ်မှုကို ပြနိုင်သည်။",
+      "examples": [
+        {
+          "japanese": "私（わたし）は運動会（うんどうかい）に行き（いき）ません。",
+          "myanmar": "ကျွန်ုပ် အားကစားပွဲကို မသွားပါဘူး။"
+        },
+        {
+          "japanese": "用事（ようじ）があるんです。",
+          "myanmar": "လုပ်စရာရှိလို့ပါ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 26,
+          "section": "練習A",
+          "number": 4,
+          "page": 4,
+          "pdfPage": 27
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-26-a-5",
+      "_id": "n4-minna-grammar-26-a-5",
+      "chapterId": "n4-minna-grammar-26",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "～んですが、Vていただけませんか",
+      "meaning": "…လို့၊ …ပေးနိုင်မလား",
+      "grammarExplanation": "ပထမဦးစွာ んですが ဖြင့် အခြေအနေရှင်းပြပြီး Vて＋いただけませんか ဖြင့် အကူအညီကို ယဉ်ကျေးစွာ တောင်းပါ။ တစ်ဖက်လူကို မိမိအတွက် လုပ်ပေးရန် တောင်းဆိုခြင်းဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "書き方（かきかた）が分から（わから）ないんですが、教え（おしえ）ていただけませんか。",
+          "myanmar": "ရေးနည်းကို မသိလို့ သင်ပြပေးနိုင်မလား။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 26,
+          "section": "練習A",
+          "number": 5,
+          "page": 4,
+          "pdfPage": 27
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-26-a-6",
+      "_id": "n4-minna-grammar-26-a-6",
+      "chapterId": "n4-minna-grammar-26",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "～んですが、どう／どこへ～たらいいですか",
+      "meaning": "…ချင်လို့၊ ဘယ်လိုလုပ်ရမလဲ",
+      "grammarExplanation": "အခက်အခဲ သို့မဟုတ် ဆန္ဒကို んですが ဖြင့် စတင်ပြီး 疑問詞＋Vたらいいですか ဖြင့် အကြံဉာဏ်တောင်းပါ။",
+      "examples": [
+        {
+          "japanese": "さくら大学（だいがく）へ行き（いき）たいんですが、どこで降り（おり）たらいいですか。",
+          "myanmar": "ဆာကူရာတက္ကသိုလ်ကို သွားချင်လို့ ဘယ်နေရာမှာ ဆင်းရမလဲ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 26,
+          "section": "練習A",
+          "number": 6,
+          "page": 4,
+          "pdfPage": 27
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-27-a-1",
+      "_id": "n4-minna-grammar-27-a-1",
+      "chapterId": "n4-minna-grammar-27",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "可能形（かのうけい）",
+      "meaning": "လုပ်နိုင်ခြင်းပုံစံ",
+      "grammarExplanation": "အုပ်စု I တွင် နောက်ဆုံး う တန်းအသံကို え တန်းသို့ပြောင်းပြီး る ထည့်သည်။ အုပ်စု II တွင် る ကိုဖြုတ်၍ られる ထည့်သည်။ する→できる၊ 来る→来られる ဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "歌い（うたい）ます→歌え（うたえ）ます。",
+          "myanmar": "သီချင်းဆိုသည်→သီချင်းဆိုနိုင်သည်။"
+        },
+        {
+          "japanese": "調べ（しらべ）ます→調べ（しらべ）られます。",
+          "myanmar": "စုံစမ်းသည်→စုံစမ်းနိုင်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 27,
+          "section": "練習A",
+          "number": 1,
+          "page": 12,
+          "pdfPage": 35
+        }
+      ],
+      "formTables": [
+        {
+          "title": "可能形（かのうけい）",
+          "ruleMyanmar": "I: う တန်း→え တန်း＋る။ II: る→られる။ III: 来る→来られる၊ する→できる။",
+          "columns": [
+            "グループ",
+            "ます形（ますけい）",
+            "可能形（かのうけい）"
+          ],
+          "rows": [
+            [
+              "I",
+              "うたいます",
+              "うたえます"
+            ],
+            [
+              "I",
+              "ひきます",
+              "ひけます"
+            ],
+            [
+              "I",
+              "およぎます",
+              "およげます"
+            ],
+            [
+              "I",
+              "なおします",
+              "なおせます"
+            ],
+            [
+              "I",
+              "もちます",
+              "もてます"
+            ],
+            [
+              "I",
+              "あそびます",
+              "あそべます"
+            ],
+            [
+              "I",
+              "よみます",
+              "よめます"
+            ],
+            [
+              "I",
+              "はしります",
+              "はしれます"
+            ],
+            [
+              "II",
+              "しらべます",
+              "しらべられます"
+            ],
+            [
+              "II",
+              "おぼえます",
+              "おぼえられます"
+            ],
+            [
+              "II",
+              "おります",
+              "おりられます"
+            ],
+            [
+              "III",
+              "きます",
+              "こられます"
+            ],
+            [
+              "III",
+              "します",
+              "できます"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-27-a-2",
+      "_id": "n4-minna-grammar-27-a-2",
+      "chapterId": "n4-minna-grammar-27",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Nが＋可能動詞（かのうどうし）",
+      "meaning": "…ကို လုပ်နိုင်သည်",
+      "grammarExplanation": "လုပ်ဆောင်နိုင်သည့်အရာကို が ဖြင့် ဖော်ပြနိုင်သည်။ စာအုပ်၏ အခြေခံပုံစံမှာ Nが＋可能動詞 ဖြစ်ပြီး ကိုယ်ပိုင်စွမ်းရည်နှင့် ပတ်ဝန်းကျင်အခြေအနေနှစ်မျိုးလုံးကို ပြနိုင်သည်။",
+      "examples": [
+        {
+          "japanese": "私（わたし）は箸（はし）が使え（つかえ）ます。",
+          "myanmar": "ကျွန်ုပ် တူကို သုံးနိုင်သည်။"
+        },
+        {
+          "japanese": "刺身（さしみ）が食べ（たべ）られます。",
+          "myanmar": "ဆာရှိမိ စားနိုင်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 27,
+          "section": "練習A",
+          "number": 2,
+          "page": 12,
+          "pdfPage": 35
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-27-a-3",
+      "_id": "n4-minna-grammar-27-a-3",
+      "chapterId": "n4-minna-grammar-27",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "見え（みえ）ます / 聞こえ（きこえ）ます",
+      "meaning": "မြင်ရသည် / ကြားရသည်",
+      "grammarExplanation": "သဘာဝအလျောက် မျက်စိထဲမြင်ရခြင်း၊ နားထဲကြားရခြင်းကို ပြသည်။ အားထုတ်၍ ကြည့်နိုင်၊ နားထောင်နိုင်ခြင်း၏ 見られます／聞けます နှင့် ခွဲသုံးပါ။",
+      "examples": [
+        {
+          "japanese": "2階（かい）から花火（はなび）が見え（みえ）ます。",
+          "myanmar": "ဒုတိယထပ်ကနေ မီးရှူးမီးပန်းကို မြင်ရသည်။"
+        },
+        {
+          "japanese": "隣（となり）の部屋（へや）から声（こえ）が聞こえ（きこえ）ます。",
+          "myanmar": "ဘေးခန်းက အသံကြားရသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 27,
+          "section": "練習A",
+          "number": 3,
+          "page": 12,
+          "pdfPage": 35
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-27-a-4",
+      "_id": "n4-minna-grammar-27-a-4",
+      "chapterId": "n4-minna-grammar-27",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Nができます / できました",
+      "meaning": "…ဖြစ်ပေါ်လာသည် / ပြီးစီးသည်",
+      "grammarExplanation": "အဆောက်အအုံအသစ် ပေါ်လာခြင်း၊ ချက်ပြုတ်ပြီးခြင်းကဲ့သို့ တစ်ခုခု ဖြစ်မြောက်ပြီးစီးခြင်းကို ပြသည်။ စွမ်းရည်ပြသည့် できる နှင့် အဓိပ္ပာယ်ကွဲသည်။",
+      "examples": [
+        {
+          "japanese": "新しい（あたらしい）家（いえ）ができました。",
+          "myanmar": "အိမ်သစ် ဆောက်ပြီးသွားပြီ။"
+        },
+        {
+          "japanese": "晩（ばん）ご飯（ごはん）ができました。",
+          "myanmar": "ညစာ ပြင်ပြီးပြီ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 27,
+          "section": "練習A",
+          "number": 4,
+          "page": 12,
+          "pdfPage": 35
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-27-a-5",
+      "_id": "n4-minna-grammar-27-a-5",
+      "chapterId": "n4-minna-grammar-27",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Nしか＋否定（ひてい）",
+      "meaning": "…သာလျှင် / …ပဲ",
+      "grammarExplanation": "しか နောက်တွင် အငြင်းကြိယာ သုံးရသည်။ ကန့်သတ်ထားသော ပမာဏကို အလေးပေးသည်။ だけ သည် အတည်ပုံနှင့်လည်း သုံးနိုင်သော်လည်း しか သည် အငြင်းနှင့်သာ တွဲသည်။",
+      "examples": [
+        {
+          "japanese": "ひらがなしか分かり（わかり）ません。",
+          "myanmar": "ဟိရဂနပဲ နားလည်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 27,
+          "section": "練習A",
+          "number": 5,
+          "page": 12,
+          "pdfPage": 35
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-27-a-6",
+      "_id": "n4-minna-grammar-27-a-6",
+      "chapterId": "n4-minna-grammar-27",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "～は～が、～は～ません",
+      "meaning": "…တော့…ပေမယ့် …တော့မ…",
+      "grammarExplanation": "နှိုင်းယှဉ်သည့် အရာနှစ်ခုကို は ဖြင့် အလေးပေးပြီး が ဖြင့် ဆက်ပါ။ နေရာပြ助詞နှင့်လည်း には／では ကဲ့သို့ တွဲနိုင်သည်။",
+      "examples": [
+        {
+          "japanese": "サッカーはしますが、野球（やきゅう）はしません。",
+          "myanmar": "ဘောလုံးတော့ ကစားပေမယ့် ဘေ့စ်ဘောတော့ မကစားပါဘူး။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 27,
+          "section": "練習A",
+          "number": 6,
+          "page": 12,
+          "pdfPage": 35
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-28-a-1",
+      "_id": "n4-minna-grammar-28-a-1",
+      "chapterId": "n4-minna-grammar-28",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vます形（ますけい）＋ながら",
+      "meaning": "…ရင်းနှင့်",
+      "grammarExplanation": "ます ဖြုတ်ထားသော ကြိယာနောက်တွင် ながら ထည့်ပြီး လူတစ်ဦးတည်း တစ်ချိန်တည်း လုပ်ဆောင်ခြင်းကို ပြသည်။ ဝါကျနောက်ပိုင်းက အဓိကလုပ်ဆောင်ချက်ဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "写真（しゃしん）を見せ（みせ）ながら説明（せつめい）します。",
+          "myanmar": "ဓာတ်ပုံပြရင်း ရှင်းပြမည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 28,
+          "section": "練習A",
+          "number": 1,
+          "page": 20,
+          "pdfPage": 43
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-28-a-2",
+      "_id": "n4-minna-grammar-28-a-2",
+      "chapterId": "n4-minna-grammar-28",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vています（習慣（しゅうかん））",
+      "meaning": "ပုံမှန်…လေ့ရှိသည်",
+      "grammarExplanation": "အမြဲတမ်း သို့မဟုတ် ထပ်တလဲလဲလုပ်သည့် အလေ့အထကို Vている ဖြင့် ပြသည်။ လက်ရှိအချိန်မှာ လုပ်နေခြင်းတစ်ခုတည်းအတွက်သာ မဟုတ်ပါ။",
+      "examples": [
+        {
+          "japanese": "休み（やすみ）の日（ひ）は絵（え）を描い（えがい）ています。",
+          "myanmar": "ပိတ်ရက်တွေမှာ ပန်းချီဆွဲလေ့ရှိသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 28,
+          "section": "練習A",
+          "number": 2,
+          "page": 20,
+          "pdfPage": 43
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-28-a-3",
+      "_id": "n4-minna-grammar-28-a-3",
+      "chapterId": "n4-minna-grammar-28",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "～し、～し、それに～",
+      "meaning": "…လည်း…၊ ဒါ့အပြင်…",
+      "grammarExplanation": "ရိုးရိုးပုံစံ＋し ဖြင့် အချက်အလက်များ စုပြောသည်။ な形容詞နှင့် နာမ်ကို だし အဖြစ် ဆက်သည်။ も ဖြင့် ထပ်မံအလေးပေးနိုင်သည်။",
+      "examples": [
+        {
+          "japanese": "鈴木（すずき）さんはピアノも弾ける（はじける）し、歌（うた）も歌える（うたえる）し、それにダンスもできます。",
+          "myanmar": "ဆူဇူကီက စန္ဒရားလည်းတီးနိုင်၊ သီချင်းလည်းဆိုနိုင်ပြီး ဒါ့အပြင် ကလည်းကနိုင်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 28,
+          "section": "練習A",
+          "number": 3,
+          "page": 20,
+          "pdfPage": 43
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-28-a-4",
+      "_id": "n4-minna-grammar-28-a-4",
+      "chapterId": "n4-minna-grammar-28",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "～し、～し、～",
+      "meaning": "အကြောင်းရင်းများ စုပြောခြင်း",
+      "grammarExplanation": "အကြောင်းရင်းတစ်ခုထက်ပို၍ ပေးပြီး နောက်ဆုံးဝါကျတွင် ဆုံးဖြတ်ချက်ကို ပြသည်။ အခြားအကြောင်းရင်းများလည်း ရှိနိုင်ကြောင်း အရိပ်အမြွက်ပါသည်။",
+      "examples": [
+        {
+          "japanese": "この店（みせ）は静か（しずか）だし、広い（ひろい）し、いつもここで食べ（たべ）ています。",
+          "myanmar": "ဒီဆိုင်က တိတ်ဆိတ်ပြီး ကျယ်လည်းကျယ်လို့ အမြဲ ဒီမှာစားလေ့ရှိသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 28,
+          "section": "練習A",
+          "number": 4,
+          "page": 20,
+          "pdfPage": 43
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-28-a-5",
+      "_id": "n4-minna-grammar-28-a-5",
+      "chapterId": "n4-minna-grammar-28",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "～し、～から",
+      "meaning": "…လည်း…၊ …လို့ပါ",
+      "grammarExplanation": "どうして ဖြင့် မေးသော မေးခွန်းအတွက် အကြောင်းရင်းများကို し ဖြင့် စုပြီး နောက်ဆုံးအချက်ကို から ဖြင့် ပိတ်နိုင်သည်။",
+      "examples": [
+        {
+          "japanese": "話（はなし）も面白い（おもしろい）し、音楽（おんがく）もすてきですから。",
+          "myanmar": "ဇာတ်လမ်းလည်း စိတ်ဝင်စားဖို့ကောင်းပြီး တေးဂီတလည်း ကောင်းလို့ပါ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 28,
+          "section": "練習A",
+          "number": 5,
+          "page": 20,
+          "pdfPage": 43
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-29-a-1",
+      "_id": "n4-minna-grammar-29-a-1",
+      "chapterId": "n4-minna-grammar-29",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Nが＋自動詞（じどうし）て＋います",
+      "meaning": "…ဖြစ်နေသည်",
+      "grammarExplanation": "အလိုအလျောက်ဖြစ်သော အပြောင်းအလဲ၏ ရလဒ်အခြေအနေကို ပြသည်။ ဥပမာ 開く→開いている၊ 止まる→止まっている ဖြစ်ပြီး တစ်ယောက်ယောက် လုပ်ခဲ့ကြောင်းကို အလေးမပေးပါ။",
+      "examples": [
+        {
+          "japanese": "ドアが開い（ひらい）ています。",
+          "myanmar": "တံခါး ဖွင့်နေသည်။"
+        },
+        {
+          "japanese": "車（くるま）が止まっ（とまっ）ています。",
+          "myanmar": "ကား ရပ်ထားသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 29,
+          "section": "練習A",
+          "number": 1,
+          "page": 28,
+          "pdfPage": 51
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-29-a-2",
+      "_id": "n4-minna-grammar-29-a-2",
+      "chapterId": "n4-minna-grammar-29",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Nは＋自動詞（じどうし）て＋います",
+      "meaning": "…ကတော့ …နေသည်",
+      "grammarExplanation": "အရာဝတ္ထုကို は ဖြင့် ခေါင်းစဉ်အဖြစ်ယူပြီး လက်ရှိရလဒ်အခြေအနေကို ပြောသည်။ အုပ်စုထဲက အရာတစ်ခုကို သီးသန့်ဖော်ပြသည့်အခါလည်း သုံးသည်။",
+      "examples": [
+        {
+          "japanese": "この袋（ふくろ）は破れ（やぶれ）ています。",
+          "myanmar": "ဒီအိတ်က စုတ်ပြဲနေသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 29,
+          "section": "練習A",
+          "number": 2,
+          "page": 28,
+          "pdfPage": 51
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-29-a-3",
+      "_id": "n4-minna-grammar-29-a-3",
+      "chapterId": "n4-minna-grammar-29",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vてしまいます / Vてしまいました（完了（かんりょう））",
+      "meaning": "အပြီးလုပ်သည် / လုပ်ပြီးသွားပြီ",
+      "grammarExplanation": "လုပ်ဆောင်ချက်ကို အကုန်ပြီးစီးသွားခြင်း သို့မဟုတ် အချိန်တစ်ခုအတွင်း အပြီးလုပ်မည့်အကြောင်း ပြသည်။ နောင်တအဓိပ္ပာယ် အမြဲမပါပါ။",
+      "examples": [
+        {
+          "japanese": "漢字（かんじ）の宿題（しゅくだい）はもうやってしまいました。",
+          "myanmar": "ကန်ဂျီအိမ်စာကို လုပ်ပြီးသွားပြီ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 29,
+          "section": "練習A",
+          "number": 3,
+          "page": 28,
+          "pdfPage": 51
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-29-a-4",
+      "_id": "n4-minna-grammar-29-a-4",
+      "chapterId": "n4-minna-grammar-29",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vてしまいました（残念（ざんねん））",
+      "meaning": "မတော်တဆ…မိသွားသည်",
+      "grammarExplanation": "မရည်ရွယ်ဘဲ ဖြစ်သွားခြင်း၊ နောင်တရခြင်း သို့မဟုတ် စိတ်မကောင်းခြင်းကို ပြသည်။ စကားပြောတွင် ～ちゃった／～じゃった အဖြစ်လည်း ကြားရသည်။",
+      "examples": [
+        {
+          "japanese": "財布（さいふ）を落とし（おとし）てしまいました。",
+          "myanmar": "ပိုက်ဆံအိတ်ကို မတော်တဆ ပြုတ်ကျကျန်ခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 29,
+          "section": "練習A",
+          "number": 4,
+          "page": 28,
+          "pdfPage": 51
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-30-a-1",
+      "_id": "n4-minna-grammar-30-a-1",
+      "chapterId": "n4-minna-grammar-30",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "NにNが＋他動詞（たどうし）て＋あります",
+      "meaning": "…မှာ …လုပ်ထားသည်",
+      "grammarExplanation": "ရည်ရွယ်ချက်ရှိရှိ လုပ်ထားသည့် ရလဒ်အခြေအနေကို ပြသည်။ 他動詞ကို သုံးသော်လည်း လုပ်ထားသောအရာကို が ဖြင့် ပြသည်။ 自動詞ている နှင့် ခွဲပါ။",
+      "examples": [
+        {
+          "japanese": "カレンダーに今月（こんげつ）の予定（よてい）が書い（かい）てあります。",
+          "myanmar": "ပြက္ခဒိန်မှာ ဒီလအစီအစဉ် ရေးထားသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 30,
+          "section": "練習A",
+          "number": 1,
+          "page": 36,
+          "pdfPage": 59
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-30-a-2",
+      "_id": "n4-minna-grammar-30-a-2",
+      "chapterId": "n4-minna-grammar-30",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Nは場所（ばしょ）にVてあります",
+      "meaning": "…ကို …နေရာမှာ လုပ်ထားသည်",
+      "grammarExplanation": "သိပြီးသားအရာကို は ဖြင့် ခေါင်းစဉ်ယူပြီး ဘယ်နေရာမှာ ရည်ရွယ်ချက်ရှိရှိ ထားရှိကြောင်း ပြောသည်။",
+      "examples": [
+        {
+          "japanese": "写真（しゃしん）は引き出し（ひきだし）にしまってあります。",
+          "myanmar": "ဓာတ်ပုံကို အံဆွဲထဲမှာ သိမ်းထားသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 30,
+          "section": "練習A",
+          "number": 2,
+          "page": 36,
+          "pdfPage": 59
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-30-a-3",
+      "_id": "n4-minna-grammar-30-a-3",
+      "chapterId": "n4-minna-grammar-30",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vておきます（準備（じゅんび））",
+      "meaning": "ကြိုတင်…ထားသည်",
+      "grammarExplanation": "အနာဂတ်အတွက် လိုအပ်သည့်အရာကို ကြိုတင်လုပ်ထားခြင်းဖြစ်သည်။ ～前に နှင့် တွဲသုံးလေ့ရှိသည်။",
+      "examples": [
+        {
+          "japanese": "子ども（こども）が生まれる（うまれる）前（まえ）に、服（ふく）やベッドを買っ（かっ）ておきます。",
+          "myanmar": "ကလေးမမွေးခင် အဝတ်အစားနဲ့ အိပ်ရာကို ကြိုဝယ်ထားမည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 30,
+          "section": "練習A",
+          "number": 3,
+          "page": 36,
+          "pdfPage": 59
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-30-a-4",
+      "_id": "n4-minna-grammar-30-a-4",
+      "chapterId": "n4-minna-grammar-30",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vておきます（後始末（あとしまつ））",
+      "meaning": "ပြီးနောက်…ထားသည်",
+      "grammarExplanation": "နောက်တစ်ကြိမ်အတွက် အသင့်ဖြစ်စေရန် အသုံးပြုပြီး ရှင်းလင်းခြင်း၊ ပြန်ထားခြင်းကို ပြသည်။",
+      "examples": [
+        {
+          "japanese": "食事（しょくじ）が終わっ（おわっ）たら、茶碗（ちゃわん）やお皿（さら）を洗っ（あらっ）ておきます。",
+          "myanmar": "စားပြီးရင် ခွက်နဲ့ပန်းကန်တွေကို ဆေးထားမည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 30,
+          "section": "練習A",
+          "number": 4,
+          "page": 36,
+          "pdfPage": 59
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-30-a-5",
+      "_id": "n4-minna-grammar-30-a-5",
+      "chapterId": "n4-minna-grammar-30",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vておきます（維持（いじ））",
+      "meaning": "ဒီအတိုင်း…ထားသည်",
+      "grammarExplanation": "လက်ရှိအခြေအနေကို ဆက်ထိန်းထားခြင်းကို ပြသည်။ စကားပြောတွင် ～ときます ဟု အတိုချုံးနိုင်သည်။",
+      "examples": [
+        {
+          "japanese": "明日（あした）会議（かいぎ）がありますから、椅子（いす）はこの部屋（へや）に置い（おい）ておきます。",
+          "myanmar": "မနက်ဖြန် အစည်းအဝေးရှိလို့ ကုလားထိုင်တွေကို ဒီခန်းမှာ ထားထားမည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 30,
+          "section": "練習A",
+          "number": 5,
+          "page": 36,
+          "pdfPage": 59
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-31-a-1",
+      "_id": "n4-minna-grammar-31-a-1",
+      "chapterId": "n4-minna-grammar-31",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "意向形（いこうけい）",
+      "meaning": "လုပ်မယ် / လုပ်ကြစို့ ပုံစံ",
+      "grammarExplanation": "အုပ်စု I တွင် နောက်ဆုံး う တန်းကို お တန်းပြောင်းပြီး う ထည့်ပါ။ အုပ်စု II တွင် る ဖြုတ်၍ よう ထည့်ပါ။ する→しよう၊ 来る→来よう ဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "買い（かい）ます→買お（かお）う。",
+          "myanmar": "ဝယ်သည်→ဝယ်မယ်။"
+        },
+        {
+          "japanese": "見（み）ます→見よ（みよ）う。",
+          "myanmar": "ကြည့်သည်→ကြည့်မယ်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 31,
+          "section": "練習A",
+          "number": 1,
+          "page": 46,
+          "pdfPage": 69
+        }
+      ],
+      "formTables": [
+        {
+          "title": "意向形（いこうけい）",
+          "ruleMyanmar": "I: う တန်း→お တန်း＋う။ II: る→よう။ III: 来る→来よう၊ する→しよう။",
+          "columns": [
+            "グループ",
+            "ます形（ますけい）",
+            "意向形（いこうけい）"
+          ],
+          "rows": [
+            [
+              "I",
+              "かいます",
+              "かおう"
+            ],
+            [
+              "I",
+              "あるきます",
+              "あるこう"
+            ],
+            [
+              "I",
+              "いそぎます",
+              "いそごう"
+            ],
+            [
+              "I",
+              "なおします",
+              "なおそう"
+            ],
+            [
+              "I",
+              "まちます",
+              "まとう"
+            ],
+            [
+              "I",
+              "あそびます",
+              "あそぼう"
+            ],
+            [
+              "I",
+              "やすみます",
+              "やすもう"
+            ],
+            [
+              "I",
+              "のります",
+              "のろう"
+            ],
+            [
+              "II",
+              "かえます",
+              "かえよう"
+            ],
+            [
+              "II",
+              "おぼえます",
+              "おぼえよう"
+            ],
+            [
+              "II",
+              "みます",
+              "みよう"
+            ],
+            [
+              "III",
+              "きます",
+              "こよう"
+            ],
+            [
+              "III",
+              "します",
+              "しよう"
+            ],
+            [
+              "III",
+              "きゅうけいします",
+              "きゅうけいしよう"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-31-a-2",
+      "_id": "n4-minna-grammar-31-a-2",
+      "chapterId": "n4-minna-grammar-31",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "意向形（いこうけい）（誘い（さそい））",
+      "meaning": "…ကြစို့",
+      "grammarExplanation": "～ましょう ၏ ရိုးရိုးစကားပြောပုံဖြစ်သည်။ ရင်းနှီးသူများကို ဖိတ်ခေါ်သည့်အခါ သုံးပြီး တရားဝင်အခြေအနေတွင် ましょう က ပိုသင့်တော်သည်။",
+      "examples": [
+        {
+          "japanese": "買い物（かいもの）に行こ（いこ）う。",
+          "myanmar": "ဈေးဝယ်သွားကြစို့။"
+        },
+        {
+          "japanese": "公園（こうえん）を散歩（さんぽ）しよう。",
+          "myanmar": "ပန်းခြံမှာ လမ်းလျှောက်ကြစို့။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 31,
+          "section": "練習A",
+          "number": 2,
+          "page": 46,
+          "pdfPage": 69
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-31-a-3",
+      "_id": "n4-minna-grammar-31-a-3",
+      "chapterId": "n4-minna-grammar-31",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "意向形（いこうけい）＋と思っ（おもっ）ています",
+      "meaning": "…မယ်လို့ စိတ်ကူးထားသည်",
+      "grammarExplanation": "ယခင်ကတည်းက စဉ်းစားထားသော ရည်ရွယ်ချက်ကို ပြသည်။ と 思います သည် ထိုအချိန်တွင် ဆုံးဖြတ်သည့်အခါလည်း သုံးနိုင်သည်။",
+      "examples": [
+        {
+          "japanese": "外国（がいこく）で働こ（はたらこ）うと思っ（おもっ）ています。",
+          "myanmar": "နိုင်ငံခြားမှာ အလုပ်လုပ်မယ်လို့ စိတ်ကူးထားသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 31,
+          "section": "練習A",
+          "number": 3,
+          "page": 46,
+          "pdfPage": 69
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-31-a-4",
+      "_id": "n4-minna-grammar-31-a-4",
+      "chapterId": "n4-minna-grammar-31",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "まだVていません",
+      "meaning": "မ…ရသေးပါ",
+      "grammarExplanation": "ပြီးစီးသင့်သော်လည်း အခုချိန်အထိ မပြီးသေးခြင်းကို ပြသည်။ まだ နှင့် အငြင်းပုံ ていません ကို တွဲပါ။",
+      "examples": [
+        {
+          "japanese": "レポートはまだ出し（だし）ていません。",
+          "myanmar": "အစီရင်ခံစာကို မတင်ရသေးပါ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 31,
+          "section": "練習A",
+          "number": 4,
+          "page": 46,
+          "pdfPage": 69
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-31-a-5",
+      "_id": "n4-minna-grammar-31-a-5",
+      "chapterId": "n4-minna-grammar-31",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "V辞書形（じしょけい）／Vない形（ないけい）＋つもりです",
+      "meaning": "…ရန် ရည်ရွယ်ထားသည်",
+      "grammarExplanation": "ကိုယ်တိုင် ခိုင်ခိုင်မာမာ ရည်ရွယ်ထားသည့်အစီအစဉ်ဖြစ်သည်။ မလုပ်ရန် ရည်ရွယ်လျှင် Vない＋つもりです သုံးပါ။",
+      "examples": [
+        {
+          "japanese": "私（わたし）はずっと日本（にほん）に住む（すむ）つもりです。",
+          "myanmar": "ကျွန်ုပ် ဂျပန်မှာ အမြဲနေဖို့ ရည်ရွယ်ထားသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 31,
+          "section": "練習A",
+          "number": 5,
+          "page": 46,
+          "pdfPage": 69
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-31-a-6",
+      "_id": "n4-minna-grammar-31-a-6",
+      "chapterId": "n4-minna-grammar-31",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "V辞書形（じしょけい）／Nの＋予定（よてい）です",
+      "meaning": "…မည့် အစီအစဉ်ရှိသည်",
+      "grammarExplanation": "အချိန်ဇယား သို့မဟုတ် သတ်မှတ်ထားသည့် အစီအစဉ်ကို ပြသည်။ ကိုယ်ပိုင်ဆန္ဒပြသော つもり ထက် ပြင်ပအစီအစဉ်အတွက်လည်း သုံးနိုင်သည်။",
+      "examples": [
+        {
+          "japanese": "午後（ごご）は会議（かいぎ）の予定（よてい）です。",
+          "myanmar": "နေ့လယ်ပိုင်းမှာ အစည်းအဝေးလုပ်ဖို့ အစီအစဉ်ရှိသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 31,
+          "section": "練習A",
+          "number": 6,
+          "page": 46,
+          "pdfPage": 69
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-32-a-1",
+      "_id": "n4-minna-grammar-32-a-1",
+      "chapterId": "n4-minna-grammar-32",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vた形（たけい）／Vない形（ないけい）＋ほうがいいです",
+      "meaning": "…တာ ပိုကောင်းသည်",
+      "grammarExplanation": "အကြံပေးခြင်းဖြစ်သည်။ လုပ်သင့်သည်ဆိုလျှင် Vた＋ほうがいい၊ မလုပ်သင့်လျှင် Vない＋ほうがいい သုံးသည်။ အခြေအနေပေါ်မူတည်၍ အမိန့်သံထွက်နိုင်သဖြင့် သတိပြုပါ။",
+      "examples": [
+        {
+          "japanese": "病院（びょういん）へ行っ（いっ）たほうがいいです。",
+          "myanmar": "ဆေးရုံသွားတာ ပိုကောင်းသည်။"
+        },
+        {
+          "japanese": "たばこを吸わ（すわ）ないほうがいいです。",
+          "myanmar": "ဆေးလိပ်မသောက်တာ ပိုကောင်းသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 32,
+          "section": "練習A",
+          "number": 1,
+          "page": 54,
+          "pdfPage": 77
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-32-a-2",
+      "_id": "n4-minna-grammar-32-a-2",
+      "chapterId": "n4-minna-grammar-32",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "普通形（ふつうけい）＋でしょう",
+      "meaning": "…မည်ထင်သည် / …လိမ့်မည်",
+      "grammarExplanation": "အခြေအနေပေါ်မူတည်၍ ဖြစ်နိုင်ခြေကို ခန့်မှန်းပြောဆိုသည်။ နာမ်နှင့် な形容詞တွင် だ ကို ဖြုတ်ပါ။ သေချာအတည်ပြုထားသော သတင်းမဟုတ်ပါ။",
+      "examples": [
+        {
+          "japanese": "今夜（こんや）は星（ほし）が見える（みえる）でしょう。",
+          "myanmar": "ဒီည ကြယ်တွေ မြင်ရလိမ့်မည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 32,
+          "section": "練習A",
+          "number": 2,
+          "page": 54,
+          "pdfPage": 77
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-32-a-3",
+      "_id": "n4-minna-grammar-32-a-3",
+      "chapterId": "n4-minna-grammar-32",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "普通形（ふつうけい）＋かもしれません",
+      "meaning": "…ကောင်း…နိုင်သည်",
+      "grammarExplanation": "မသေချာသော ဖြစ်နိုင်ခြေကို ပြသည်။ နာမ်နှင့် な形容詞 ပစ္စုပ္ပန်အတည်ပုံတွင် だ မထည့်ပါ။ でしょう ထက် မသေချာမှုပိုများသည်။",
+      "examples": [
+        {
+          "japanese": "彼（かれ）は会社（かいしゃ）を辞める（やめる）かもしれません。",
+          "myanmar": "သူ အလုပ်က ထွက်ကောင်းထွက်နိုင်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 32,
+          "section": "練習A",
+          "number": 3,
+          "page": 54,
+          "pdfPage": 77
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-33-a-1",
+      "_id": "n4-minna-grammar-33-a-1",
+      "chapterId": "n4-minna-grammar-33",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "命令形（めいれいけい）・禁止形（きんしけい）",
+      "meaning": "အမိန့်ပုံနှင့် တားမြစ်ပုံ",
+      "grammarExplanation": "命令形မှာ အုပ်စု I う→え၊ အုပ်စု II る→ろ၊ する→しろ၊ 来る→来い ဖြစ်သည်။ 禁止形မှာ မူရင်းကြိယာ＋な ဖြစ်သည်။ ပြင်းထန်သောအသုံးဖြစ်၍ အရေးပေါ်၊ သတိပေးဆိုင်းဘုတ်စသည့်နေရာတွင် သုံးသည်။",
+      "examples": [
+        {
+          "japanese": "言い（いい）ます→言え（いえ）／言う（いう）な。",
+          "myanmar": "ပြောသည်→ပြောစမ်း／မပြောနဲ့။"
+        },
+        {
+          "japanese": "見（み）ます→見ろ（みろ）／見る（みる）な。",
+          "myanmar": "ကြည့်သည်→ကြည့်စမ်း／မကြည့်နဲ့။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 33,
+          "section": "練習A",
+          "number": 1,
+          "page": 62,
+          "pdfPage": 85
+        }
+      ],
+      "formTables": [
+        {
+          "title": "命令形（めいれいけい）・禁止形（きんしけい）",
+          "ruleMyanmar": "အမိန့်: I う→え၊ II る→ろ၊ III 来い／しろ။ တားမြစ်: 辞書形＋な။",
+          "columns": [
+            "グループ",
+            "ます形（ますけい）",
+            "命令形（めいれいけい）",
+            "禁止形（きんしけい）"
+          ],
+          "rows": [
+            [
+              "I",
+              "いいます",
+              "いえ",
+              "いうな"
+            ],
+            [
+              "I",
+              "かきます",
+              "かけ",
+              "かくな"
+            ],
+            [
+              "I",
+              "およぎます",
+              "およげ",
+              "およぐな"
+            ],
+            [
+              "I",
+              "だします",
+              "だせ",
+              "だすな"
+            ],
+            [
+              "I",
+              "たちます",
+              "たて",
+              "たつな"
+            ],
+            [
+              "I",
+              "あそびます",
+              "あそべ",
+              "あそぶな"
+            ],
+            [
+              "I",
+              "のみます",
+              "のめ",
+              "のむな"
+            ],
+            [
+              "I",
+              "すわります",
+              "すわれ",
+              "すわるな"
+            ],
+            [
+              "II",
+              "やめます",
+              "やめろ",
+              "やめるな"
+            ],
+            [
+              "II",
+              "でます",
+              "でろ",
+              "でるな"
+            ],
+            [
+              "II",
+              "みます",
+              "みろ",
+              "みるな"
+            ],
+            [
+              "II",
+              "おります",
+              "おりろ",
+              "おりるな"
+            ],
+            [
+              "III",
+              "きます",
+              "こい",
+              "くるな"
+            ],
+            [
+              "III",
+              "します",
+              "しろ",
+              "するな"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-33-a-2",
+      "_id": "n4-minna-grammar-33-a-2",
+      "chapterId": "n4-minna-grammar-33",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "命令形（めいれいけい） / V辞書形（じしょけい）＋な",
+      "meaning": "…စမ်း / မ…နဲ့",
+      "grammarExplanation": "ပြင်းထန်သော အမိန့်နှင့် တားမြစ်ချက်ဖြစ်သည်။ သာမန်ယဉ်ကျေးစွာ တောင်းဆိုရာတွင် てください／ないでください သုံးပါ။",
+      "examples": [
+        {
+          "japanese": "逃げろ（にげろ）。",
+          "myanmar": "ပြေးတော့။"
+        },
+        {
+          "japanese": "動く（うごく）な。",
+          "myanmar": "မလှုပ်နဲ့။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 33,
+          "section": "練習A",
+          "number": 2,
+          "page": 62,
+          "pdfPage": 85
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-33-a-3",
+      "_id": "n4-minna-grammar-33-a-3",
+      "chapterId": "n4-minna-grammar-33",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "「～」と書い（かい）てあります／読み（よみ）ます",
+      "meaning": "“… ”ဟု ရေးထားသည် / ဖတ်သည်",
+      "grammarExplanation": "စာလုံး သို့မဟုတ် ဆိုင်းဘုတ်၏ အကြောင်းအရာကို と ဖြင့် ကိုးကားသည်။ 書いてあります သည် ရေးထားသောရလဒ်၊ 読みます သည် ဖတ်ပုံကို ပြသည်။",
+      "examples": [
+        {
+          "japanese": "あそこに「車（くるま）を止める（とめる）な」と書い（かい）てあります。",
+          "myanmar": "ဟိုနေရာမှာ “ကားမရပ်ရ” လို့ ရေးထားသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 33,
+          "section": "練習A",
+          "number": 3,
+          "page": 62,
+          "pdfPage": 85
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-33-a-4",
+      "_id": "n4-minna-grammar-33-a-4",
+      "chapterId": "n4-minna-grammar-33",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "～という意味（いみ）です",
+      "meaning": "…ဟူသော အဓိပ္ပာယ်ဖြစ်သည်",
+      "grammarExplanation": "စကားလုံး၊ ဆိုင်းဘုတ် သို့မဟုတ် သင်္ကေတ၏ အဓိပ္ပာယ်ကို ရှင်းပြသည်။ という ကို တစ်ဆက်တည်း ဆက်သုံးပါ။",
+      "examples": [
+        {
+          "japanese": "このマークは止まれ（とまれ）という意味（いみ）です。",
+          "myanmar": "ဒီသင်္ကေတက ရပ်ပါဟူသော အဓိပ္ပာယ်ဖြစ်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 33,
+          "section": "練習A",
+          "number": 4,
+          "page": 62,
+          "pdfPage": 85
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-33-a-5",
+      "_id": "n4-minna-grammar-33-a-5",
+      "chapterId": "n4-minna-grammar-33",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "普通形（ふつうけい）＋と言っ（いっ）ていました",
+      "meaning": "…လို့ ပြောခဲ့သည်",
+      "grammarExplanation": "အခြားသူပြောခဲ့သည့်အကြောင်းကို ပြန်တင်ပြသည်။ အတိအကျစကားလုံးများကို 「～」 ဖြင့် ကိုးကားနိုင်ပြီး သွယ်ဝိုက်ပြောရာတွင် ရိုးရိုးပုံစံသုံးသည်။",
+      "examples": [
+        {
+          "japanese": "山田（やまだ）さんは明日（あした）5時（じ）に来る（くる）と言っ（いっ）ていました。",
+          "myanmar": "ယာမဒါက မနက်ဖြန် ငါးနာရီမှာ လာမယ်လို့ ပြောခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 33,
+          "section": "練習A",
+          "number": 5,
+          "page": 62,
+          "pdfPage": 85
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-33-a-6",
+      "_id": "n4-minna-grammar-33-a-6",
+      "chapterId": "n4-minna-grammar-33",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "～と伝え（つたえ）ていただけませんか",
+      "meaning": "…လို့ တစ်ဆင့်ပြောပေးနိုင်မလား",
+      "grammarExplanation": "ကိုယ်ပြောလိုသည့် အကြောင်းအရာကို と ဖြင့် ကိုးကားပြီး လူတစ်ဦးထံ ဆက်သွယ်ပြောပေးရန် ယဉ်ကျေးစွာ တောင်းဆိုသည်။",
+      "examples": [
+        {
+          "japanese": "田中（たなか）さんに10分（ふん）ほど遅れる（おくれる）と伝え（つたえ）ていただけませんか。",
+          "myanmar": "တာနာကာကို ဆယ်မိနစ်လောက် နောက်ကျမယ်လို့ တစ်ဆင့်ပြောပေးနိုင်မလား။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 33,
+          "section": "練習A",
+          "number": 6,
+          "page": 62,
+          "pdfPage": 85
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-34-a-1",
+      "_id": "n4-minna-grammar-34-a-1",
+      "chapterId": "n4-minna-grammar-34",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "V辞書形（じしょけい）／Vた形（たけい）／Nの＋とおりに",
+      "meaning": "…အတိုင်း",
+      "grammarExplanation": "ပြောထား၊ မြင်ထား၊ သင်ထားသည့်နည်းအတိုင်း လုပ်ခြင်းကို ပြသည်။ နာမ်နောက်တွင် のとおりに သုံးသည်။",
+      "examples": [
+        {
+          "japanese": "私（わたし）が言っ（いっ）たとおりに、言っ（いっ）てください。",
+          "myanmar": "ကျွန်ုပ် ပြောခဲ့သည့်အတိုင်း ပြောပါ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 34,
+          "section": "練習A",
+          "number": 1,
+          "page": 70,
+          "pdfPage": 93
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-34-a-2",
+      "_id": "n4-minna-grammar-34-a-2",
+      "chapterId": "n4-minna-grammar-34",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vた形（たけい）／Nの＋あとで",
+      "meaning": "…ပြီးနောက်",
+      "grammarExplanation": "ပထမလုပ်ဆောင်ချက်ပြီးစီးပြီးနောက် နောက်လုပ်ဆောင်ချက် ဖြစ်သည်။ Vた＋あとで၊ Nの＋あとで ဟု ဆက်သည်။",
+      "examples": [
+        {
+          "japanese": "仕事（しごと）が終わっ（おわっ）たあとで、飲み（のみ）に行き（いき）ます。",
+          "myanmar": "အလုပ်ပြီးနောက် သောက်ဖို့ သွားမည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 34,
+          "section": "練習A",
+          "number": 2,
+          "page": 70,
+          "pdfPage": 93
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-34-a-3",
+      "_id": "n4-minna-grammar-34-a-3",
+      "chapterId": "n4-minna-grammar-34",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vて／Vないで＋V",
+      "meaning": "…လျက် / မ…ဘဲ",
+      "grammarExplanation": "လုပ်ဆောင်သည့်အနေအထား သို့မဟုတ် တွဲဖက်အခြေအနေကို ပြသည်။ အငြင်းမှာ Vないで ဖြစ်ပြီး Vなくて နှင့် မရောပါနှင့်။",
+      "examples": [
+        {
+          "japanese": "傘（かさ）を持っ（もっ）て出かけ（でかけ）ます。",
+          "myanmar": "ထီးယူပြီး အပြင်ထွက်သည်။"
+        },
+        {
+          "japanese": "朝（あさ）ご飯（ごはん）を食べ（たべ）ないで出かけ（でかけ）ます。",
+          "myanmar": "မနက်စာမစားဘဲ အပြင်ထွက်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 34,
+          "section": "練習A",
+          "number": 3,
+          "page": 70,
+          "pdfPage": 93
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-34-a-4",
+      "_id": "n4-minna-grammar-34-a-4",
+      "chapterId": "n4-minna-grammar-34",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vないで、～",
+      "meaning": "…မလုပ်ဘဲ အစား…လုပ်သည်",
+      "grammarExplanation": "ရွေးချယ်စရာတစ်ခုကို မလုပ်ဘဲ နောက်တစ်ခုကို လုပ်ခြင်းကို ပြသည်။ ပြီးလျှင်という အချိန်အစီအစဉ်ထက် အစားထိုးရွေးချယ်မှုကို အလေးပေးသည်။",
+      "examples": [
+        {
+          "japanese": "エレベーターに乗ら（のら）ないで、階段（かいだん）を使い（つかい）ます。",
+          "myanmar": "ဓာတ်လှေကားမစီးဘဲ လှေကားကို သုံးမည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 34,
+          "section": "練習A",
+          "number": 4,
+          "page": 70,
+          "pdfPage": 93
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-35-a-1",
+      "_id": "n4-minna-grammar-35-a-1",
+      "chapterId": "n4-minna-grammar-35",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "条件形（じょうけんけい）",
+      "meaning": "အခြေအနေပြပုံစံ",
+      "grammarExplanation": "အုပ်စု I う→え＋ば၊ အုပ်စု II る→れば၊ する→すれば၊ 来る→来れば ဖြစ်သည်။ い形容詞 い→ければ၊ な形容詞နှင့် နာမ်တွင် なら သုံးသည်။",
+      "examples": [
+        {
+          "japanese": "飲み（のみ）ます→飲め（のめ）ば。",
+          "myanmar": "သောက်သည်→သောက်လျှင်။"
+        },
+        {
+          "japanese": "高い（たかい）→高けれ（たかけれ）ば。",
+          "myanmar": "ဈေးကြီးသည်→ဈေးကြီးလျှင်။"
+        },
+        {
+          "japanese": "静か（しずか）→静か（しずか）なら。",
+          "myanmar": "တိတ်ဆိတ်သည်→တိတ်ဆိတ်လျှင်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 35,
+          "section": "練習A",
+          "number": 1,
+          "page": 78,
+          "pdfPage": 101
+        }
+      ],
+      "formTables": [
+        {
+          "title": "条件形（じょうけんけい）",
+          "ruleMyanmar": "I: う→え＋ば။ II: る→れば။ III: 来れば／すれば။ い形: い→ければ။ な形・N: なら။",
+          "columns": [
+            "グループ",
+            "元の形（もとのかたち）",
+            "条件形（じょうけんけい）"
+          ],
+          "rows": [
+            [
+              "I",
+              "あいます",
+              "あえば"
+            ],
+            [
+              "I",
+              "ききます",
+              "きけば"
+            ],
+            [
+              "I",
+              "いそぎます",
+              "いそげば"
+            ],
+            [
+              "I",
+              "だします",
+              "だせば"
+            ],
+            [
+              "I",
+              "まちます",
+              "まてば"
+            ],
+            [
+              "I",
+              "よびます",
+              "よべば"
+            ],
+            [
+              "I",
+              "のみます",
+              "のめば"
+            ],
+            [
+              "I",
+              "ふれます",
+              "ふれば"
+            ],
+            [
+              "II",
+              "はれます",
+              "はれれば"
+            ],
+            [
+              "II",
+              "みます",
+              "みれば"
+            ],
+            [
+              "III",
+              "きます",
+              "くれば"
+            ],
+            [
+              "III",
+              "します",
+              "すれば"
+            ],
+            [
+              "い形（がた）",
+              "たかい",
+              "たかければ"
+            ],
+            [
+              "い形（がた）",
+              "いい",
+              "よければ"
+            ],
+            [
+              "な形（かたち）",
+              "きれい",
+              "きれいなら"
+            ],
+            [
+              "な形（かたち）",
+              "まじめ",
+              "まじめなら"
+            ],
+            [
+              "名詞（めいし）",
+              "あめ",
+              "あめなら"
+            ],
+            [
+              "名詞（めいし）",
+              "むりょう",
+              "むりょうなら"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-35-a-2",
+      "_id": "n4-minna-grammar-35-a-2",
+      "chapterId": "n4-minna-grammar-35",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vば、～",
+      "meaning": "…လျှင်",
+      "grammarExplanation": "အခြေအနေတစ်ခု ပြည့်မီလျှင် ဖြစ်လာမည့်ရလဒ်ကို ပြသည်။ တူညီသောလူ၏ တမင်လုပ်ဆောင်ချက်နှစ်ခု ဆက်၍ ဖိတ်ခေါ်၊ တောင်းဆိုရန် ば ကို လွယ်လွယ်မသုံးပါနှင့်။",
+      "examples": [
+        {
+          "japanese": "説明（せつめい）書（しょ）を読め（よめ）ば、使い方（つかいかた）が分かり（わかり）ます。",
+          "myanmar": "လမ်းညွှန်စာအုပ်ကို ဖတ်လျှင် သုံးနည်း နားလည်မည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 35,
+          "section": "練習A",
+          "number": 2,
+          "page": 78,
+          "pdfPage": 101
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-35-a-3",
+      "_id": "n4-minna-grammar-35-a-3",
+      "chapterId": "n4-minna-grammar-35",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vなければ、～",
+      "meaning": "မ…လျှင်",
+      "grammarExplanation": "Vない ပုံစံ၏ ない ကို なければ သို့ ပြောင်းပါ။ အခြေအနေမဖြစ်လျှင် နောက်ဆက်တွဲရလဒ်ကို ပြသည်။",
+      "examples": [
+        {
+          "japanese": "6時（じ）に起き（おき）なければ、会社（かいしゃ）に遅れ（おくれ）ます。",
+          "myanmar": "ခြောက်နာရီမှာ မထလျှင် အလုပ်နောက်ကျမည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 35,
+          "section": "練習A",
+          "number": 3,
+          "page": 78,
+          "pdfPage": 101
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-35-a-4",
+      "_id": "n4-minna-grammar-35-a-4",
+      "chapterId": "n4-minna-grammar-35",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "い形（けい）ければ／な形（けい）なら、～",
+      "meaning": "…လျှင် / …ဆိုလျှင်",
+      "grammarExplanation": "い形容詞ကို い ဖြုတ်၍ ければ၊ な形容詞ကို な မထည့်ဘဲ なら ဖြင့် ဆက်ပါ။ အငြင်းပုံမှာ よくなければ၊ 暇でなければ ကဲ့သို့ ဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "明日（あした）、体（からだ）の調子（ちょうし）がよければ、行ける（いける）と思い（おもい）ます。",
+          "myanmar": "မနက်ဖြန် နေကောင်းလျှင် သွားနိုင်မယ်လို့ ထင်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 35,
+          "section": "練習A",
+          "number": 4,
+          "page": 78,
+          "pdfPage": 101
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-35-a-5",
+      "_id": "n4-minna-grammar-35-a-5",
+      "chapterId": "n4-minna-grammar-35",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "疑問詞（ぎもんし）＋条件形（じょうけんけい）＋いいですか",
+      "meaning": "ဘယ်လိုလုပ်လျှင် ကောင်းမလဲ",
+      "grammarExplanation": "ဘယ်လိုနည်းနှင့် လုပ်ရမည်ကို အကြံတောင်းခြင်းဖြစ်သည်။ どうすれば／どうやって行けば စသည်တို့ကို သုံးနိုင်သည်။",
+      "examples": [
+        {
+          "japanese": "東京（とうきょう）スカイツリーに上り（のぼり）たいんですが、どうすればいいですか。",
+          "myanmar": "တိုကျိုစကိုင်းထရီပေါ် တက်ချင်လို့ ဘယ်လိုလုပ်ရမလဲ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 35,
+          "section": "練習A",
+          "number": 5,
+          "page": 78,
+          "pdfPage": 101
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-35-a-6",
+      "_id": "n4-minna-grammar-35-a-6",
+      "chapterId": "n4-minna-grammar-35",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Nなら、～",
+      "meaning": "…အကြောင်းဆိုရင်",
+      "grammarExplanation": "တစ်ဖက်လူ ပြောသောအကြောင်းကို ခေါင်းစဉ်ယူပြီး အကြံပေးသည်။ အချိန်အလိုက် “ဖြစ်ပြီးနောက်” ဟု မဆိုလိုပါ။",
+      "examples": [
+        {
+          "japanese": "紅葉（こうよう）なら、日光（にっこう）がいいです。",
+          "myanmar": "ဆောင်းဦးရွက်လှကို ကြည့်ဖို့ဆိုရင် နိက္ကိုက ကောင်းသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 35,
+          "section": "練習A",
+          "number": 6,
+          "page": 78,
+          "pdfPage": 101
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-36-a-1",
+      "_id": "n4-minna-grammar-36-a-1",
+      "chapterId": "n4-minna-grammar-36",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "V辞書形（じしょけい）／Vない形（ないけい）＋ように、～",
+      "meaning": "…နိုင်အောင် / မ…အောင်",
+      "grammarExplanation": "အခြေအနေတစ်ခု ဖြစ်လာစေရန် ရည်ရွယ်ပြီး လုပ်ခြင်းကို ပြသည်။ 可能形၊ 分かる စသည့် ကိုယ်တိုင်တိုက်ရိုက်မထိန်းချုပ်နိုင်သော အခြေအနေနှင့် တွဲလေ့ရှိသည်။",
+      "examples": [
+        {
+          "japanese": "日本語（にほんご）が話せる（はなせる）ように、毎日（まいにち）練習（れんしゅう）します。",
+          "myanmar": "ဂျပန်စကား ပြောနိုင်အောင် နေ့တိုင်း လေ့ကျင့်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 36,
+          "section": "練習A",
+          "number": 1,
+          "page": 90,
+          "pdfPage": 113
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-36-a-2",
+      "_id": "n4-minna-grammar-36-a-2",
+      "chapterId": "n4-minna-grammar-36",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "V辞書形（じしょけい）＋ようになりました",
+      "meaning": "…လာနိုင်ပြီ / …ဖြစ်လာပြီ",
+      "grammarExplanation": "ယခင်က မဖြစ်နိုင်သည့် အလေ့အထ၊ စွမ်းရည် သို့မဟုတ် အခြေအနေက အခုဖြစ်လာခြင်းကို ပြသည်။ အငြင်းပြောင်းလဲမှုတွင် ～なくなりました လည်း သုံးသည်။",
+      "examples": [
+        {
+          "japanese": "日本語（にほんご）で自分（じぶん）の意見（いけん）が言える（いえる）ようになりました。",
+          "myanmar": "ဂျပန်လို မိမိအမြင်ကို ပြောနိုင်လာပြီ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 36,
+          "section": "練習A",
+          "number": 2,
+          "page": 90,
+          "pdfPage": 113
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-36-a-3",
+      "_id": "n4-minna-grammar-36-a-3",
+      "chapterId": "n4-minna-grammar-36",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "V辞書形（じしょけい）／Vない形（ないけい）＋ようにしています",
+      "meaning": "…ဖို့ အမြဲဂရုစိုက်လုပ်သည်",
+      "grammarExplanation": "ရည်မှန်းချက်အတိုင်း ပုံမှန်ကြိုးစားလုပ်ဆောင်နေသည့် အလေ့အထကို ပြသည်။ တစ်ကြိမ်တည်း ဆုံးဖြတ်ခြင်းထက် ရေရှည်ကြိုးပမ်းမှုကို အလေးပေးသည်။",
+      "examples": [
+        {
+          "japanese": "できるだけ10時（じ）までに家（いえ）へ帰る（かえる）ようにしています。",
+          "myanmar": "တတ်နိုင်သလောက် ဆယ်နာရီမတိုင်ခင် အိမ်ပြန်ဖို့ ကြိုးစားနေသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 36,
+          "section": "練習A",
+          "number": 3,
+          "page": 90,
+          "pdfPage": 113
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-36-a-4",
+      "_id": "n4-minna-grammar-36-a-4",
+      "chapterId": "n4-minna-grammar-36",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "V辞書形（じしょけい）／Vない形（ないけい）＋ようにしてください",
+      "meaning": "…ဖို့ ဂရုစိုက်ပေးပါ",
+      "grammarExplanation": "အမြဲဂရုစိုက် လုပ်ရန် သို့မဟုတ် မလုပ်ရန် ယဉ်ကျေးစွာ သတိပေးသည်။ တစ်ကြိမ်လုပ်ပေးပါဟူသော てください နှင့် ကွာသည်။",
+      "examples": [
+        {
+          "japanese": "絶対（ぜったい）にパスポートをなくさないようにしてください。",
+          "myanmar": "နိုင်ငံကူးလက်မှတ် လုံးဝမပျောက်အောင် ဂရုစိုက်ပါ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 36,
+          "section": "練習A",
+          "number": 4,
+          "page": 90,
+          "pdfPage": 113
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-37-a-1",
+      "_id": "n4-minna-grammar-37-a-1",
+      "chapterId": "n4-minna-grammar-37",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "受身形（うけみけい）",
+      "meaning": "ခံရပုံစံ",
+      "grammarExplanation": "အုပ်စု I တွင် う→あ＋れる ဖြစ်ပြီး う နောက်ဆုံးဆို われる ဖြစ်သည်။ အုပ်စု II る→られる၊ する→される၊ 来る→来られる ဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "言い（いい）ます→言わ（いわ）れます。",
+          "myanmar": "ပြောသည်→အပြောခံရသည်။"
+        },
+        {
+          "japanese": "褒め（ほめ）ます→褒め（ほめ）られます。",
+          "myanmar": "ချီးကျူးသည်→ချီးကျူးခံရသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 37,
+          "section": "練習A",
+          "number": 1,
+          "page": 98,
+          "pdfPage": 121
+        }
+      ],
+      "formTables": [
+        {
+          "title": "受身形（うけみけい）",
+          "ruleMyanmar": "I: う→あ＋れる၊ う နောက်ဆုံးဆို われる။ II: る→られる။ III: 来られる／される။",
+          "columns": [
+            "グループ",
+            "ます形（ますけい）",
+            "受身形（うけみけい）"
+          ],
+          "rows": [
+            [
+              "I",
+              "いいます",
+              "いわれます"
+            ],
+            [
+              "I",
+              "かきます",
+              "かかれます"
+            ],
+            [
+              "I",
+              "おします",
+              "おされます"
+            ],
+            [
+              "I",
+              "まちます",
+              "またれます"
+            ],
+            [
+              "I",
+              "よびます",
+              "よばれます"
+            ],
+            [
+              "I",
+              "ふみます",
+              "ふまれます"
+            ],
+            [
+              "I",
+              "とります",
+              "とられます"
+            ],
+            [
+              "II",
+              "ほめます",
+              "ほめられます"
+            ],
+            [
+              "II",
+              "しらべます",
+              "しらべられます"
+            ],
+            [
+              "II",
+              "みます",
+              "みられます"
+            ],
+            [
+              "III",
+              "きます",
+              "こられます"
+            ],
+            [
+              "III",
+              "します",
+              "されます"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-37-a-2",
+      "_id": "n4-minna-grammar-37-a-2",
+      "chapterId": "n4-minna-grammar-37",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "人（ひと）は人（ひと）に受身形（うけみけい）",
+      "meaning": "သူတစ်ပါး၏ လုပ်ဆောင်မှုကို ခံရသည်",
+      "grammarExplanation": "လုပ်ဆောင်မှုခံရသူကို は၊ လုပ်ဆောင်သူကို に ဖြင့် ပြသည်။ ကောင်းသောအကြောင်းအရာနှင့်လည်း သုံးနိုင်သဖြင့် အမြဲမကောင်းဟု မယူဆပါနှင့်။",
+      "examples": [
+        {
+          "japanese": "私（わたし）は部長（ぶちょう）に褒め（ほめ）られました。",
+          "myanmar": "ကျွန်ုပ် ဌာနမှူး၏ ချီးကျူးမှုကို ခံခဲ့ရသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 37,
+          "section": "練習A",
+          "number": 2,
+          "page": 98,
+          "pdfPage": 121
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-37-a-3",
+      "_id": "n4-minna-grammar-37-a-3",
+      "chapterId": "n4-minna-grammar-37",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "人（ひと）は人（ひと）に物（もの）を受身形（うけみけい）",
+      "meaning": "မိမိပိုင်အရာအပေါ် လုပ်ခံရခြင်း",
+      "grammarExplanation": "ထိခိုက်ခံစားရသူကို は၊ လုပ်သူကို に၊ ထိခိုက်သည့် မိမိပိုင်အရာကို を ဖြင့် ပြသည်။",
+      "examples": [
+        {
+          "japanese": "私（わたし）は誰（だれ）かに自転車（じてんしゃ）を取ら（とら）れました。",
+          "myanmar": "ကျွန်ုပ်၏ စက်ဘီးကို တစ်ယောက်ယောက် ခိုးယူသွားခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 37,
+          "section": "練習A",
+          "number": 3,
+          "page": 98,
+          "pdfPage": 121
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-37-a-4",
+      "_id": "n4-minna-grammar-37-a-4",
+      "chapterId": "n4-minna-grammar-37",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Nが受身形（うけみけい）（行事（ぎょうじ））",
+      "meaning": "…ကို ကျင်းပသည်",
+      "grammarExplanation": "အများပြည်သူဆိုင်ရာ ပွဲ သို့မဟုတ် လုပ်ဆောင်ချက်ကို အာရုံစိုက်ပြီး လုပ်ဆောင်သူ မဖော်ပြဘဲ ခံရပုံစံသုံးသည်။",
+      "examples": [
+        {
+          "japanese": "大阪（おおさか）で展覧（てんらん）会（かい）が開か（ひらか）れます。",
+          "myanmar": "အိုဆာကာမှာ ပြပွဲ ကျင်းပမည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 37,
+          "section": "練習A",
+          "number": 4,
+          "page": 98,
+          "pdfPage": 121
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-37-a-5",
+      "_id": "n4-minna-grammar-37-a-5",
+      "chapterId": "n4-minna-grammar-37",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Nは受身形（うけみけい）（建物（たてもの））",
+      "meaning": "…ကို တည်ဆောက်ခဲ့သည် / ဖျက်မည်",
+      "grammarExplanation": "အဆောက်အအုံ၊ ဖန်တီးထားသည့်အရာကို ဝါကျခေါင်းစဉ်အဖြစ်ထားပြီး သမိုင်း သို့မဟုတ် အစီအစဉ်ကို ခံရပုံစံဖြင့် ပြောသည်။",
+      "examples": [
+        {
+          "japanese": "この美術館（びじゅつかん）は100年（ねん）前（まえ）に建て（たて）られました。",
+          "myanmar": "ဒီပန်းချီပြတိုက်ကို လွန်ခဲ့သည့် နှစ်တစ်ရာက တည်ဆောက်ခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 37,
+          "section": "練習A",
+          "number": 5,
+          "page": 98,
+          "pdfPage": 121
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-37-a-6",
+      "_id": "n4-minna-grammar-37-a-6",
+      "chapterId": "n4-minna-grammar-37",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Nは受身形（うけみけい）＋ています",
+      "meaning": "…ကို လုပ်ဆောင်နေကြသည်",
+      "grammarExplanation": "ပစ္စည်းတင်ပို့ခြင်း၊ စာအုပ်ဖတ်ရှုခြင်းကဲ့သို့ အကျယ်အဝန်းရှိ လုပ်ဆောင်မှု သို့မဟုတ် ပုံမှန်ဖြစ်နေမှုကို ခံရပုံစံ＋ている ဖြင့် ပြသည်။",
+      "examples": [
+        {
+          "japanese": "日本（にほん）の車（くるま）はいろいろな国（くに）へ輸出（ゆしゅつ）されています。",
+          "myanmar": "ဂျပန်ကားများကို နိုင်ငံအမျိုးမျိုးသို့ တင်ပို့နေကြသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 37,
+          "section": "練習A",
+          "number": 6,
+          "page": 98,
+          "pdfPage": 121
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-38-a-1",
+      "_id": "n4-minna-grammar-38-a-1",
+      "chapterId": "n4-minna-grammar-38",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "V辞書形（じしょけい）＋のは＋形容詞（けいようし）です",
+      "meaning": "…ခြင်းက …သည်",
+      "grammarExplanation": "ကြိယာဝါကျကို の ဖြင့် နာမ်သဘောပြောင်းပြီး は ဖြင့် ခေါင်းစဉ်ယူသည်။ လုပ်ဆောင်ချက်အပေါ် သုံးသပ်ချက်ကို နောက်တွင် ပြောသည်။",
+      "examples": [
+        {
+          "japanese": "一（いち）人（にん）でこの荷物（にもつ）を運ぶ（はこぶ）のは無理（むり）です。",
+          "myanmar": "ဒီအထုပ်ကို တစ်ယောက်တည်း သယ်ဖို့ မဖြစ်နိုင်ပါဘူး။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 38,
+          "section": "練習A",
+          "number": 1,
+          "page": 106,
+          "pdfPage": 129
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-38-a-2",
+      "_id": "n4-minna-grammar-38-a-2",
+      "chapterId": "n4-minna-grammar-38",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "V辞書形（じしょけい）＋のが＋好き（すき）／下手（へた）です",
+      "meaning": "…ရတာကို ကြိုက်သည် / မကျွမ်းကျင်ပါ",
+      "grammarExplanation": "လုပ်ဆောင်ချက်ကို の ဖြင့် နာမ်သဘောပြောင်း၍ が ဖြင့် ခံစားချက်၊ စွမ်းရည်၏အကြောင်းအရာအဖြစ် ပြသည်။",
+      "examples": [
+        {
+          "japanese": "私（わたし）はクラシック音楽（おんがく）を聞く（きく）のが好き（すき）です。",
+          "myanmar": "ကျွန်ုပ် ဂန္ထဝင်တေးဂီတ နားထောင်ရတာကို ကြိုက်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 38,
+          "section": "練習A",
+          "number": 2,
+          "page": 106,
+          "pdfPage": 129
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-38-a-3",
+      "_id": "n4-minna-grammar-38-a-3",
+      "chapterId": "n4-minna-grammar-38",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "V辞書形（じしょけい）＋のを忘れ（わすれ）ました",
+      "meaning": "…ဖို့ မေ့ခဲ့သည်",
+      "grammarExplanation": "မလုပ်ရသေးသော လုပ်ဆောင်ချက်ကို မေ့သွားခြင်းဖြစ်သည်။ ပစ္စည်းတစ်ခု မေ့ကျန်ခြင်း၏ Nを忘れました နှင့် ခွဲပါ။",
+      "examples": [
+        {
+          "japanese": "電気（でんき）を消す（けす）のを忘れ（わすれ）ました。",
+          "myanmar": "မီးပိတ်ဖို့ မေ့ခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 38,
+          "section": "練習A",
+          "number": 3,
+          "page": 106,
+          "pdfPage": 129
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-38-a-4",
+      "_id": "n4-minna-grammar-38-a-4",
+      "chapterId": "n4-minna-grammar-38",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "普通形（ふつうけい）＋のを知っ（しっ）ていますか",
+      "meaning": "…ကြောင်း သိပါသလား",
+      "grammarExplanation": "အချက်အလက်ဝါကျကို の ဖြင့် နာမ်သဘောပြောင်းပြီး を ဖြင့် 知る ၏ အကြောင်းအရာအဖြစ် ပြသည်။ နာမ်နှင့် な形容詞၏ အတည်ပုံတွင် なのを ဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "来週（らいしゅう）の金曜日（きんようび）は授業（じゅぎょう）がないのを知っ（しっ）ていますか。",
+          "myanmar": "လာမည့်သောကြာနေ့ အတန်းမရှိကြောင်း သိပါသလား။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 38,
+          "section": "練習A",
+          "number": 4,
+          "page": 106,
+          "pdfPage": 129
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-38-a-5",
+      "_id": "n4-minna-grammar-38-a-5",
+      "chapterId": "n4-minna-grammar-38",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "普通形（ふつうけい）＋のはNです",
+      "meaning": "…တာက …ဖြစ်သည်",
+      "grammarExplanation": "သိပြီးသားအကြောင်းအရာထဲမှ အဓိကဖော်ပြလိုသည့် လူ၊ နေရာ၊ အချိန်၊ အရာကို နောက်ပိုင်းသို့ထား၍ အလေးပေးသည်။ နာမ်နှင့် な形容詞 ပစ္စုပ္ပန်အတည်ပုံတွင် なのは ဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "一番（いちばん）大切（たいせつ）なのは家族（かぞく）の健康（けんこう）です。",
+          "myanmar": "အရေးအကြီးဆုံးက မိသားစုရဲ့ ကျန်းမာရေးဖြစ်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 38,
+          "section": "練習A",
+          "number": 5,
+          "page": 106,
+          "pdfPage": 129
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-39-a-1",
+      "_id": "n4-minna-grammar-39-a-1",
+      "chapterId": "n4-minna-grammar-39",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vて／Vなくて／い形（けい）くて／な形（けい）で、～",
+      "meaning": "…လို့ / …ကြောင့်",
+      "grammarExplanation": "အကြောင်းရင်းနောက်တွင် ခံစားချက်၊ မဖြစ်နိုင်မှု သို့မဟုတ် သဘာဝရလဒ်ကို ဆက်ပြောသည်။ အမိန့်၊ ဖိတ်ခေါ်မှု၊ ကိုယ်တိုင်ဆုံးဖြတ်ချက်တို့ကို နောက်တွင် မဆက်သုံးပါနှင့်။",
+      "examples": [
+        {
+          "japanese": "メールを読ん（よん）で、安心（あんしん）しました。",
+          "myanmar": "အီးမေးလ်ကို ဖတ်ပြီး စိတ်အေးသွားသည်။"
+        },
+        {
+          "japanese": "家族（かぞく）に会え（あえ）なくて、寂しい（さびしい）です。",
+          "myanmar": "မိသားစုနှင့် မတွေ့နိုင်လို့ အထီးကျန်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 39,
+          "section": "練習A",
+          "number": 1,
+          "page": 114,
+          "pdfPage": 137
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-39-a-2",
+      "_id": "n4-minna-grammar-39-a-2",
+      "chapterId": "n4-minna-grammar-39",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Nで、～（原因（げんいん））",
+      "meaning": "…ကြောင့်",
+      "grammarExplanation": "ငလျင်၊ ဆူနာမီ စသော ဖြစ်ရပ်၊ ဘေးအန္တရာယ်၏ အကျိုးဆက်ကို ပြသည်။ တမင်လုပ်ရန် ရည်ရွယ်ချက်ကို မပြပါ။",
+      "examples": [
+        {
+          "japanese": "地震（じしん）で人（ひと）が大勢（たいせい）死に（しに）ました。",
+          "myanmar": "ငလျင်ကြောင့် လူအများအပြား သေဆုံးခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 39,
+          "section": "練習A",
+          "number": 2,
+          "page": 114,
+          "pdfPage": 137
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-39-a-3",
+      "_id": "n4-minna-grammar-39-a-3",
+      "chapterId": "n4-minna-grammar-39",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "普通形（ふつうけい）＋ので、～",
+      "meaning": "…သောကြောင့်",
+      "grammarExplanation": "နောက်ခံအကြောင်းရင်းကို အေးဆေးယဉ်ကျေးစွာ ရှင်းပြသည်။ နာမ်နှင့် な形容詞၏ ပစ္စုပ္ပန်အတည်မှာ なので ဖြစ်သည်။ ခွင့်တောင်းရာတွင်လည်း သုံးနိုင်သည်။",
+      "examples": [
+        {
+          "japanese": "病院（びょういん）へ行く（いく）ので、5時（じ）に帰っ（かえっ）てもいいですか。",
+          "myanmar": "ဆေးရုံသွားရမှာမို့ ငါးနာရီမှာ ပြန်လို့ရမလား။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 39,
+          "section": "練習A",
+          "number": 3,
+          "page": 114,
+          "pdfPage": 137
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-40-a-1",
+      "_id": "n4-minna-grammar-40-a-1",
+      "chapterId": "n4-minna-grammar-40",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "疑問詞（ぎもんし）＋普通形（ふつうけい）＋か、～",
+      "meaning": "ဘယ်…လဲဆိုတာ…",
+      "grammarExplanation": "မေးခွန်းကို ဝါကျအတွင်း ထည့်သွင်းသည်။ နာမ်နှင့် な形容詞၏ ပစ္စုပ္ပန်အတည်ပုံတွင် だ မထည့်ပါ။ အတွင်းဝါကျတွင် ပုံမှန်အားဖြင့် です／ます မသုံးပါ။",
+      "examples": [
+        {
+          "japanese": "どんな問題（もんだい）が試験（しけん）に出る（でる）か、分かり（わかり）ません。",
+          "myanmar": "စာမေးပွဲမှာ ဘယ်လိုမေးခွန်းတွေ ပါမလဲဆိုတာ မသိပါဘူး။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 40,
+          "section": "練習A",
+          "number": 1,
+          "page": 122,
+          "pdfPage": 145
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-40-a-2",
+      "_id": "n4-minna-grammar-40-a-2",
+      "chapterId": "n4-minna-grammar-40",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "普通形（ふつうけい）＋かどうか、～",
+      "meaning": "…ဟုတ်မဟုတ် / …မ…ဆိုတာ",
+      "grammarExplanation": "မေးခွန်းစကားလုံးမပါသော ဟုတ်/မဟုတ်မေးခွန်းကို ဝါကျအတွင်း ထည့်သည်။ နာမ်နှင့် な形容詞၏ ပစ္စုပ္ပန်အတည်ပုံတွင် だ မပါပါ။",
+      "examples": [
+        {
+          "japanese": "会議（かいぎ）室（しつ）が使える（つかえる）かどうか、確かめ（たしかめ）てください。",
+          "myanmar": "အစည်းအဝေးခန်း သုံးလို့ရမရ စစ်ဆေးပေးပါ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 40,
+          "section": "練習A",
+          "number": 2,
+          "page": 122,
+          "pdfPage": 145
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-40-a-3",
+      "_id": "n4-minna-grammar-40-a-3",
+      "chapterId": "n4-minna-grammar-40",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vてみます",
+      "meaning": "စမ်း…ကြည့်သည်",
+      "grammarExplanation": "အတွေ့အကြုံရယူရန် သို့မဟုတ် အဆင်ပြေမပြေ သိရန် လုပ်ကြည့်ခြင်းကို ပြသည်။ အကူကြိယာ みる ကို များသောအားဖြင့် ဟိရဂနဖြင့် ရေးသည်။",
+      "examples": [
+        {
+          "japanese": "この靴（くつ）を履い（はい）てみます。",
+          "myanmar": "ဒီဖိနပ်ကို စမ်းစီးကြည့်မည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 40,
+          "section": "練習A",
+          "number": 3,
+          "page": 122,
+          "pdfPage": 145
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-41-a-1",
+      "_id": "n4-minna-grammar-41-a-1",
+      "chapterId": "n4-minna-grammar-41",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "人（ひと）にNをいただきます",
+      "meaning": "လေးစားရသူထံမှ …လက်ခံရသည်",
+      "grammarExplanation": "もらいます ၏ မိမိကိုနှိမ့်ချသည့် အသုံးဖြစ်သည်။ လက်ခံသူက ပြောသူ သို့မဟုတ် ပြောသူဘက်ကလူဖြစ်ပြီး ပေးသူကို に ဖြင့် ပြသည်။",
+      "examples": [
+        {
+          "japanese": "私（わたし）は社長（しゃちょう）にお土産（みやげ）をいただきました。",
+          "myanmar": "ကျွန်ုပ် ကုမ္ပဏီဥက္ကဋ္ဌထံမှ လက်ဆောင် လက်ခံရရှိခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 41,
+          "section": "練習A",
+          "number": 1,
+          "page": 132,
+          "pdfPage": 155
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-41-a-2",
+      "_id": "n4-minna-grammar-41-a-2",
+      "chapterId": "n4-minna-grammar-41",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "人（ひと）がNをくださいます",
+      "meaning": "လေးစားရသူက …ပေးသည်",
+      "grammarExplanation": "くれます ၏ လေးစားသည့်ပုံဖြစ်သည်။ ပေးသူကို အလေးထားပြီး ပြောသူ သို့မဟုတ် ပြောသူဘက်သို့ ပေးခြင်းအတွက် သုံးသည်။",
+      "examples": [
+        {
+          "japanese": "先生（せんせい）がお土産（みやげ）をくださいました。",
+          "myanmar": "ဆရာက ကျွန်ုပ်ကို လက်ဆောင်ပေးခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 41,
+          "section": "練習A",
+          "number": 2,
+          "page": 132,
+          "pdfPage": 155
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-41-a-3",
+      "_id": "n4-minna-grammar-41-a-3",
+      "chapterId": "n4-minna-grammar-41",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "人（ひと）／動植物（どうしょくぶつ）にNをやります",
+      "meaning": "မိမိအောက်ငယ်သူ၊ တိရစ္ဆာန်၊ အပင်ကို ပေးသည်",
+      "grammarExplanation": "あげます ထက် ရင်းနှီးသည့်အသုံးဖြစ်ပြီး စာအုပ်တွင် မြေး၊ တိရစ္ဆာန်၊ အပင်အတွက် ပြထားသည်။ လူကို သုံးရာတွင် ရိုင်းသံထွက်နိုင်သဖြင့် အထက်လူကြီးအတွက် မသုံးပါနှင့်။",
+      "examples": [
+        {
+          "japanese": "私（わたし）は木（き）に水（みず）をやりました。",
+          "myanmar": "ကျွန်ုပ် သစ်ပင်ကို ရေလောင်းခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 41,
+          "section": "練習A",
+          "number": 3,
+          "page": 132,
+          "pdfPage": 155
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-41-a-4",
+      "_id": "n4-minna-grammar-41-a-4",
+      "chapterId": "n4-minna-grammar-41",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vていただきます",
+      "meaning": "တစ်ဖက်လူ၏ ကူညီမှုကို ခံယူရသည်",
+      "grammarExplanation": "Vてもらいます ၏ နှိမ့်ချသည့်ပုံစံဖြစ်သည်။ မိမိက အကျိုးခံစားရသူ ဖြစ်ကြောင်းကို အလေးပေးပြီး လုပ်ပေးသူကို に ဖြင့် ပြသည်။",
+      "examples": [
+        {
+          "japanese": "私（わたし）は先生（せんせい）にレポートを直し（なおし）ていただきました。",
+          "myanmar": "ကျွန်ုပ် ဆရာ့ထံမှ အစီရင်ခံစာ ပြင်ပေးမှုကို ရရှိခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 41,
+          "section": "練習A",
+          "number": 4,
+          "page": 132,
+          "pdfPage": 155
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-41-a-5",
+      "_id": "n4-minna-grammar-41-a-5",
+      "chapterId": "n4-minna-grammar-41",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vてくださいます",
+      "meaning": "လေးစားရသူက …ပေးသည်",
+      "grammarExplanation": "Vてくれます ၏ လေးစားသည့်ပုံဖြစ်သည်။ ကူညီလုပ်ပေးသူကို ဝါကျ၏အကြောင်းအရာအဖြစ် ထားသည်။",
+      "examples": [
+        {
+          "japanese": "先生（せんせい）が旅行（りょこう）の写真（しゃしん）を見せ（みせ）てくださいました。",
+          "myanmar": "ဆရာက ခရီးဓာတ်ပုံတွေကို ပြပေးခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 41,
+          "section": "練習A",
+          "number": 5,
+          "page": 132,
+          "pdfPage": 155
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-41-a-6",
+      "_id": "n4-minna-grammar-41-a-6",
+      "chapterId": "n4-minna-grammar-41",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vてやります",
+      "meaning": "အောက်ငယ်သူအတွက် …လုပ်ပေးသည်",
+      "grammarExplanation": "ကလေး၊ တိရစ္ဆာန် စသူတို့အတွက် လုပ်ပေးခြင်းကို ပြသည်။ လူကြီးချင်းအကြား အထက်စီးဆန်နိုင်၍ てあげます ကို သင့်တော်သလို ရွေးသုံးပါ။",
+      "examples": [
+        {
+          "japanese": "私（わたし）は孫（まご）に英語（えいご）を教え（おしえ）てやりました。",
+          "myanmar": "ကျွန်ုပ် မြေးကို အင်္ဂလိပ်စာ သင်ပေးခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 41,
+          "section": "練習A",
+          "number": 6,
+          "page": 132,
+          "pdfPage": 155
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-41-a-7",
+      "_id": "n4-minna-grammar-41-a-7",
+      "chapterId": "n4-minna-grammar-41",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vてくださいませんか",
+      "meaning": "…ပေးနိုင်မလား",
+      "grammarExplanation": "လေးစားစွာ တောင်းဆိုသည့်ပုံစံဖြစ်သည်။ てください ထက် ပိုယဉ်ကျေးပြီး တစ်ဖက်လူ လုပ်ပေးနိုင်မနိုင်ကို မေးသည်။",
+      "examples": [
+        {
+          "japanese": "ひらがなで書い（かい）てくださいませんか。",
+          "myanmar": "ဟိရဂနနဲ့ ရေးပေးနိုင်မလား။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 41,
+          "section": "練習A",
+          "number": 7,
+          "page": 132,
+          "pdfPage": 155
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-42-a-1",
+      "_id": "n4-minna-grammar-42-a-1",
+      "chapterId": "n4-minna-grammar-42",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "V辞書形（じしょけい）／Nの＋ために",
+      "meaning": "…ဖို့ / …အတွက်",
+      "grammarExplanation": "မိမိရည်ရွယ်သည့် လုပ်ဆောင်ချက်အတွက် နည်းလမ်း သို့မဟုတ် ကြိုးပမ်းမှုကို ပြသည်။ စွမ်းရည်ရလာအောင် ဆိုသည့် ように နှင့် ကွာသည်။ နာမ်နှင့်ဆို Nのために ဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "家（いえ）を買う（かう）ために、一生懸命（いっしょうけんめい）働き（はたらき）ます。",
+          "myanmar": "အိမ်ဝယ်ဖို့ ကြိုးကြိုးစားစား အလုပ်လုပ်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 42,
+          "section": "練習A",
+          "number": 1,
+          "page": 140,
+          "pdfPage": 163
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-42-a-2",
+      "_id": "n4-minna-grammar-42-a-2",
+      "chapterId": "n4-minna-grammar-42",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "V辞書形（じしょけい）＋のに／Nに＋使い（つかい）ます・いいです",
+      "meaning": "…ရာတွင် အသုံးပြုသည် / …အတွက်ကောင်းသည်",
+      "grammarExplanation": "ပစ္စည်းတစ်ခု၏ အသုံးဝင်မှုကို ပြသည်။ ဤ のに သည် 45課 ၏ “ပေမယ့်” မဟုတ်ဘဲ ကြိယာကို နာမ်ပြုသော の＋に ဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "このかばんは絵（え）を運ぶ（はこぶ）のに使い（つかい）ます。",
+          "myanmar": "ဒီအိတ်ကို ပန်းချီကား သယ်ရာမှာ သုံးသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 42,
+          "section": "練習A",
+          "number": 2,
+          "page": 140,
+          "pdfPage": 163
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-42-a-3",
+      "_id": "n4-minna-grammar-42-a-3",
+      "chapterId": "n4-minna-grammar-42",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "V辞書形（じしょけい）＋のに＋費用（ひよう）／時間（じかん）がかかります",
+      "meaning": "…ဖို့ အချိန် / ကုန်ကျစရိတ် လိုသည်",
+      "grammarExplanation": "လုပ်ဆောင်ချက်အတွက် လိုအပ်သည့် ငွေကြေး၊ အချိန်ပမာဏကို ပြသည်။ နာမ်နှင့်ဆို 引っ越しに ကဲ့သို့ တိုက်ရိုက် に ဆက်နိုင်သည်။",
+      "examples": [
+        {
+          "japanese": "家（いえ）を建てる（たてる）のに2,000万（まん）円（えん）かかります。",
+          "myanmar": "အိမ်ဆောက်ဖို့ ယန်းသန်းနှစ်ဆယ် ကုန်ကျသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 42,
+          "section": "練習A",
+          "number": 3,
+          "page": 140,
+          "pdfPage": 163
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-43-a-1",
+      "_id": "n4-minna-grammar-43-a-1",
+      "chapterId": "n4-minna-grammar-43",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vます形（ますけい）＋そうです",
+      "meaning": "…တော့မည့်ပုံပဲ / …ပုံရသည်",
+      "grammarExplanation": "မြင်ရသောအခြေအနေပေါ် အခြေခံ၍ မကြာမီဖြစ်မည့် အပြောင်းအလဲကို ခန့်မှန်းသည်။ ます ဖြုတ်ပြီး そうです ထည့်ပါ။ 47課 ၏ ကြားသိသတင်း そうです နှင့် ဆက်ပုံမတူပါ။",
+      "examples": [
+        {
+          "japanese": "今にも（いまにも）火（ひ）が消え（きえ）そうです。",
+          "myanmar": "မီးက ချက်ချင်းပဲ ငြိမ်းတော့မည့်ပုံပဲ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 43,
+          "section": "練習A",
+          "number": 1,
+          "page": 148,
+          "pdfPage": 171
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-43-a-2",
+      "_id": "n4-minna-grammar-43-a-2",
+      "chapterId": "n4-minna-grammar-43",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "い形（けい）（いを取る（とる））／な形（けい）＋そうです",
+      "meaning": "ကြည့်ရတာ …ပုံပဲ",
+      "grammarExplanation": "အပြင်ပန်းမြင်ရသည့် အခြေအနေကို ပြောသည်။ いい→よさそう၊ ない→なさそう ဟု ပြောင်းသည်။ နာမ်ကို တိုက်ရိုက် မဆက်ပါနှင့်။",
+      "examples": [
+        {
+          "japanese": "この料理（りょうり）はまずそうです。",
+          "myanmar": "ဒီဟင်းက စားမကောင်းမည့်ပုံပဲ။"
+        },
+        {
+          "japanese": "彼女（かのじょ）は優し（やさし）そうです。",
+          "myanmar": "သူမက သဘောကောင်းပုံရသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 43,
+          "section": "練習A",
+          "number": 2,
+          "page": 148,
+          "pdfPage": 171
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-43-a-3",
+      "_id": "n4-minna-grammar-43-a-3",
+      "chapterId": "n4-minna-grammar-43",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vて来（き）ます",
+      "meaning": "…လုပ်ပြီး ပြန်လာမည်",
+      "grammarExplanation": "ယခုနေရာမှ ခဏထွက်ကာ တစ်ခုခုလုပ်ပြီး ပြန်လာခြင်းဖြစ်သည်။ ちょっと နှင့် တွဲသုံးလေ့ရှိသည်။",
+      "examples": [
+        {
+          "japanese": "ちょっと飲み物（のみもの）を買っ（かっ）て来（き）ます。",
+          "myanmar": "အချိုရည် ခဏသွားဝယ်ပြီး ပြန်လာမည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 43,
+          "section": "練習A",
+          "number": 3,
+          "page": 148,
+          "pdfPage": 171
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-44-a-1",
+      "_id": "n4-minna-grammar-44-a-1",
+      "chapterId": "n4-minna-grammar-44",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vます形（ますけい）／い形（けい）（いを取る（とる））／な形（けい）＋すぎます",
+      "meaning": "…လွန်းသည်",
+      "grammarExplanation": "ます ဖြုတ်ထားသော ကြိယာ၊ နောက်ဆုံး い ဖြုတ်ထားသော い形容詞၊ な မပါသော な形容詞 နောက်တွင် すぎる ထည့်သည်။ သင့်တော်သည့်ပမာဏထက် ကျော်လွန်ခြင်းဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "お土産（みやげ）を買い（かい）すぎました。",
+          "myanmar": "လက်ဆောင်တွေ ဝယ်လွန်းသွားသည်။"
+        },
+        {
+          "japanese": "この部屋（へや）は狭（せま）すぎます。",
+          "myanmar": "ဒီခန်းက ကျဉ်းလွန်းသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 44,
+          "section": "練習A",
+          "number": 1,
+          "page": 156,
+          "pdfPage": 179
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-44-a-2",
+      "_id": "n4-minna-grammar-44-a-2",
+      "chapterId": "n4-minna-grammar-44",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vます形（ますけい）＋やすい／にくいです",
+      "meaning": "…ရလွယ်သည် / ခက်သည်",
+      "grammarExplanation": "လုပ်ဆောင်ချက်တစ်ခု လွယ်ကူမှု သို့မဟုတ် အခက်အခဲကို ပြသည်။ ます ဖြုတ်ပြီး ဆက်ပါ။ できる／できない ကဲ့သို့ စွမ်းရည်ရှိမရှိကိုသာ မဆိုလိုပါ။",
+      "examples": [
+        {
+          "japanese": "この薬（くすり）は飲み（のみ）やすいです。",
+          "myanmar": "ဒီဆေးက သောက်ရလွယ်သည်။"
+        },
+        {
+          "japanese": "この靴（くつ）は歩き（あるき）にくいです。",
+          "myanmar": "ဒီဖိနပ်နဲ့ လမ်းလျှောက်ရခက်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 44,
+          "section": "練習A",
+          "number": 2,
+          "page": 156,
+          "pdfPage": 179
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-44-a-3",
+      "_id": "n4-minna-grammar-44-a-3",
+      "chapterId": "n4-minna-grammar-44",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vます形（ますけい）＋やすい／にくいです（傾向（けいこう））",
+      "meaning": "…လွယ်သည် / …ခဲသည်",
+      "grammarExplanation": "သဘာဝအလျောက် ပြောင်းလဲမှု သို့မဟုတ် ဖြစ်ရပ်တစ်ခု ဖြစ်လွယ်၊ မဖြစ်လွယ်ကြောင်း ပြသည်။ လူ၏လုပ်နိုင်စွမ်းကို မပြပါ။",
+      "examples": [
+        {
+          "japanese": "山（やま）の天気（てんき）は変わり（かわり）やすいです。",
+          "myanmar": "တောင်ပေါ်ရာသီဥတုက ပြောင်းလဲလွယ်သည်။"
+        },
+        {
+          "japanese": "このコップは割れ（われ）にくいです。",
+          "myanmar": "ဒီခွက်က ကွဲခဲသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 44,
+          "section": "練習A",
+          "number": 3,
+          "page": 156,
+          "pdfPage": 179
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-44-a-4",
+      "_id": "n4-minna-grammar-44-a-4",
+      "chapterId": "n4-minna-grammar-44",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "い形（けい）く／な形（けい）に／Nに＋します",
+      "meaning": "…အောင် လုပ်သည်",
+      "grammarExplanation": "တစ်ခုခုကို ရည်ရွယ်ချက်ရှိရှိ ပြောင်းလဲစေသည်။ အလိုအလျောက် ပြောင်းလဲသည့် なります နှင့် ခွဲပါ။",
+      "examples": [
+        {
+          "japanese": "髪（かみ）を短く（みじかく）します。",
+          "myanmar": "ဆံပင်ကို တိုအောင်ညှပ်မည်။"
+        },
+        {
+          "japanese": "部屋（へや）をきれいにします。",
+          "myanmar": "အခန်းကို သန့်ရှင်းအောင် လုပ်မည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 44,
+          "section": "練習A",
+          "number": 4,
+          "page": 156,
+          "pdfPage": 179
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-44-a-5",
+      "_id": "n4-minna-grammar-44-a-5",
+      "chapterId": "n4-minna-grammar-44",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Nにします",
+      "meaning": "…ကို ရွေးမည်",
+      "grammarExplanation": "ရွေးချယ်စရာများထဲမှ တစ်ခုကို ဆုံးဖြတ်ရွေးချယ်သည့်အခါ သုံးသည်။ ပစ္စည်းကို ပြောင်းလဲစေခြင်းမဟုတ်ဘဲ မိမိ၏ရွေးချယ်မှုကို ပြသည်။",
+      "examples": [
+        {
+          "japanese": "晩（ばん）ご飯（ごはん）はカレーライスにします。",
+          "myanmar": "ညစာအတွက် ကာရီထမင်းကို ရွေးမည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 44,
+          "section": "練習A",
+          "number": 5,
+          "page": 156,
+          "pdfPage": 179
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-45-a-1",
+      "_id": "n4-minna-grammar-45-a-1",
+      "chapterId": "n4-minna-grammar-45",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "普通形（ふつうけい）＋場合（ばあい）は、～",
+      "meaning": "…သည့်အခြေအနေဆိုလျှင်",
+      "grammarExplanation": "ဖြစ်နိုင်သော အခြေအနေတစ်ခုအတွက် လုပ်ဆောင်သင့်သည်ကို ပြောသည်။ V普通形၊ い形容詞၊ な形＋な၊ Nの နောက်တွင် 場合は ဆက်သည်။",
+      "examples": [
+        {
+          "japanese": "会社（かいしゃ）に遅れる（おくれる）場合（ばあい）は、連絡（れんらく）してください。",
+          "myanmar": "အလုပ်နောက်ကျမည့်အခြေအနေဆိုလျှင် ဆက်သွယ်ပါ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 45,
+          "section": "練習A",
+          "number": 1,
+          "page": 164,
+          "pdfPage": 187
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-45-a-2",
+      "_id": "n4-minna-grammar-45-a-2",
+      "chapterId": "n4-minna-grammar-45",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "普通形（ふつうけい）＋のに、～",
+      "meaning": "…ပေမယ့် / …ပါလျက်နှင့်",
+      "grammarExplanation": "မျှော်လင့်ထားသော ရလဒ်နှင့် ဆန့်ကျင်မှုကြောင့် စိတ်မကျေနပ်၊ အံ့ဩမှုကို ပြသည်။ နာမ်နှင့် な形容詞တွင် なのに ဖြစ်သည်။ 42課 ၏ အသုံးဝင်မှုဆက်ပုံနှင့် ခွဲပါ။",
+      "examples": [
+        {
+          "japanese": "一生懸命（いっしょうけんめい）勉強（べんきょう）したのに、試験（しけん）の点（てん）が悪かっ（わるかっ）たです。",
+          "myanmar": "ကြိုးကြိုးစားစား စာလေ့လာခဲ့ပေမယ့် စာမေးပွဲအမှတ် မကောင်းခဲ့ပါဘူး။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 45,
+          "section": "練習A",
+          "number": 2,
+          "page": 164,
+          "pdfPage": 187
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-46-a-1",
+      "_id": "n4-minna-grammar-46-a-1",
+      "chapterId": "n4-minna-grammar-46",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "V辞書形（じしょけい）／Vている／Vた形（たけい）＋ところです",
+      "meaning": "လုပ်တော့မလို့ / လုပ်နေဆဲ / လုပ်ပြီးခါစ",
+      "grammarExplanation": "辞書形＋ところ သည် မလုပ်မီအချိန်၊ ている＋ところ သည် လုပ်နေဆဲ၊ た＋ところ သည် ခုလေးတင် ပြီးသွားချိန်ဖြစ်သည်။ အဆင့်သုံးမျိုးကို ခွဲသုံးပါ။",
+      "examples": [
+        {
+          "japanese": "今（いま）から試合（しあい）が始まる（はじまる）ところです。",
+          "myanmar": "အခု ပွဲစတော့မလို့ပါ။"
+        },
+        {
+          "japanese": "今（いま）、部屋（へや）を片付け（かたづけ）ているところです。",
+          "myanmar": "အခု အခန်းရှင်းနေဆဲပါ။"
+        },
+        {
+          "japanese": "たった今（たったいま）、バスが出（で）たところです。",
+          "myanmar": "ခုလေးတင် ဘတ်စ်ကား ထွက်သွားတာပါ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 46,
+          "section": "練習A",
+          "number": 1,
+          "page": 174,
+          "pdfPage": 197
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-46-a-2",
+      "_id": "n4-minna-grammar-46-a-2",
+      "chapterId": "n4-minna-grammar-46",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "Vた形（たけい）＋ばかりです",
+      "meaning": "…ပြီးခါစပဲ",
+      "grammarExplanation": "လုပ်ပြီးကတည်းက အချိန်မကြာသေးဟု ပြောသူခံစားရခြင်းဖြစ်သည်။ たところ ထက် အချိန်အတိုင်းအတာ ပိုကျယ်၍ 先月 ကဲ့သို့ အချိန်နှင့်လည်း သုံးနိုင်သည်။",
+      "examples": [
+        {
+          "japanese": "ワットさんは先月（せんげつ）結婚（けっこん）したばかりです。",
+          "myanmar": "ဝပ်က ပြီးခဲ့သည့်လကပဲ လက်ထပ်ခဲ့တာပါ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 46,
+          "section": "練習A",
+          "number": 2,
+          "page": 174,
+          "pdfPage": 197
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-46-a-3",
+      "_id": "n4-minna-grammar-46-a-3",
+      "chapterId": "n4-minna-grammar-46",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "普通形（ふつうけい）＋はずです",
+      "meaning": "…သင့်သည် / …မည်ဟု ယုံကြည်ရသည်",
+      "grammarExplanation": "အထောက်အထား၊ သိထားသည့်အချက်အလက်အပေါ် အခြေခံ၍ သဘာဝကျသောကောက်ချက်ကို ပြသည်။ နာမ်တွင် の၊ な形容詞တွင် な ဖြင့် ဆက်သည်။ တာဝန်ရှိသည်ဟူသော အကြံပေးချက်မဟုတ်ပါ။",
+      "examples": [
+        {
+          "japanese": "荷物（にもつ）は明日（あした）届く（とどく）はずです。",
+          "myanmar": "အထုပ်က မနက်ဖြန် ရောက်သင့်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 46,
+          "section": "練習A",
+          "number": 3,
+          "page": 174,
+          "pdfPage": 197
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-47-a-1",
+      "_id": "n4-minna-grammar-47-a-1",
+      "chapterId": "n4-minna-grammar-47",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "普通形（ふつうけい）＋そうです（伝聞（でんぶん））",
+      "meaning": "…လို့ ကြားသည်",
+      "grammarExplanation": "အခြားသူ၊ သတင်း၊ မိုးလေဝသမှ ကြားသိရသည့်အကြောင်းကို ပြန်ပြောသည်။ နာမ်နှင့် な形容詞 ပစ္စုပ္ပန်အတည်မှာ だそうです ဖြစ်သည်။ 43課 ၏ အပြင်ပန်းခန့်မှန်းချက်နှင့် မရောပါနှင့်။",
+      "examples": [
+        {
+          "japanese": "明日（あした）は雪（ゆき）が降る（ふる）そうです。",
+          "myanmar": "မနက်ဖြန် နှင်းကျမယ်လို့ ကြားသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 47,
+          "section": "練習A",
+          "number": 1,
+          "page": 182,
+          "pdfPage": 205
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-47-a-2",
+      "_id": "n4-minna-grammar-47-a-2",
+      "chapterId": "n4-minna-grammar-47",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "普通形（ふつうけい）＋ようです",
+      "meaning": "…ပုံရသည်",
+      "grammarExplanation": "မြင်၊ ကြား၊ ခံစားရသည့် အထောက်အထားများကို ချိန်ဆ၍ ခန့်မှန်းသည်။ နာမ်မှာ のよう၊ な形容詞မှာ なよう ဖြစ်သည်။ အခြားသူပြောသည်ကို ပြန်တင်ပြခြင်းမဟုတ်ပါ။",
+      "examples": [
+        {
+          "japanese": "コンサートが始まる（はじまる）ようです。",
+          "myanmar": "ဖျော်ဖြေပွဲ စတော့မည့်ပုံရသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 47,
+          "section": "練習A",
+          "number": 2,
+          "page": 182,
+          "pdfPage": 205
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-48-a-1",
+      "_id": "n4-minna-grammar-48-a-1",
+      "chapterId": "n4-minna-grammar-48",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "使役形（しえきけい）",
+      "meaning": "ခိုင်းစေခြင်း / ခွင့်ပြုခြင်းပုံစံ",
+      "grammarExplanation": "အုပ်စု I တွင် う→あ＋せる၊ နောက်ဆုံး う ဆို わせる ဖြစ်သည်။ အုပ်စု II る→させる၊ する→させる၊ 来る→来させる ဖြစ်သည်။ အခြေအနေအလိုက် ခိုင်းခြင်း သို့မဟုတ် ခွင့်ပြုခြင်းကို ပြသည်။",
+      "examples": [
+        {
+          "japanese": "書き（かき）ます→書か（かか）せます。",
+          "myanmar": "ရေးသည်→ရေးခိုင်းသည်။"
+        },
+        {
+          "japanese": "食べ（たべ）ます→食べ（たべ）させます。",
+          "myanmar": "စားသည်→စားခိုင်းသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 48,
+          "section": "練習A",
+          "number": 1,
+          "page": 190,
+          "pdfPage": 213
+        }
+      ],
+      "formTables": [
+        {
+          "title": "使役形（しえきけい）",
+          "ruleMyanmar": "I: う→あ＋せる၊ う နောက်ဆုံးဆို わせる။ II: る→させる။ III: 来させる／させる။",
+          "columns": [
+            "グループ",
+            "ます形（ますけい）",
+            "使役形（しえきけい）"
+          ],
+          "rows": [
+            [
+              "I",
+              "てつだいます",
+              "てつだわせます"
+            ],
+            [
+              "I",
+              "かきます",
+              "かかせます"
+            ],
+            [
+              "I",
+              "いそぎます",
+              "いそがせます"
+            ],
+            [
+              "I",
+              "なおします",
+              "なおさせます"
+            ],
+            [
+              "I",
+              "もちます",
+              "もたせます"
+            ],
+            [
+              "I",
+              "はこびます",
+              "はこばせます"
+            ],
+            [
+              "I",
+              "のみます",
+              "のませます"
+            ],
+            [
+              "I",
+              "つくります",
+              "つくらせます"
+            ],
+            [
+              "II",
+              "たべます",
+              "たべさせます"
+            ],
+            [
+              "II",
+              "しらべます",
+              "しらべさせます"
+            ],
+            [
+              "II",
+              "います",
+              "いさせます"
+            ],
+            [
+              "III",
+              "きます",
+              "こさせます"
+            ],
+            [
+              "III",
+              "します",
+              "させます"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-48-a-2",
+      "_id": "n4-minna-grammar-48-a-2",
+      "chapterId": "n4-minna-grammar-48",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "人（ひと）を使役形（しえきけい）（自動詞（じどうし））",
+      "meaning": "လူတစ်ဦးကို …စေသည်",
+      "grammarExplanation": "အလိုအလျောက်ကြိယာ၏ 使役形 တွင် လုပ်ခိုင်းခံရသူကို を ဖြင့် ဖော်ပြသည်။ လုပ်ခိုင်းသူက ဝါကျ၏အကြောင်းအရာဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "部長（ぶちょう）はミラーさんをアメリカへ出張（しゅっちょう）させました。",
+          "myanmar": "ဌာနမှူးက မစ္စတာမီလာကို အမေရိကသို့ အလုပ်ခရီး သွားစေခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 48,
+          "section": "練習A",
+          "number": 2,
+          "page": 190,
+          "pdfPage": 213
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-48-a-3",
+      "_id": "n4-minna-grammar-48-a-3",
+      "chapterId": "n4-minna-grammar-48",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "人（ひと）に物（もの）を使役形（しえきけい）（他動詞（たどうし））",
+      "meaning": "လူတစ်ဦးအား …ကို လုပ်ခိုင်းသည်",
+      "grammarExplanation": "他動詞တွင် လုပ်ခိုင်းခံရသူကို に၊ လုပ်ဆောင်သည့်အရာကို を ဖြင့် ခွဲပြသည်။",
+      "examples": [
+        {
+          "japanese": "私（わたし）は子ども（こども）に本（ほん）を読ま（よま）せます。",
+          "myanmar": "ကျွန်ုပ် ကလေးကို စာအုပ်ဖတ်ခိုင်းသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 48,
+          "section": "練習A",
+          "number": 3,
+          "page": 190,
+          "pdfPage": 213
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-48-a-4",
+      "_id": "n4-minna-grammar-48-a-4",
+      "chapterId": "n4-minna-grammar-48",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "人（ひと）を使役形（しえきけい）（許可（きょか））",
+      "meaning": "…ကို လုပ်ခွင့်ပေးသည်",
+      "grammarExplanation": "使役形 သည် အတင်းခိုင်းခြင်းသာမဟုတ်ဘဲ တစ်ဖက်လူ၏ ဆန္ဒအတိုင်း ခွင့်ပေးခြင်းလည်း ဖြစ်နိုင်သည်။ ဝါကျအခြေအနေကို ကြည့်၍ ခွဲခြားပါ။",
+      "examples": [
+        {
+          "japanese": "私（わたし）は娘（むすめ）を行き（いき）たい大学（だいがく）に行か（いか）せました。",
+          "myanmar": "ကျွန်ုပ် သမီးကို သူသွားချင်သည့် တက္ကသိုလ်သို့ သွားခွင့်ပေးခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 48,
+          "section": "練習A",
+          "number": 4,
+          "page": 190,
+          "pdfPage": 213
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-48-a-5",
+      "_id": "n4-minna-grammar-48-a-5",
+      "chapterId": "n4-minna-grammar-48",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "人（ひと）に物（もの）を使役形（しえきけい）（許可（きょか））",
+      "meaning": "…ကို ရွေးချယ်လုပ်ခွင့်ပေးသည်",
+      "grammarExplanation": "သူတစ်ပါးလုပ်လိုသည့်အရာကို ခွင့်ပေးသည်။ သူကို に၊ လုပ်လိုသောအရာကို を ဖြင့် ပြသည်။",
+      "examples": [
+        {
+          "japanese": "私（わたし）は子ども（こども）に好き（すき）な仕事（しごと）をさせます。",
+          "myanmar": "ကျွန်ုပ် ကလေးကို သူနှစ်သက်သည့်အလုပ် လုပ်ခွင့်ပေးသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 48,
+          "section": "練習A",
+          "number": 5,
+          "page": 190,
+          "pdfPage": 213
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-48-a-6",
+      "_id": "n4-minna-grammar-48-a-6",
+      "chapterId": "n4-minna-grammar-48",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "使役（しえき）て形（てけい）＋いただけませんか",
+      "meaning": "ကျွန်ုပ်ကို …ခွင့်ပေးနိုင်မလား",
+      "grammarExplanation": "မိမိတစ်ခုခုလုပ်ရန် ခွင့်တောင်းရာတွင် 使役形 ကို て形 ပြောင်း၍ いただけませんか ဆက်သည်။ သူတစ်ပါးကို လုပ်ခိုင်းပေးရန် တောင်းခြင်းမဟုတ်ပါ။",
+      "examples": [
+        {
+          "japanese": "すみませんが、明日（あした）休ま（やすま）せていただけませんか。",
+          "myanmar": "တစ်ဆိတ်လောက်၊ မနက်ဖြန် ကျွန်ုပ်ကို နားခွင့်ပေးနိုင်မလား။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 48,
+          "section": "練習A",
+          "number": 6,
+          "page": 190,
+          "pdfPage": 213
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-49-a-1",
+      "_id": "n4-minna-grammar-49-a-1",
+      "chapterId": "n4-minna-grammar-49",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "尊敬（そんけい）の受身形（うけみけい）",
+      "meaning": "လေးစားသည့် ကြိယာပုံစံ",
+      "grammarExplanation": "အခြားသူ၏ လုပ်ဆောင်ချက်ကို လေးစားစွာ ဖော်ပြရန် 受身形 နှင့် တူသောပုံစံသုံးသည်။ မည်သူလုပ်သည်၊ မည်သူခံရသည်ကို ဝါကျအခြေအနေအရ ခွဲပါ။",
+      "examples": [
+        {
+          "japanese": "会い（あい）ます→会わ（あわ）れます。",
+          "myanmar": "တွေ့သည်→လေးစားစွာ တွေ့သည်။"
+        },
+        {
+          "japanese": "出（で）ます→出（で）られます。",
+          "myanmar": "ထွက်သည်→လေးစားစွာ ထွက်သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 49,
+          "section": "練習A",
+          "number": 1,
+          "page": 198,
+          "pdfPage": 221
+        }
+      ],
+      "formTables": [
+        {
+          "title": "尊敬形（そんけいけい）",
+          "ruleMyanmar": "受身形 နှင့် ပုံစံတူသော်လည်း အခြားသူ၏လုပ်ဆောင်ချက်ကို လေးစားခြင်းဖြစ်သည်။ မိမိအတွက် မသုံးပါနှင့်။",
+          "columns": [
+            "グループ",
+            "ます形（ますけい）",
+            "尊敬形（そんけいけい）"
+          ],
+          "rows": [
+            [
+              "I",
+              "あいます",
+              "あわれます"
+            ],
+            [
+              "I",
+              "ききます",
+              "きかれます"
+            ],
+            [
+              "I",
+              "いそぎます",
+              "いそがれます"
+            ],
+            [
+              "I",
+              "はなします",
+              "はなされます"
+            ],
+            [
+              "I",
+              "まちます",
+              "またれます"
+            ],
+            [
+              "I",
+              "よびます",
+              "よばれます"
+            ],
+            [
+              "I",
+              "よみます",
+              "よまれます"
+            ],
+            [
+              "I",
+              "かえります",
+              "かえられます"
+            ],
+            [
+              "II",
+              "かけます",
+              "かけられます"
+            ],
+            [
+              "II",
+              "でます",
+              "でられます"
+            ],
+            [
+              "II",
+              "おきます",
+              "おきられます"
+            ],
+            [
+              "II",
+              "おります",
+              "おりられます"
+            ],
+            [
+              "III",
+              "きます",
+              "こられます"
+            ],
+            [
+              "III",
+              "します",
+              "されます"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-49-a-2",
+      "_id": "n4-minna-grammar-49-a-2",
+      "chapterId": "n4-minna-grammar-49",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "尊敬形（そんけいけい）＋ます",
+      "meaning": "လေးစားရသူ၏ လုပ်ဆောင်ချက်ကို ပြောခြင်း",
+      "grammarExplanation": "ကိုယ့်အပြုအမူအတွက် မသုံးပါနှင့်။ သာမန်အားဖြင့် သူတစ်ပါး သို့မဟုတ် ဧည့်သည်၏လုပ်ဆောင်ချက်ကို လေးစားတင်ပြခြင်းဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "伊藤（いとう）先生（せんせい）はさっき来ら（きたら）れました。",
+          "myanmar": "အီတိုဆရာ ခုနက ကြွလာခဲ့သည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 49,
+          "section": "練習A",
+          "number": 2,
+          "page": 198,
+          "pdfPage": 221
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-49-a-3",
+      "_id": "n4-minna-grammar-49-a-3",
+      "chapterId": "n4-minna-grammar-49",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "お＋Vます形（ますけい）＋になります",
+      "meaning": "…တော်မူသည်",
+      "grammarExplanation": "ます ဖြုတ်ထားသော ပုံစံကို お နှင့် になります ကြားထည့်၍ သူတစ်ပါးကို လေးစားပြောသည်။ します／来ます နှင့် အချို့တိုတောင်းသောကြိယာများတွင် ဤပုံစံ မသုံးပါနှင့်။",
+      "examples": [
+        {
+          "japanese": "社長（しゃちょう）はお帰り（かえり）になりました。",
+          "myanmar": "ဥက္ကဋ္ဌ ပြန်သွားတော်မူပြီ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 49,
+          "section": "練習A",
+          "number": 3,
+          "page": 198,
+          "pdfPage": 221
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-49-a-4",
+      "_id": "n4-minna-grammar-49-a-4",
+      "chapterId": "n4-minna-grammar-49",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "特別（とくべつ）な尊敬語（そんけいご）",
+      "meaning": "အထူး လေးစားသုံးစကား",
+      "grammarExplanation": "行く／来る／いる→いらっしゃる၊ 食べる／飲む→召し上がる၊ 言う→おっしゃる၊ する→なさる စသည့် သီးသန့်ကြိယာများကို မှတ်သားပါ။",
+      "examples": [
+        {
+          "japanese": "先生（せんせい）は何（なに）を召し上がり（めしあがり）ますか。",
+          "myanmar": "ဆရာ ဘာသုံးဆောင်မလဲ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 49,
+          "section": "練習A",
+          "number": 4,
+          "page": 198,
+          "pdfPage": 221
+        }
+      ],
+      "formTables": [
+        {
+          "title": "特別（とくべつ）な尊敬語（そんけいご）",
+          "ruleMyanmar": "လေးစားရသူ၏ လုပ်ဆောင်ချက်ကို ဖော်ပြသည်။ いらっしゃいます၊ おっしゃいます၊ なさいます၊ くださいます ၏ ます ပုံကို သတိပြုပါ။",
+          "columns": [
+            "普通の言い方（ふつうのいいかた）",
+            "尊敬語（そんけいご）"
+          ],
+          "rows": [
+            [
+              "いきます・きます・います",
+              "いらっしゃいます"
+            ],
+            [
+              "たべます・のみます",
+              "めしあがります"
+            ],
+            [
+              "いいます",
+              "おっしゃいます"
+            ],
+            [
+              "しっています",
+              "ごぞんじです"
+            ],
+            [
+              "みます",
+              "ごらんになります"
+            ],
+            [
+              "します",
+              "なさいます"
+            ],
+            [
+              "くれます",
+              "くださいます"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-49-a-5",
+      "_id": "n4-minna-grammar-49-a-5",
+      "chapterId": "n4-minna-grammar-49",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "尊敬語（そんけいご）で話し（はなし）ます",
+      "meaning": "လေးစားသုံးကြိယာကို ဝါကျတွင် သုံးခြင်း",
+      "grammarExplanation": "いらっしゃる→いらっしゃいます၊ おっしゃる→おっしゃいます၊ なさる→なさいます၊ くださる→くださいます ဟူသော မမှန်ကြိယာ ます ပုံများကို သတိပြုပါ။",
+      "examples": [
+        {
+          "japanese": "社長（しゃちょう）は会議（かいぎ）室（しつ）にいらっしゃいます。",
+          "myanmar": "ဥက္ကဋ္ဌ အစည်းအဝေးခန်းထဲတွင် ရှိပါသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 49,
+          "section": "練習A",
+          "number": 5,
+          "page": 198,
+          "pdfPage": 221
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-49-a-6",
+      "_id": "n4-minna-grammar-49-a-6",
+      "chapterId": "n4-minna-grammar-49",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "お＋Vます形（ますけい）／ご＋N＋ください",
+      "meaning": "ကျေးဇူးပြု၍ …ပါ",
+      "grammarExplanation": "လေးစားစွာ ညွှန်ကြားတောင်းဆိုရာတွင် သုံးသည်။ စာအုပ်တွင် お掛けください／お入りください၊ ご注意ください／ご連絡ください ဟု ပြထားသည်။",
+      "examples": [
+        {
+          "japanese": "お掛け（かけ）ください。",
+          "myanmar": "ကျေးဇူးပြု၍ ထိုင်ပါ။"
+        },
+        {
+          "japanese": "ご連絡（れんらく）ください。",
+          "myanmar": "ကျေးဇူးပြု၍ ဆက်သွယ်ပါ။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 49,
+          "section": "練習A",
+          "number": 6,
+          "page": 198,
+          "pdfPage": 221
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-50-a-1",
+      "_id": "n4-minna-grammar-50-a-1",
+      "chapterId": "n4-minna-grammar-50",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "お＋Vます形（ますけい）＋します",
+      "meaning": "မိမိက နှိမ့်ချစွာ …လုပ်ပေးသည်",
+      "grammarExplanation": "ကိုယ့်လုပ်ဆောင်မှုက လေးစားရသူထံသို့ ဦးတည်သည့်အခါ သုံးသည်။ သူတစ်ပါး၏ လုပ်ဆောင်ချက်ကို မြှင့်တင်ပြောသော お～になります နှင့် ခွဲပါ။",
+      "examples": [
+        {
+          "japanese": "私（わたし）が駅（えき）までお送り（おおくり）します。",
+          "myanmar": "ကျွန်ုပ် ဘူတာအထိ လိုက်ပို့ပေးပါမည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 50,
+          "section": "練習A",
+          "number": 1,
+          "page": 206,
+          "pdfPage": 229
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-50-a-2",
+      "_id": "n4-minna-grammar-50-a-2",
+      "chapterId": "n4-minna-grammar-50",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "ご＋N＋します",
+      "meaning": "နှိမ့်ချစွာ …ပြုလုပ်သည်",
+      "grammarExplanation": "説明／連絡 ကဲ့သို့ 漢語 နာမ်များကို ご ဖြင့် ဆက်ပြီး မိမိဘက်က လုပ်ဆောင်မှုကို နှိမ့်ချပြောသည်။ စကားလုံးတိုင်းကို ご တပ်၍ မရပါ။",
+      "examples": [
+        {
+          "japanese": "私（わたし）が今日（きょう）の予定（よてい）をご説明（せつめい）します。",
+          "myanmar": "ယနေ့အစီအစဉ်ကို ကျွန်ုပ် ရှင်းပြပေးပါမည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 50,
+          "section": "練習A",
+          "number": 2,
+          "page": 206,
+          "pdfPage": 229
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-50-a-3",
+      "_id": "n4-minna-grammar-50-a-3",
+      "chapterId": "n4-minna-grammar-50",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "特別（とくべつ）な謙譲語（けんじょうご）",
+      "meaning": "အထူး နှိမ့်ချသုံးစကား",
+      "grammarExplanation": "行く／来る→参る၊ いる→おる၊ 言う→申す၊ する→いたす၊ 見る→拝見する၊ 会う→お目にかかる စသည့် အသုံးများရှိသည်။ မိမိဘက်၏ လုပ်ဆောင်ချက်အတွက် သုံးပါ။",
+      "examples": [
+        {
+          "japanese": "行き（いき）ます→参り（まいり）ます。",
+          "myanmar": "သွားသည်→နှိမ့်ချစွာ သွားပါသည်။"
+        },
+        {
+          "japanese": "見（み）ます→拝見（はいけん）します。",
+          "myanmar": "ကြည့်သည်→နှိမ့်ချစွာ ကြည့်ရှုပါသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 50,
+          "section": "練習A",
+          "number": 3,
+          "page": 206,
+          "pdfPage": 229
+        }
+      ],
+      "formTables": [
+        {
+          "title": "特別（とくべつ）な謙譲語（けんじょうご）",
+          "ruleMyanmar": "မိမိ သို့မဟုတ် မိမိဘက်၏ လုပ်ဆောင်ချက်ကို နှိမ့်ချပြောသည်။ သိရှိမှုအတွက် 存じております／存じません ဟု ခွဲသုံးသည်။",
+          "columns": [
+            "普通の言い方（ふつうのいいかた）",
+            "謙譲語（けんじょうご）"
+          ],
+          "rows": [
+            [
+              "いきます・きます",
+              "まいります"
+            ],
+            [
+              "います",
+              "おります"
+            ],
+            [
+              "たべます・のみます・もらいます",
+              "いただきます"
+            ],
+            [
+              "いいます",
+              "もうします"
+            ],
+            [
+              "します",
+              "いたします"
+            ],
+            [
+              "しっています",
+              "ぞんじております"
+            ],
+            [
+              "しりません",
+              "ぞんじません"
+            ],
+            [
+              "みます",
+              "はいけんします"
+            ],
+            [
+              "ききます・（うちへ）いきます",
+              "うかがいます"
+            ],
+            [
+              "あいます",
+              "おめにかかります"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-50-a-4",
+      "_id": "n4-minna-grammar-50-a-4",
+      "chapterId": "n4-minna-grammar-50",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "伺い（うかがい）ます / お目にかかり（おめにかかり）ます",
+      "meaning": "လာရောက်တွေ့ဆုံပါမည်",
+      "grammarExplanation": "伺う သည် သွားရောက်တွေ့ဆုံခြင်း သို့မဟုတ် မေးမြန်းကြားနာခြင်းအတွက် သုံးနိုင်သည်။ お目にかかる သည် လေးစားရသူနှင့် တွေ့ဆုံခြင်းကို နှိမ့်ချပြောခြင်းဖြစ်သည်။",
+      "examples": [
+        {
+          "japanese": "明日（あした）3時（じ）にお宅（たく）へ伺い（うかがい）ます。",
+          "myanmar": "မနက်ဖြန် သုံးနာရီမှာ လူကြီးမင်း၏အိမ်သို့ လာရောက်ပါမည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 50,
+          "section": "練習A",
+          "number": 4,
+          "page": 206,
+          "pdfPage": 229
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-50-a-5",
+      "_id": "n4-minna-grammar-50-a-5",
+      "chapterId": "n4-minna-grammar-50",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "申し（もうし）ます / ～ております",
+      "meaning": "…ဟုခေါ်ပါသည် / …လျက်ရှိပါသည်",
+      "grammarExplanation": "申す သည် 言う ၏ နှိမ့်ချသုံးစကားဖြစ်ပြီး မိမိအမည် မိတ်ဆက်ရာတွင် သုံးသည်။ ～ております သည် မိမိဘက်၏ လုပ်ဆောင်နေမှု၊ အခြေအနေကို ယဉ်ကျေးစွာ ပြသည်။",
+      "examples": [
+        {
+          "japanese": "私（わたし）はミラーと申し（もうし）ます。",
+          "myanmar": "ကျွန်ုပ် မီလာဟု ခေါ်ပါသည်။"
+        },
+        {
+          "japanese": "IMCに勤め（つとめ）ております。",
+          "myanmar": "IMC တွင် အလုပ်လုပ်လျက်ရှိပါသည်။"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "lesson": 50,
+          "section": "練習A",
+          "number": 5,
+          "page": 206,
+          "pdfPage": 229
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-forms-1",
+      "_id": "n4-minna-grammar-forms-1",
+      "chapterId": "n4-minna-grammar-forms",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "ます形（ますけい）",
+      "meaning": "ယဉ်ကျေးသော ပစ္စုပ္ပန်ပုံစံ",
+      "grammarExplanation": "ယဉ်ကျေးစွာ ပြောဆိုသည့်အခါ သုံးသည်။ အုပ်စုသတ်မှတ်ချက်ကို သတိပြုပါ။ 帰ります သည် အုပ်စု I ဖြစ်သော်လည်း 変えます သည် အုပ်စု II ဖြစ်သည်။",
+      "formTables": [
+        {
+          "title": "ます形（ますけい）",
+          "ruleMyanmar": "ယဉ်ကျေးစွာ ပြောဆိုသည့်အခါ သုံးသည်။ အုပ်စုသတ်မှတ်ချက်ကို သတိပြုပါ။ 帰ります သည် အုပ်စု I ဖြစ်သော်လည်း 変えます သည် အုပ်စု II ဖြစ်သည်။",
+          "columns": [
+            "グループ",
+            "辞書形（じしょけい）",
+            "ます形（ますけい）"
+          ],
+          "rows": [
+            [
+              "I",
+              "かく",
+              "かきます"
+            ],
+            [
+              "I",
+              "いく",
+              "いきます"
+            ],
+            [
+              "I",
+              "いそぐ",
+              "いそぎます"
+            ],
+            [
+              "I",
+              "やすむ",
+              "やすみます"
+            ],
+            [
+              "I",
+              "よぶ",
+              "よびます"
+            ],
+            [
+              "I",
+              "しぬ",
+              "しにます"
+            ],
+            [
+              "I",
+              "つくる",
+              "つくります"
+            ],
+            [
+              "I",
+              "つかう",
+              "つかいます"
+            ],
+            [
+              "I",
+              "もつ",
+              "もちます"
+            ],
+            [
+              "I",
+              "なおす",
+              "なおします"
+            ],
+            [
+              "II",
+              "たべる",
+              "たべます"
+            ],
+            [
+              "II",
+              "みる",
+              "みます"
+            ],
+            [
+              "III",
+              "する",
+              "します"
+            ],
+            [
+              "III",
+              "くる",
+              "きます"
+            ]
+          ]
+        }
+      ],
+      "examples": [],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "section": "動詞のフォーム",
+          "page": 222,
+          "pdfPage": 245
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-forms-2",
+      "_id": "n4-minna-grammar-forms-2",
+      "chapterId": "n4-minna-grammar-forms",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "辞書形（じしょけい）",
+      "meaning": "မူရင်းကြိယာပုံစံ",
+      "grammarExplanation": "အဘိဓာန်တွင် ရှာတွေ့ရသည့် ပုံစံဖြစ်သည်။ အုပ်စု I သည် う တန်းအသံဖြင့် ဆုံးသည်။ အုပ်စု II သည် る ဖြင့် ဆုံးသော်လည်း る ဖြင့်ဆုံးတိုင်း အုပ်စု II မဟုတ်ပါ။",
+      "formTables": [
+        {
+          "title": "辞書形（じしょけい）",
+          "ruleMyanmar": "အဘိဓာန်တွင် ရှာတွေ့ရသည့် ပုံစံဖြစ်သည်။ အုပ်စု I သည် う တန်းအသံဖြင့် ဆုံးသည်။ အုပ်စု II သည် る ဖြင့် ဆုံးသော်လည်း る ဖြင့်ဆုံးတိုင်း အုပ်စု II မဟုတ်ပါ။",
+          "columns": [
+            "グループ",
+            "ます形（ますけい）",
+            "辞書形（じしょけい）"
+          ],
+          "rows": [
+            [
+              "I",
+              "かきます",
+              "かく"
+            ],
+            [
+              "I",
+              "いきます",
+              "いく"
+            ],
+            [
+              "I",
+              "いそぎます",
+              "いそぐ"
+            ],
+            [
+              "I",
+              "やすみます",
+              "やすむ"
+            ],
+            [
+              "I",
+              "よびます",
+              "よぶ"
+            ],
+            [
+              "I",
+              "しにます",
+              "しぬ"
+            ],
+            [
+              "I",
+              "つくります",
+              "つくる"
+            ],
+            [
+              "I",
+              "つかいます",
+              "つかう"
+            ],
+            [
+              "I",
+              "もちます",
+              "もつ"
+            ],
+            [
+              "I",
+              "なおします",
+              "なおす"
+            ],
+            [
+              "II",
+              "たべます",
+              "たべる"
+            ],
+            [
+              "II",
+              "みます",
+              "みる"
+            ],
+            [
+              "III",
+              "します",
+              "する"
+            ],
+            [
+              "III",
+              "きます",
+              "くる"
+            ]
+          ]
+        }
+      ],
+      "examples": [],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "section": "動詞のフォーム",
+          "page": 222,
+          "pdfPage": 245
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-forms-3",
+      "_id": "n4-minna-grammar-forms-3",
+      "chapterId": "n4-minna-grammar-forms",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "ない形（ないけい）",
+      "meaning": "အငြင်းပုံစံ",
+      "grammarExplanation": "I: う→あ＋ない၊ နောက်ဆုံး う ဆို わない။ II: る→ない။ III: しない／こない။ ある ၏ အငြင်းမှာ ない ဖြစ်သည်။",
+      "formTables": [
+        {
+          "title": "ない形（ないけい）",
+          "ruleMyanmar": "I: う→あ＋ない၊ နောက်ဆုံး う ဆို わない။ II: る→ない။ III: しない／こない။ ある ၏ အငြင်းမှာ ない ဖြစ်သည်။",
+          "columns": [
+            "グループ",
+            "ます形（ますけい）",
+            "ない形（ないけい）"
+          ],
+          "rows": [
+            [
+              "I",
+              "かきます",
+              "かかない"
+            ],
+            [
+              "I",
+              "いきます",
+              "いかない"
+            ],
+            [
+              "I",
+              "いそぎます",
+              "いそがない"
+            ],
+            [
+              "I",
+              "やすみます",
+              "やすまない"
+            ],
+            [
+              "I",
+              "よびます",
+              "よばない"
+            ],
+            [
+              "I",
+              "しにます",
+              "しなない"
+            ],
+            [
+              "I",
+              "つくります",
+              "つくらない"
+            ],
+            [
+              "I",
+              "つかいます",
+              "つかわない"
+            ],
+            [
+              "I",
+              "もちます",
+              "もたない"
+            ],
+            [
+              "I",
+              "なおします",
+              "なおさない"
+            ],
+            [
+              "II",
+              "たべます",
+              "たべない"
+            ],
+            [
+              "II",
+              "みます",
+              "みない"
+            ],
+            [
+              "III",
+              "します",
+              "しない"
+            ],
+            [
+              "III",
+              "きます",
+              "こない"
+            ]
+          ]
+        }
+      ],
+      "examples": [],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "section": "動詞のフォーム",
+          "page": 222,
+          "pdfPage": 245
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-forms-4",
+      "_id": "n4-minna-grammar-forms-4",
+      "chapterId": "n4-minna-grammar-forms",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "た形（たけい）",
+      "meaning": "ပြီးခဲ့သည့် အတည်ပုံစံ",
+      "grammarExplanation": "て形 ၏ て→た၊ で→だ ပြောင်းပါ။ 行く→行った သည် အထူးပုံစံဖြစ်သည်။",
+      "formTables": [
+        {
+          "title": "た形（たけい）",
+          "ruleMyanmar": "て形 ၏ て→た၊ で→だ ပြောင်းပါ။ 行く→行った သည် အထူးပုံစံဖြစ်သည်။",
+          "columns": [
+            "グループ",
+            "ます形（ますけい）",
+            "た形（たけい）"
+          ],
+          "rows": [
+            [
+              "I",
+              "かきます",
+              "かいた"
+            ],
+            [
+              "I",
+              "いきます",
+              "いった"
+            ],
+            [
+              "I",
+              "いそぎます",
+              "いそいだ"
+            ],
+            [
+              "I",
+              "やすみます",
+              "やすんだ"
+            ],
+            [
+              "I",
+              "よびます",
+              "よんだ"
+            ],
+            [
+              "I",
+              "しにます",
+              "しんだ"
+            ],
+            [
+              "I",
+              "つくります",
+              "つくった"
+            ],
+            [
+              "I",
+              "つかいます",
+              "つかった"
+            ],
+            [
+              "I",
+              "もちます",
+              "もった"
+            ],
+            [
+              "I",
+              "なおします",
+              "なおした"
+            ],
+            [
+              "II",
+              "たべます",
+              "たべた"
+            ],
+            [
+              "II",
+              "みます",
+              "みた"
+            ],
+            [
+              "III",
+              "します",
+              "した"
+            ],
+            [
+              "III",
+              "きます",
+              "きた"
+            ]
+          ]
+        }
+      ],
+      "examples": [],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "section": "動詞のフォーム",
+          "page": 222,
+          "pdfPage": 245
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-forms-5",
+      "_id": "n4-minna-grammar-forms-5",
+      "chapterId": "n4-minna-grammar-forms",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "て形（てけい）",
+      "meaning": "ဆက်စပ်ပုံစံ",
+      "grammarExplanation": "I: う・つ・る→って၊ む・ぶ・ぬ→んで၊ く→いて၊ ぐ→いで၊ す→して။ 行く→行って။ II: る→て။ III: して／きて။",
+      "formTables": [
+        {
+          "title": "て形（てけい）",
+          "ruleMyanmar": "I: う・つ・る→って၊ む・ぶ・ぬ→んで၊ く→いて၊ ぐ→いで၊ す→して။ 行く→行って။ II: る→て။ III: して／きて။",
+          "columns": [
+            "グループ",
+            "ます形（ますけい）",
+            "て形（てけい）"
+          ],
+          "rows": [
+            [
+              "I",
+              "かきます",
+              "かいて"
+            ],
+            [
+              "I",
+              "いきます",
+              "いって"
+            ],
+            [
+              "I",
+              "いそぎます",
+              "いそいで"
+            ],
+            [
+              "I",
+              "やすみます",
+              "やすんで"
+            ],
+            [
+              "I",
+              "よびます",
+              "よんで"
+            ],
+            [
+              "I",
+              "しにます",
+              "しんで"
+            ],
+            [
+              "I",
+              "つくります",
+              "つくって"
+            ],
+            [
+              "I",
+              "つかいます",
+              "つかって"
+            ],
+            [
+              "I",
+              "もちます",
+              "もって"
+            ],
+            [
+              "I",
+              "なおします",
+              "なおして"
+            ],
+            [
+              "II",
+              "たべます",
+              "たべて"
+            ],
+            [
+              "II",
+              "みます",
+              "みて"
+            ],
+            [
+              "III",
+              "します",
+              "して"
+            ],
+            [
+              "III",
+              "きます",
+              "きて"
+            ]
+          ]
+        }
+      ],
+      "examples": [],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "section": "動詞のフォーム",
+          "page": 222,
+          "pdfPage": 245
+        }
+      ]
+    },
+    {
+      "id": "n4-minna-grammar-forms-6",
+      "_id": "n4-minna-grammar-forms-6",
+      "chapterId": "n4-minna-grammar-forms",
+      "studyTab": "Grammar",
+      "sourceLevel": "n4",
+      "layout": "wide",
+      "generated": true,
+      "term": "普通形（ふつうけい）",
+      "meaning": "ရိုးရိုးပုံစံ လေးမျိုး",
+      "grammarExplanation": "ပစ္စုပ္ပန်အတည်၊ ပစ္စုပ္ပန်အငြင်း၊ အတိတ်အတည်၊ အတိတ်အငြင်းတို့ ပါဝင်သည်။ な形容詞နှင့် နာမ်တွင် だ သုံးပြီး い形容詞နောက်တွင် だ မထည့်ပါနှင့်။",
+      "examples": [],
+      "formTables": [
+        {
+          "title": "普通形（ふつうけい）",
+          "ruleMyanmar": "အချိန်နှင့် အတည်/အငြင်းကို ခွဲ၍ ကြည့်ပါ။",
+          "columns": [
+            "現在（げんざい）・肯定（こうてい）",
+            "現在（げんざい）・否定（ひてい）",
+            "過去（かこ）・肯定（こうてい）",
+            "過去（かこ）・否定（ひてい）"
+          ],
+          "rows": [
+            [
+              "書く（かく）",
+              "書か（かか）ない",
+              "書い（かい）た",
+              "書か（かか）なかった"
+            ],
+            [
+              "食べる（たべる）",
+              "食べ（たべ）ない",
+              "食べ（たべ）た",
+              "食べ（たべ）なかった"
+            ],
+            [
+              "する",
+              "しない",
+              "した",
+              "しなかった"
+            ],
+            [
+              "来る（くる）",
+              "来（こ）ない",
+              "来（き）た",
+              "来（こ）なかった"
+            ],
+            [
+              "高い（たかい）",
+              "高く（たかく）ない",
+              "高かっ（たかかっ）た",
+              "高く（たかく）なかった"
+            ],
+            [
+              "静か（しずか）だ",
+              "静か（しずか）ではない",
+              "静か（しずか）だった",
+              "静か（しずか）ではなかった"
+            ],
+            [
+              "学生（がくせい）だ",
+              "学生（がくせい）ではない",
+              "学生（がくせい）だった",
+              "学生（がくせい）ではなかった"
+            ]
+          ]
+        }
+      ],
+      "sourceReferences": [
+        {
+          "book": "N4 Minna No Nihongo (အထူ).pdf",
+          "section": "動詞のフォーム",
+          "page": 223,
+          "pdfPage": 246
+        }
+      ]
+    }
+  ]
+}

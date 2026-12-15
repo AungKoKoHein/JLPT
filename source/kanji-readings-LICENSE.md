@@ -1,5 +1,10 @@
 # Kanji reading sources
 
+The N4 Soumatome import in `src/n4Catalog.json` also derives character on/kun
+readings and stroke counts from the locally cached KANJIDIC2 XML. Existing
+EDRDG attribution and CC BY-SA 4.0 terms below apply. The supplied DOCX and
+authored Myanmar glosses are separate source material.
+
 The N1 import in `src/n1KanjiDictionary.json` and `src/n1Catalog.json` also
 derives character readings, English glosses and stroke counts from KANJIDIC2.
 The EDRDG attribution and CC BY-SA 4.0 terms below apply to that derived data.

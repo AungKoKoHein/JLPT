@@ -26,6 +26,7 @@ import SearchFeedback from "./SearchFeedback.jsx";
 import { kanjiExamples } from "./kanjiContent.js";
 import { matchesVocabulary, vocabularySearchPlaceholder } from "./vocabularySearch.js";
 import supplementalGrammarExamples from "./grammarSupplementalExamples.js";
+import GrammarForms from "./GrammarForms.jsx";
 import MockExam from "./MockExam.jsx";
 import ReadingPractice from "./ReadingPractice.jsx";
 import { vocabularyExamples } from './vocabularyExamples.js';
@@ -122,10 +123,10 @@ function BackToTop() {
 }
 
 const grammarExamples = (card) => {
-  const saved = card.examples?.length
+  const saved = Array.isArray(card.examples) && (card.examples.length || card.sourceLevel === "n4")
     ? card.examples
     : [{ japanese: card.exampleJapanese || "", myanmar: card.exampleMyanmar || "" }];
-  const supplemental = supplementalGrammarExamples[card.term] ?? [];
+  const supplemental = card.sourceLevel === "n4" ? [] : supplementalGrammarExamples[card.term] ?? [];
   return [...saved, ...supplemental.filter((example) => !saved.some((item) => item.japanese === example.japanese))];
 };
 
@@ -136,7 +137,11 @@ function GrammarDetails({ card, showReadings, showKanji, showMyanmar, showJapane
   const hasMoreExamples = examples.length > 1;
   const visibleExamples = expanded ? examples : examples.slice(0, 1);
   return <>
-    {showMoreButton && (
+    {card.sourceLevel === "n4" && <small className="grammar-source-reference">{card.sourceReferences?.[0]?.section === "練習A"
+      ? `第${card.sourceReferences[0].lesson}課 · 練習A ${card.sourceReferences[0].number} · p. ${card.sourceReferences[0].page}`
+      : `動詞のフォーム · p. ${card.sourceReferences?.[0]?.page}`}</small>}
+    {card.formTables?.length > 0 && <GrammarForms forms={card.formTables} showReadings={showReadings} showKanji={showKanji} showMyanmar={showMyanmar} showJapanese={showJapanese} />}
+    {showMoreButton && examples.length > 0 && (
       <button
         type="button"
         className="grammar-more-toggle"
@@ -155,7 +160,7 @@ function GrammarDetails({ card, showReadings, showKanji, showMyanmar, showJapane
         {showMyanmar && example.myanmar && <p lang="my">{example.myanmar}</p>}
       </div>
     ))}
-    {showMyanmar && card.grammarExplanation && <p className="grammar-explanation" lang="my">{card.grammarExplanation}</p>}
+    {showMyanmar && card.grammarExplanation && !(card.formTables?.length && card.examples?.length === 0) && <p className="grammar-explanation" lang="my">{card.grammarExplanation}</p>}
   </>;
 }
 
@@ -1420,7 +1425,7 @@ export function StudyDashboard({ level, cloud }) {
               isActive={studyTab === "Kanji"}
               showJapanese={showJapanese}
               mode={kanjiMode}
-              practiceMode={level === "n3"}
+              practiceMode={["n3", "n4"].includes(level)}
               allExercises={allExercises}
               showMyanmar={showMyanmar}
               showReadings={showReadings} showKanji={showKanji}
@@ -1515,7 +1520,7 @@ export function StudyDashboard({ level, cloud }) {
           <div className="controls-panel" id="study-controls-panel">
             <p className="controls-title">Study View</p>
               <div className="vocab-mode-switch" role="group" aria-label={`${studyTab} display mode`}>
-                <button type="button" aria-pressed={!bookMode} onClick={() => setStudyMode("card")}>{studyTab === "Vocab" || (level === "n3" && studyTab === "Kanji") ? "Practice mode" : "Card mode"}</button>
+                <button type="button" aria-pressed={!bookMode} onClick={() => setStudyMode("card")}>{studyTab === "Vocab" || (["n3", "n4"].includes(level) && studyTab === "Kanji") ? "Practice mode" : "Card mode"}</button>
                 <button type="button" aria-pressed={bookMode} onClick={() => setStudyMode("book")}>Book mode</button>
               </div>
             <button
@@ -1569,10 +1574,10 @@ export function StudyDashboard({ level, cloud }) {
                 Example sentences <span>{showBookExamples ? "Shown" : "Hidden"}</span>
               </button>
             )}
-            {studyTab === "Kanji" && !(level === "n3" && !bookMode) && <button type="button" aria-pressed={showKakikata} onClick={() => setShowKakikata(value => !value)}>
+            {studyTab === "Kanji" && !(["n3", "n4"].includes(level) && !bookMode) && <button type="button" aria-pressed={showKakikata} onClick={() => setShowKakikata(value => !value)}>
               Kakikata <span>{showKakikata ? "ON" : "OFF"}</span>
             </button>}
-            {studyTab === "Kanji" && !(level === "n3" && !bookMode) && (
+            {studyTab === "Kanji" && !(["n3", "n4"].includes(level) && !bookMode) && (
               <button
                 type="button"
                 aria-pressed={showKanjiReadings}

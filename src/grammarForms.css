@@ -1,0 +1,22 @@
+.grammar-form-list { display: grid; gap: 16px; margin-block: 18px; min-width: 0; }
+.grammar-form-panel { min-width: 0; max-width: 100%; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); overflow: hidden; }
+.grammar-form-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 14px 16px 8px; }
+.grammar-form-header h4 { margin: 0; font-size: 1.05rem; line-height: 1.7; }
+.grammar-form-count { color: var(--muted); font-size: .8rem; }
+.grammar-form-panel .grammar-form-rule { margin: 0; padding: 4px 16px 14px; font-size: .9rem; line-height: 2; overflow-wrap: anywhere; }
+.grammar-form-scroll { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; }
+.grammar-form-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+.grammar-form-table { width: 100%; border-collapse: collapse; text-align: left; font-size: .95rem; line-height: 1.9; }
+.grammar-form-table th, .grammar-form-table td { padding: 10px 14px; border-top: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; min-width: 62px; }
+.grammar-form-table thead { background: var(--surface-muted); color: var(--muted); font-size: .8rem; }
+.grammar-form-table tbody th { font-weight: 500; }
+.grammar-form-table tbody td:last-child { font-weight: 700; color: var(--accent); }
+.grammar-form-expand { width: 100%; padding: 12px 16px; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: var(--surface-muted); color: var(--ink); font-size: .85rem; transition: none; }
+.grammar-form-expand:hover { filter: brightness(.97); }
+.grammar-source-reference { display: block; margin-block: 12px; color: var(--muted); font-size: .78rem; line-height: 1.7; }
+@media (max-width: 520px) {
+  .grammar-form-header { padding: 12px 10px 6px; }
+  .grammar-form-panel .grammar-form-rule { padding: 4px 10px 12px; font-size: .85rem; }
+  .grammar-form-table { font-size: .85rem; }
+  .grammar-form-table th, .grammar-form-table td { padding: 8px; }
+}

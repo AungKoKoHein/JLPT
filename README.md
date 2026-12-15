@@ -32,6 +32,23 @@ tools are manual import steps and are never called by the production build.
 
 ## Development
 
+N4 Kanji at `/n4/kanji` uses the supplied Soumatome DOCX, covering Weeks 1–3:
+198 kanji, 426 source vocabulary examples, 204 reading/writing exercises with
+answer keys, and writing guides for every character. It reuses the shared study
+dashboard, book view and practice cards. Vocabulary is still empty;
+Weeks 4–6 were not included in the source. Content is bundled and read-only.
+Run `npm run build:n4:catalog` to rebuild offline from the saved transcriptions,
+and `npm run test:n4:browser` for the local Chrome check. Import counts and source
+hash are recorded in `docs/n4-kanji-import-report.json`.
+
+N4 Grammar at `/n4/grammar` covers Lessons 26–50 from the supplied Minna no
+Nihongo II PDF: all 114 練習A groups, 143 bilingual examples, and a separate
+verb-form reference. The shared N3 grammar card/book layout includes Myanmar
+explanations; fifteen expandable tables show conjugations and irregular forms.
+Run `npm run build:n4:grammar` to rebuild the catalog offline from the reviewed
+transcription. `docs/n4-grammar-import-report.json` records source pages, hash,
+counts and scope. 練習B/C and 問題 are outside this grammar import.
+
 The AWS section at `/aws/part-1` through `/aws/part-4` includes a Lesson / Exercises switch for each of its 30 chapters. Each chapter has five questions (150 total): three original handbook reviews and two shortened, translated adaptations of related questions from the existing 684-question AWS Practice bank. Each adaptation shows its original Practice number and source PDF pages; assumptions are clarified where needed. Questions, choices, feedback, and explanations are available in Myanmar, English, and Japanese. The AWS language setting applies to lessons and exercises together, defaults to Myanmar, and remembers later choices in this browser. Answers remain selected while switching languages, chapters, or parts during the current session; Reset this chapter clears only that chapter. Show answer key reveals explanations without grading unanswered questions. The full original questions remain available in AWS Practice.
 
 AWS also includes **Service Guide**, **Architecture Diagrams**, and **Hands-on Labs**, with explicit viewer-tab permission keys. The guide indexes 118 in-scope services in twelve study categories, reusing handbook sections and thirteen detailed supplements with multilingual Note summaries. Eighteen original diagrams include expanded viewing; thirteen guided labs include costs, cleanup and paper alternatives and never provision resources.

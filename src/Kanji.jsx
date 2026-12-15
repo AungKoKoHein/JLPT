@@ -69,7 +69,6 @@ function KanjiBookEntry({ card, showReadings, showKanji, showKanjiReadings, show
     <ol className="kanji-examples">
       {kanjiStudyExamples(card).filter((example) => example.japanese || example.myanmar).map((example, index) => <li key={index}>
         {showKanjiReadings && example.readingType && <span className="kanji-example-reading-type">{example.readingType==='on'?'(on) 音読み':'(kun) 訓読み'} · {example.readingCharacter}</span>}
-        {showMyanmar && example.usageNote && <span className="kanji-example-usage-note" lang="my">အဘိဓာန် / စာပေအသုံး</span>}
         <p lang="ja">{displayText(kanjiExampleText(card, example), showReadings, showKanji)}</p>
         {showMyanmar && example.myanmar && <p lang="my">{example.myanmar}</p>}
       </li>)}

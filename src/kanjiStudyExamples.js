@@ -28,7 +28,7 @@ export function kanjiStudyExamples(card) {
   const shared=characters.flatMap(character=>(examplesByCharacter[character]||[]).map(example=>({...example,readingCharacter:character})));
   const source=[...kanjiExamples(card),...(card.additionalExamples || [])].map(example=>({...example,readingType:sourceReadingType(card,example),readingCharacter:card.kanji}));
   const isN1=card.sourceReferences?.some(reference=>reference.book==='N1 Kanji Master');
-  const candidates=isN1 ? [...source,...shared].filter(example=>hideReadings(example.japanese||'').includes(card.kanji)&&example.myanmar?.trim()) : shared;
+  const candidates=isN1 || card.sourceLevel==='n4' ? [...source,...shared].filter(example=>hideReadings(example.japanese||'').includes(card.kanji)&&example.myanmar?.trim()) : shared;
   const firstOn=candidates.find(example=>example.readingType==='on');
   const firstKun=candidates.find(example=>example.readingType==='kun'&&example.japanese!==firstOn?.japanese);
   // N1 has one slot per reading type. A second on example must never
