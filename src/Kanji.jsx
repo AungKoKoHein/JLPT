@@ -61,7 +61,7 @@ const displayText = (text, showReadings, showKanji = true) =>
 function KanjiBookEntry({ card, showReadings, showKanji, showKanjiReadings, showMyanmar, showKakikata, layoutPrototype }) {
   const readings = kanjiCardReadings(card);
   return <div className={`kanji-study-card${layoutPrototype ? " kanji-layout-prototype" : ""}`}>
-    <p className="kanji-study-heading"><strong lang="ja">{displayText(card.kanji, false, showKanji)}</strong>{showMyanmar && <span lang="my"> - {kanjiStudyMeaning(card)}</span>}</p>
+    <p className="kanji-study-heading"><span className="kanji-study-number" aria-label={`Kanji number ${card.studyNumber}`}>{card.studyNumber}.</span><strong lang="ja">{displayText(card.kanji, false, showKanji)}</strong>{showMyanmar && <span lang="my"> - {kanjiStudyMeaning(card)}</span>}</p>
     {showKanjiReadings && <div lang="ja" className="kanji-study-readings">
       <p>(on) - {readings.map((reading) => reading.on).filter(Boolean).join("・") || "—"}</p>
       <p>(kun) - {readings.map((reading) => reading.kun).filter(Boolean).join("・") || "—"}</p>
@@ -78,9 +78,18 @@ function KanjiBookEntry({ card, showReadings, showKanji, showKanjiReadings, show
   </div>;
 }
 
-function KanjiFlashcard({ card, showReadings, showKanji, showKanjiReadings, showMyanmar }) {
+function KanjiFlashcard({ card, showReadings, showKanji, showKanjiReadings, showMyanmar, practiceMode }) {
   const [flipped, setFlipped] = useState(false);
   const readings = kanjiCardReadings(card);
+  if (practiceMode) return (
+    <button type="button" className={`flashcard kanji-card kanji-practice-card ${flipped ? "flipped" : ""}`}
+      onClick={() => setFlipped(value => !value)} aria-label={flipped ? "Show kanji" : "Show Myanmar meaning"} aria-pressed={flipped}>
+      <span className="flash-inner">
+        <span className="face front" aria-hidden={flipped}><strong lang="ja" className="kanji-character">{displayText(card.kanji, false, showKanji)}</strong></span>
+        <span className="face back" aria-hidden={!flipped}>{flipped && <span className="meaning" lang="my">{kanjiStudyMeaning(card)}</span>}</span>
+      </span>
+    </button>
+  );
   return (
     <button
       type="button"
@@ -91,8 +100,8 @@ function KanjiFlashcard({ card, showReadings, showKanji, showKanjiReadings, show
     >
       <span className="flash-inner">
         <span className="face front" aria-hidden={flipped}>
-          <strong lang="ja" className="kanji-character">{displayText(card.kanji, false, showKanji)}</strong>
-          {showMyanmar && <span className="meaning" lang="my">{kanjiStudyMeaning(card)}</span>}
+          <strong lang="ja" className="kanji-character"><span className="kanji-study-number" aria-label={`Kanji number ${card.studyNumber}`}>{card.studyNumber}.</span>{displayText(card.kanji, false, showKanji)}</strong>
+          {showMyanmar && <span className="meaning" lang={card.meaningLanguage || "my"}>{kanjiStudyMeaning(card)}</span>}
           {card.strokes && <span className="hint">{card.strokes} strokes</span>}
           {showKanjiReadings && readings.map((reading, index) => (
             <span className="kanji-reading-summary" key={index}>
@@ -123,6 +132,7 @@ export default function Kanji({
   onToggleSidebar,
   isActive,
   mode = "book",
+  practiceMode = false,
   allExercises,
   showMyanmar,
   showJapanese = true,
@@ -189,9 +199,10 @@ export default function Kanji({
   const allChapterExercises = exerciseScope === ALL_CHAPTERS_SCOPE;
   const activeExerciseScope = allChapterExercises ? ALL_CHAPTERS_SCOPE : exerciseAssignment?.id ?? "";
   const exercises = exercisesForScope(allExercises, "Kanji", selected?.id, activeExerciseScope, allChapters);
-  const cards = [...baseCards, ...customCards, ...customSubchapters.flatMap((section) => customCardsForSubchapter(section.id))]
+  const numberedCards = [...baseCards, ...customCards, ...customSubchapters.flatMap((section) => customCardsForSubchapter(section.id))]
     .filter((card) => !(content.deletedKanjiCards ?? []).includes(card._id))
-    .filter((card) =>
+    .map((card, index) => ({ ...card, studyNumber: index + 1 }));
+  const cards = numberedCards.filter((card) =>
       [
         card.kanji,
         ...(card.readings ?? []).flatMap(({ kanji, on, kun }) => [kanji, on, kun]),
@@ -220,10 +231,12 @@ export default function Kanji({
     );
   };
   const CardView = mode === "book" ? KanjiBookEntry : KanjiFlashcard;
+  const practiceCards = practiceMode && mode !== "book";
+  const writingVisible = showKakikata && !practiceCards;
   const renderCard = (card) => (
-      <div className={`managed-item kanji-study-item ${showKakikata ? "card-layout-wide layout-prototype " : ""}${query.trim() ? "search-hit" : ""}`} key={card._id ?? card.id ?? card.kanji}>
-        <CardView card={card} showReadings={showReadings} showKanji={showKanji} showKanjiReadings={showKanjiReadings} showMyanmar={showMyanmar} showKakikata={showKakikata} layoutPrototype={showKakikata} />
-        {mode !== "book" && showKanji && showKakikata && <div className="kanji-card-top-tools"><KanjiWriting word={card.kanji} /></div>}
+      <div className={`managed-item kanji-study-item ${writingVisible ? "card-layout-wide layout-prototype " : ""}${query.trim() ? "search-hit" : ""}`} key={card._id ?? card.id ?? card.kanji}>
+        <CardView card={card} practiceMode={practiceCards} showReadings={showReadings} showKanji={showKanji} showKanjiReadings={showKanjiReadings} showMyanmar={showMyanmar} showKakikata={writingVisible} layoutPrototype={writingVisible} />
+        {mode !== "book" && showKanji && writingVisible && <div className="kanji-card-top-tools"><KanjiWriting word={card.kanji} /></div>}
         {manageMode && isEditor && (
           <div className="item-actions">
             <button type="button" onClick={() => openEditor("kanji", "edit", card)}>Edit</button>
@@ -348,7 +361,7 @@ export default function Kanji({
                   </>
                 )}
               </div>
-              {query.trim() || tab === "kanji" ? (
+          {query.trim() || tab === "kanji" ? (
                 <>
                   <p className="note">Total {cards.length} kanji cards</p>
                   {shuffleMode ? <section className="cards">{shuffledCards.map(renderCard)}</section> : <>

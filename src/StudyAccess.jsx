@@ -10,6 +10,8 @@ import { releaseExpiredDeviceSlot } from "./studySession.js";
 import StudyLoading from './StudyLoading.jsx';
 import StudyAccessRecovery from './StudyAccessRecovery.jsx';
 import "./studyLogin.css";
+import { useViewerPresence } from "./useViewerPresence.js";
+import { isViewerOnline } from "./viewerPresence.js";
 import ViewerAccountDialog from "./ViewerAccountDialog.jsx";
 import {
   createUserWithEmailAndPassword,
@@ -47,6 +49,14 @@ export function PracticeUserManager() {
   const launcher = useRef(null);
   const [tabAccess,setTabAccess] = useState({mode:'all'});
   const [users, setUsers] = useState({});
+  const [presence, setPresence] = useState({});
+  const [presenceNow, setPresenceNow] = useState(Date.now());
+  useEffect(() => {
+    if (!open) return;
+    const stop = onValue(ref(database, "practicePresence"), snapshot => setPresence(snapshot.val() || {}), () => setPresence({}));
+    const timer = setInterval(() => setPresenceNow(Date.now()), 5000);
+    return () => { stop(); clearInterval(timer); setPresence({}); };
+  }, [open]);
   const [accountDialog, setAccountDialog] = useState(null);
   const [username, setUsername] = useState("");
   const [displayName, setDisplayName] = useState("");
@@ -69,7 +79,14 @@ export function PracticeUserManager() {
 
   useEffect(() => onValue(ref(database, "practiceUsers"), (snapshot) => setUsers(snapshot.val() || {}), (reason) => setError(explainAuthError(reason))), []);
 
-  const sortedUsers = useMemo(() => Object.entries(users).map(([uid, user]) => ({ uid, ...user })).sort((a, b) => (a.username || a.email || "").localeCompare(b.username || b.email || "")), [users]);
+  const sortedUsers = useMemo(() => Object.entries(users)
+    .map(([uid, user]) => ({ uid, ...user }))
+    .sort((a, b) => {
+      const aOnline = Boolean(a.active && isViewerOnline(presence[a.uid], presenceNow));
+      const bOnline = Boolean(b.active && isViewerOnline(presence[b.uid], presenceNow));
+      return Number(bOnline) - Number(aOnline)
+        || (a.username || a.email || "").localeCompare(b.username || b.email || "");
+    }), [users, presence, presenceNow]);
   const activeUsers = sortedUsers.filter(user => user.active).length;
   const visibleUsers = sortedUsers.filter(user =>
     `${user.username || user.email || ''} ${user.displayName || ''}`.toLocaleLowerCase().includes(viewerQuery.trim().toLocaleLowerCase())
@@ -169,7 +186,7 @@ export function PracticeUserManager() {
             <thead><tr><th>Username</th><th>Status</th><th>Allowed tabs</th><th>Actions</th></tr></thead>
             <tbody>{visibleUsers.map((user) => <tr key={user.uid}>
               <td data-label="Username"><div className="viewer-row-identity"><span className="viewer-row-avatar" aria-hidden="true">{String(user.displayName || user.username || '?').slice(0,1).toLocaleUpperCase()}</span><div><strong>{user.username || user.email}</strong><small>{user.displayName}</small></div></div></td>
-              <td data-label="Status"><span className={`practice-user-status ${user.active ? "active" : "inactive"}`}>{user.active ? "Can view" : "Access removed"}</span></td>
+              <td data-label="Status"><span className={`viewer-presence ${user.active && isViewerOnline(presence[user.uid], presenceNow) ? "online" : "offline"}`}>{user.active && isViewerOnline(presence[user.uid], presenceNow) ? "Online" : "Offline"}</span><span className={`practice-user-status ${user.active ? "active" : "inactive"}`}>{user.active ? "Can view" : "Access removed"}</span></td>
               <td data-label="Allowed tabs"><span className="viewer-access-summary">{tabAccessSummary(user.tabAccess)}</span></td>
               <td data-label="Actions"><div className="practice-user-actions">
                 <button type="button" className="secondary-button" disabled={busy} onClick={()=>setAccountDialog({user,mode:'access'})}>Tab access</button>
@@ -211,6 +228,7 @@ export default function StudyAccess({ children }) {
   const [sessionStatus, setSessionStatus] = useState("checking");
   const allowed = Boolean(claims?.profile?.active || claims?.editor || claims?.admin);
   const canManageUsers = Boolean(claims?.editor || claims?.admin);
+  useViewerPresence(user?.uid, Boolean(allowed && !checking && !accessFailure && sessionStatus === "ready" && !canManageUsers));
 
   useLayoutEffect(() => {
     const screen = loginScreenRef.current;

@@ -1,0 +1,31 @@
+{
+  "vocabularyUnits": 66,
+  "searchableVocabularyEntries": 2118,
+  "sourcePageFallbacks": 0,
+  "kanjiChapters": 30,
+  "kanjiEntries": 943,
+  "lessonPages": 259,
+  "excludedLowConfidenceLines": 237,
+  "reviewRequired": true,
+  "sourceHashes": {
+    "N1 Kanji Master (2).pdf": "35abe31bc9dcf27688ac3cdc08991f2d023845b362a0afa9a84916ee9b317840",
+    "N1 Speed Master Vocab.pdf": "6e1930cf39d31e697d305c46d681b346204830d4b59da6a6da31a8aa77115127"
+  },
+  "notes": [
+    "Source references remain in data for traceability, not in the study interface.",
+    "Translations are generated offline with user permission and reviewed contextual overrides.",
+    "Exercises retain PDF question and answer-key references; unclear OCR is excluded for review.",
+    "KANJIDIC2 readings and KanjiVG writing paths retain their source attribution."
+  ],
+  "presentation": "Native N3 text layout; no source-page panels, page captions or scanned entry images",
+  "vocabularyExercises": 260,
+  "kanjiExercises": 396,
+  "authoredMyanmarCorrections": 249,
+  "correctedJapaneseTranscriptions": 332,
+  "removedOcrFragments": 0,
+  "missingMyanmarTexts": 0,
+  "vocabularyExamples": 331,
+  "kanjiExamples": 3352,
+  "missingMyanmarExamples": 0,
+  "visibleKanjiExampleLimit": 2
+}

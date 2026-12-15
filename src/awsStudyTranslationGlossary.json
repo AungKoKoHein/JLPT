@@ -1,0 +1,4 @@
+{
+  "productTerms": ["Glacier Select", "Glacier", "Snowball Edge", "Snowball", "Snowmobile", "Snowcone", "Kinesis Data Analytics", "Elastic Transcoder", "MediaConvert"],
+  "myTechnicalTerms": ["read replicas", "Read Replicas", "read replica", "Read replica", "writer", "Writer", "reader", "Reader", "standby", "Standby", "failover", "Failover", "warm standby", "Warm standby", "pilot light", "Pilot light", "idempotent", "idempotency", "visibility timeout", "exactly-once", "at-least-once", "best-effort ordering", "strict order", "ordering", "redelivery", "snapshot", "Snapshot", "credentials", "credential", "rotation", "rotate", "FIFO", "Standard queue", "standard queue", "dead-letter queue", "DLQ", "fan-out"]
+}

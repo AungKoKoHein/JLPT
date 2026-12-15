@@ -1,0 +1,10 @@
+.book-source-excerpt { display: block; position: relative; overflow: hidden; width: 100%; background: white; border-radius: 4px; }
+.book-source-excerpt img { position: absolute; display: block; }
+.book-source-pages { margin: 1rem 0; padding: 1rem; border: 1px solid var(--border, #a7b2bf); border-radius: 12px; }
+.book-source-pages summary { cursor: pointer; font-weight: 600; }
+.book-source-pages figure { margin: 1rem 0; }
+.book-source-pages img { width: 100%; height: auto; background: white; }
+.book-source-pages figcaption { margin-bottom: .5rem; }
+.book-entry > .book-source-excerpt { max-width: 700px; margin-top: .5rem; }
+.kanji-study-card > .book-source-excerpt { max-width: 420px; margin-top: .75rem; }
+.flashcard .book-source-excerpt { flex-shrink: 0; max-height: 210px; }

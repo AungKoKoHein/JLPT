@@ -1920,6 +1920,21 @@ main[data-show-sidebar="false"] .sidebar-heading {
 .front .meaning {
   color: #50666e;
 }
+:is(.vocab-practice-card, .kanji-practice-card) .back {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+:is(.vocab-practice-card, .kanji-practice-card) .back .meaning {
+  width: 100%;
+  margin-block: auto;
+  font-family: "Pyidaungsu", "Myanmar Text", "Noto Sans Myanmar", sans-serif;
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 600;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+}
 .label {
   color: var(--accent);
   font-size: 0.68rem;

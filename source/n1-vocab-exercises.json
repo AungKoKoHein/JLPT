@@ -1,0 +1,6242 @@
+[
+  {
+    "_id": "n1-speed-master-01:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-01",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "父は（a. 頑固 b. 無口）で、家ではほとんど話さない。",
+    "choices": [
+      "頑固",
+      "無口"
+    ],
+    "answer": "無口",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 17,
+        "pdfPage": 18,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-01:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-01",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "あの人はいつも、シンプルで（a. 質素 b. 素朴）なデザインの服を着ている。",
+    "choices": [
+      "質素",
+      "素朴"
+    ],
+    "answer": "素朴",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 17,
+        "pdfPage": 18,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-01:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-01",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "私は（a. せっかち b. おせっかい）なので、すぐにメールの返事が来ないとイライラする。",
+    "choices": [
+      "せっかち",
+      "おせっかい"
+    ],
+    "answer": "せっかち",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 17,
+        "pdfPage": 18,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-01:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-01",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼は（a. 気まぐれ b. 気さく）な性格で、約束をしても来ないことがある。",
+    "choices": [
+      "気まぐれ",
+      "気さく"
+    ],
+    "answer": "気まぐれ",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 17,
+        "pdfPage": 18,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-02:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-02",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼女は1年以上、同僚のAさんに（a. 愛情 b. 片思い）している。",
+    "choices": [
+      "愛情",
+      "片思い"
+    ],
+    "answer": "片思い",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 19,
+        "pdfPage": 20,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-02:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-02",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "私は小さいことに（a. こだわる b. けなす）性格だ。",
+    "choices": [
+      "こだわる",
+      "けなす"
+    ],
+    "answer": "こだわる",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 19,
+        "pdfPage": 20,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-02:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-02",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この事件は、世の中の（a. 関心 b. 確信）を集めている。",
+    "choices": [
+      "関心",
+      "確信"
+    ],
+    "answer": "関心",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 19,
+        "pdfPage": 20,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-02:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-02",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "店員がミスをしたので文句を言ったら、逆に向こうが（a. むかついて b. キレて）しまった。",
+    "choices": [
+      "むかついて",
+      "キレて"
+    ],
+    "answer": "キレて",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 19,
+        "pdfPage": 20,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-03:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-03",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼女が指を（a. 指す b. 突く）ほうを見たら、小さな子猫がいた。",
+    "choices": [
+      "指す",
+      "突く"
+    ],
+    "answer": "指す",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 21,
+        "pdfPage": 22,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-03:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-03",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼のシャツがあまりに臭かったので、思わず鼻を（a. いじった b. つまんだ）。",
+    "choices": [
+      "いじった",
+      "つまんだ"
+    ],
+    "answer": "つまんだ",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 21,
+        "pdfPage": 22,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-03:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-03",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "その椅子を使うから、上の荷物を（a. どいて b. どけて）くれる。",
+    "choices": [
+      "どいて",
+      "どけて"
+    ],
+    "answer": "どけて",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 21,
+        "pdfPage": 22,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-03:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-03",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "泣いている子供の背中を、母親が（a. さすって b. ささやいて）いた。",
+    "choices": [
+      "さすって",
+      "ささやいて"
+    ],
+    "answer": "さすって",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 21,
+        "pdfPage": 22,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-04:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-04",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "母は、バレエをやりたがらない妹を、何とか（a. おだてて b. おどして）、やらせることに成功した。",
+    "choices": [
+      "おだてて",
+      "おどして"
+    ],
+    "answer": "おだてて",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 23,
+        "pdfPage": 24,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-04:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-04",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "会議で意見を言ったら、みんなに（a. 討論 b. 反論）されてしまった。",
+    "choices": [
+      "討論",
+      "反論"
+    ],
+    "answer": "反論",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 23,
+        "pdfPage": 24,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-04:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-04",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "犯人はようやく罪を（a. 白状 b. 告白）した。",
+    "choices": [
+      "白状",
+      "告白"
+    ],
+    "answer": "白状",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 23,
+        "pdfPage": 24,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-04:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-04",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "（a. 説教 b. 説得）して、彼にバンドに入ってもらった。",
+    "choices": [
+      "説教",
+      "説得"
+    ],
+    "answer": "説得",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 23,
+        "pdfPage": 24,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-05:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-05",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "そんなに仕事ばかりしていたら（a. 疲労 b. 過労）で死んでしまうよ。",
+    "choices": [
+      "疲労",
+      "過労"
+    ],
+    "answer": "過労",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 25,
+        "pdfPage": 26,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-05:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-05",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "お腹の周りに（a. 脂肪 b. 内臓）がたまっている。",
+    "choices": [
+      "脂肪",
+      "内臓"
+    ],
+    "answer": "脂肪",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 25,
+        "pdfPage": 26,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-05:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-05",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "最近忙しかったので、今週末はしっかり（a. 休養 b. 体調）しょう。",
+    "choices": [
+      "休養",
+      "体調"
+    ],
+    "answer": "休養",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 25,
+        "pdfPage": 26,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-05:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-05",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "昨日重い荷物を運んだので、今日は腕が（a. めまい b. だるい）。",
+    "choices": [
+      "めまい",
+      "だるい"
+    ],
+    "answer": "だるい",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 25,
+        "pdfPage": 26,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-06:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-06",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "政府は初めて、この問題に関する公式な（a. 見当 b. 見解）を発表した。",
+    "choices": [
+      "見当",
+      "見解"
+    ],
+    "answer": "見解",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 27,
+        "pdfPage": 28,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-06:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-06",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "昨日の会議では、来年度の経営方針について（a. 議論 b. 結論）がされた。",
+    "choices": [
+      "議論",
+      "結論"
+    ],
+    "answer": "議論",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 27,
+        "pdfPage": 28,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-06:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-06",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "料理の世界でも、常に新たな（a. 理想 b. 発想）が求められる。",
+    "choices": [
+      "理想",
+      "発想"
+    ],
+    "answer": "発想",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 27,
+        "pdfPage": 28,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-06:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-06",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "私も、彼の意見に（a. 同感 b. 価値観）です。",
+    "choices": [
+      "同感",
+      "価値観"
+    ],
+    "answer": "同感",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 27,
+        "pdfPage": 28,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-07:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-07",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "あの人の話し方には（a. 誠意 b. 善意）が感じられない。",
+    "choices": [
+      "誠意",
+      "善意"
+    ],
+    "answer": "誠意",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 29,
+        "pdfPage": 30,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-07:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-07",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "一緒に戦ったチームの仲間を（a. 誇り b. 診み）に思っている。",
+    "choices": [
+      "誇り",
+      "診み"
+    ],
+    "answer": "誇り",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 29,
+        "pdfPage": 30,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-07:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-07",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼女は（a. 心得 b. 自尊心）が高いので、そんなことはしないだろう。",
+    "choices": [
+      "心得",
+      "自尊心"
+    ],
+    "answer": "自尊心",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 29,
+        "pdfPage": 30,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-07:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-07",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この間題の（a. 意地 b. 意図）がよくわからない。",
+    "choices": [
+      "意地",
+      "意図"
+    ],
+    "answer": "意図",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 29,
+        "pdfPage": 30,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-08:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-08",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "年賀状はやはり、（a. 清書 b. 手書き）のもののほうが、もらった時に嬉しい。",
+    "choices": [
+      "清書",
+      "手書き"
+    ],
+    "answer": "手書き",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 31,
+        "pdfPage": 32,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-08:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-08",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "私は毎月二冊の雑誌を（a. 朗読 b. 購読）している。",
+    "choices": [
+      "朗読",
+      "購読"
+    ],
+    "answer": "購読",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 31,
+        "pdfPage": 32,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-08:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-08",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "首相はなるべく頻繁に（a. 注釈 b. 会見）を行うようにしている。",
+    "choices": [
+      "注釈",
+      "会見"
+    ],
+    "answer": "会見",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 31,
+        "pdfPage": 32,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-08:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-08",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "（a. 要点 b. 前置き）を示しながら、話してほしい。",
+    "choices": [
+      "要点",
+      "前置き"
+    ],
+    "answer": "要点",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 31,
+        "pdfPage": 32,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-09:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-09",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "再生ボタンを押したのに、なぜか（a. 版画 b. 映像）が見られない。",
+    "choices": [
+      "版画",
+      "映像"
+    ],
+    "answer": "映像",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 35,
+        "pdfPage": 36,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-09:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-09",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "どこからか、バイオリンの（a. 音色 b. コーラス）が聞こえてきた。",
+    "choices": [
+      "音色",
+      "コーラス"
+    ],
+    "answer": "音色",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 35,
+        "pdfPage": 36,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-09:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-09",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "＜雑誌の企画＞人気俳優のAさんに（a. 芝居 b. シナリオ）の魅力について語ってもらった。",
+    "choices": [
+      "芝居",
+      "シナリオ"
+    ],
+    "answer": "芝居",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 35,
+        "pdfPage": 36,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-09:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-09",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "メールだと、細かい（a. ニュアンス b. コンテンツ）がうまく伝わらない。",
+    "choices": [
+      "ニュアンス",
+      "コンテンツ"
+    ],
+    "answer": "ニュアンス",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 35,
+        "pdfPage": 36,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-10:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-10",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "子どもが生まれてから、彼はますます仕事に（a. 破る b. 励む）ようになった。",
+    "choices": [
+      "破る",
+      "励む"
+    ],
+    "answer": "励む",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 37,
+        "pdfPage": 38,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-10:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-10",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この小説は、（a. 前半 b. 予選）は面白いんだけど、だんだん抽象的になって難しくなる。",
+    "choices": [
+      "前半",
+      "予選"
+    ],
+    "answer": "前半",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 37,
+        "pdfPage": 38,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-10:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-10",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "去年の大会よりも、（a. 優位 b. 順位）が下がってしまった。",
+    "choices": [
+      "優位",
+      "順位"
+    ],
+    "answer": "順位",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 37,
+        "pdfPage": 38,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-10:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-10",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "<記事)チームの優勝を（a. 練って b. 称えて）、賞金10万円が贈られた。",
+    "choices": [
+      "練って",
+      "称えて"
+    ],
+    "answer": "称えて",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 37,
+        "pdfPage": 38,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-11:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-11",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "今は会社員だけど、いつかは作家として（a. 家計 b. 生計）を立てたいと思っている。",
+    "choices": [
+      "家計",
+      "生計"
+    ],
+    "answer": "生計",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 39,
+        "pdfPage": 40,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-11:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-11",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "これらの（a. 衣装 b. 衣類）は、どれもゃ今度の劇で使うものです。",
+    "choices": [
+      "衣装",
+      "衣類"
+    ],
+    "answer": "衣装",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 39,
+        "pdfPage": 40,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-11:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-11",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "魚なら、今の季節はサンマが（a. 旬 b. 素材）です。",
+    "choices": [
+      "旬",
+      "素材"
+    ],
+    "answer": "旬",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 39,
+        "pdfPage": 40,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-11:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-11",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "各か（a. 香ばしい b. 焦げ臭い）と思ったら、鍋を火にかけたままだった。",
+    "choices": [
+      "香ばしい",
+      "焦げ臭い"
+    ],
+    "answer": "焦げ臭い",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 39,
+        "pdfPage": 40,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-12:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-12",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "電源を入れても動かないよ。これ、（a. 不評 b. 不良）品かもしれないね。",
+    "choices": [
+      "不評",
+      "不良"
+    ],
+    "answer": "不良",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 41,
+        "pdfPage": 42,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-12:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-12",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "田中さんなら、この仕事をお願いするのに（a. 申し分ある b. 申し分ない）人物です。",
+    "choices": [
+      "申し分ある",
+      "申し分ない"
+    ],
+    "answer": "申し分ない",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 41,
+        "pdfPage": 42,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-12:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-12",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "問題が起こったことよりも、（a. 適切な b. 正当な）説明がなかったことがよくない。",
+    "choices": [
+      "適切な",
+      "正当な"
+    ],
+    "answer": "適切な",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 41,
+        "pdfPage": 42,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-12:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-12",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "こうして大自然の景色を見ながら食べる食事は、また（a. 格別 b. 名誉）だね。",
+    "choices": [
+      "格別",
+      "名誉"
+    ],
+    "answer": "格別",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 41,
+        "pdfPage": 42,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-13:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-13",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "同じサイズでも、若干の（a. 誤差 b. 変遷）がある場合があります。",
+    "choices": [
+      "誤差",
+      "変遷"
+    ],
+    "answer": "誤差",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 43,
+        "pdfPage": 44,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-13:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-13",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この不況で、大学4年生の就職率は（a. 軒並み b. 比例）低下しています。",
+    "choices": [
+      "軒並み",
+      "比例"
+    ],
+    "answer": "軒並み",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 43,
+        "pdfPage": 44,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-13:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-13",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "日本の場合、総じて、北側より南側の地域のほうが人口（a. 密度 b. 濃度）が高い。",
+    "choices": [
+      "密度",
+      "濃度"
+    ],
+    "answer": "密度",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 43,
+        "pdfPage": 44,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-13:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-13",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "ときどき電話の音声が（a. 途切れる b. 滅びる）んだけど、電波が入りにくい場所にいる。",
+    "choices": [
+      "途切れる",
+      "滅びる"
+    ],
+    "answer": "途切れる",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 43,
+        "pdfPage": 44,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 187
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-14:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-14",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "今回の選挙で大勝利を収めたA党が、初めて（a. 政権 b. 秩序）を取ることとなった。",
+    "choices": [
+      "政権",
+      "秩序"
+    ],
+    "answer": "政権",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 45,
+        "pdfPage": 46,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-14:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-14",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "果たして（a. 公約 b. 法案）を実現できるのか、新内閣の実行力が問われる。",
+    "choices": [
+      "公約",
+      "法案"
+    ],
+    "answer": "公約",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 45,
+        "pdfPage": 46,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-14:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-14",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "皆が自由に意見を（a. 審議して b. 表明して）、活発に議論がきれるようにすべきだ。",
+    "choices": [
+      "審議して",
+      "表明して"
+    ],
+    "answer": "表明して",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 45,
+        "pdfPage": 46,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-14:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-14",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "事故の報告を受け、政府は緊急の会議を開き、対応を（a. 掲げた b. 協議した）。",
+    "choices": [
+      "掲げた",
+      "協議した"
+    ],
+    "answer": "協議した",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 45,
+        "pdfPage": 46,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-15:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-15",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "現在、約200近くの国が国連に（a. 加盟 b. 調印）している。",
+    "choices": [
+      "加盟",
+      "調印"
+    ],
+    "answer": "加盟",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 47,
+        "pdfPage": 48,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-15:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-15",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "被害の大きい住民に対して、国による特別な（a. 採択 b. 措置）が必要だ。",
+    "choices": [
+      "採択",
+      "措置"
+    ],
+    "answer": "措置",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 47,
+        "pdfPage": 48,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-15:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-15",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "特に成績が優秀な学生には、授業料が（a. 交付 b. 免除）される。",
+    "choices": [
+      "交付",
+      "免除"
+    ],
+    "answer": "免除",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 47,
+        "pdfPage": 48,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-15:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-15",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "異国の地から（a. 母国 b. 領土）への思いを歌にしたのがこの曲です。",
+    "choices": [
+      "母国",
+      "領土"
+    ],
+    "answer": "母国",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 47,
+        "pdfPage": 48,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-16:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-16",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "庭で野菜を作るのに、（a. 酪農 b. 肥料）が要るんです。",
+    "choices": [
+      "酪農",
+      "肥料"
+    ],
+    "answer": "肥料",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 49,
+        "pdfPage": 50,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-16:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-16",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この不景気で、図の（a. 所得 b. 通貨）も減少傾向にあるようだ。",
+    "choices": [
+      "所得",
+      "通貨"
+    ],
+    "answer": "所得",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 49,
+        "pdfPage": 50,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-16:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-16",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "銀行から1千万の（a. 融資 b. 投資）を受けて、会社を設立した。",
+    "choices": [
+      "融資",
+      "投資"
+    ],
+    "answer": "融資",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 49,
+        "pdfPage": 50,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-16:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-16",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "日本では現在、石油（a. 加工 b. 産出）量は、ほぼゼロに等しい。",
+    "choices": [
+      "加工",
+      "産出"
+    ],
+    "answer": "産出",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 49,
+        "pdfPage": 50,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-17:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-17",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この鶏肉の（a. 産地 b. 国産）はどこですか。",
+    "choices": [
+      "産地",
+      "国産"
+    ],
+    "answer": "産地",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 53,
+        "pdfPage": 54,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-17:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-17",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "デジカメ、ちょっと調子が悪いね。（a. 保証書 b. 領収書）があるから修理に出そう。",
+    "choices": [
+      "保証書",
+      "領収書"
+    ],
+    "answer": "保証書",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 53,
+        "pdfPage": 54,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-17:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-17",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "<旅行の申し込み)当サイトから申し込むと、（a. 仕入れ b. 特典）として食事券が付いてきます。",
+    "choices": [
+      "仕入れ",
+      "特典"
+    ],
+    "answer": "特典",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 53,
+        "pdfPage": 54,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-17:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-17",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "店内には、私たち二人と（a. 客 b. 常連客）が一人いただけだった。",
+    "choices": [
+      "客",
+      "常連客"
+    ],
+    "answer": "常連客",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 53,
+        "pdfPage": 54,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-18:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-18",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "社長自ら現場に（a. 取引して b. 赴いて）、指揮に当たる予定です。",
+    "choices": [
+      "取引して",
+      "赴いて"
+    ],
+    "answer": "赴いて",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 55,
+        "pdfPage": 56,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-18:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-18",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "本当はこれる買いたいけど、今日は（a. 採算 b. 予算）が足りない。",
+    "choices": [
+      "採算",
+      "予算"
+    ],
+    "answer": "予算",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 55,
+        "pdfPage": 56,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-18:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-18",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "これ以上（a. 備品 b. 経費）がかさむと、赤字になってしまう。",
+    "choices": [
+      "備品",
+      "経費"
+    ],
+    "answer": "経費",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 55,
+        "pdfPage": 56,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-18:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-18",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "うちの部署は（a. チームワーク b. コスト）がいいのが自慢です。",
+    "choices": [
+      "チームワーク",
+      "コスト"
+    ],
+    "answer": "チームワーク",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 55,
+        "pdfPage": 56,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-19:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-19",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "週に一度、大学の授業を（a. 聴講 b. 課外）しています。",
+    "choices": [
+      "聴講",
+      "課外"
+    ],
+    "answer": "聴講",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 57,
+        "pdfPage": 58,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-19:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-19",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "質疑（a. 応答 b. 主張）の時間には、客席からたくさんの質問が出た。",
+    "choices": [
+      "応答",
+      "主張"
+    ],
+    "answer": "応答",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 57,
+        "pdfPage": 58,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-19:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-19",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "父が病気で亡くなったのをきっかけに、医者を（a. 携わる b. 志す）ようになりました。",
+    "choices": [
+      "携わる",
+      "志す"
+    ],
+    "answer": "志す",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 57,
+        "pdfPage": 58,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-19:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-19",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "テレビやデジカメなどの家電製品は、日々（a. 進化 b. 先端）している。",
+    "choices": [
+      "進化",
+      "先端"
+    ],
+    "answer": "進化",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 57,
+        "pdfPage": 58,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-20:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-20",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "職業相談所で仕事を（a. あっせんして b. 派遣して）もらって、就職できた。",
+    "choices": [
+      "あっせんして",
+      "派遣して"
+    ],
+    "answer": "あっせんして",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 59,
+        "pdfPage": 60,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-20:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-20",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "明日の打合せは、原さんの（a. 代理 b. 中堅）で出席します。",
+    "choices": [
+      "代理",
+      "中堅"
+    ],
+    "answer": "代理",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 59,
+        "pdfPage": 60,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-20:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-20",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "去年まで（a. 非正規 b. 非常勤）社員として働いていたが、今年から正社員になった。",
+    "choices": [
+      "非正規",
+      "非常勤"
+    ],
+    "answer": "非正規",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 59,
+        "pdfPage": 60,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-20:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-20",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "今は（a. 従事 b. 修業）の身ですから、アシスタントの仕事をしています。",
+    "choices": [
+      "従事",
+      "修業"
+    ],
+    "answer": "修業",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 59,
+        "pdfPage": 60,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-21:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-21",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "明日、この（a. 法廷 b. 検索）で裁判が行われる。",
+    "choices": [
+      "法廷",
+      "検索"
+    ],
+    "answer": "法廷",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 61,
+        "pdfPage": 62,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-21:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-21",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "（a. 防犯カメラ b. サイレン）に犯人が映っていた。",
+    "choices": [
+      "防犯カメラ",
+      "サイレン"
+    ],
+    "answer": "防犯カメラ",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 61,
+        "pdfPage": 62,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-21:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-21",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "詐欺の被害者が、（a. 訴訟 b. 審判）を起こした。",
+    "choices": [
+      "訴訟",
+      "審判"
+    ],
+    "answer": "訴訟",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 61,
+        "pdfPage": 62,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-21:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-21",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "試験で（a. 不正な b. 違法な）行為をした場合、厳しい処分をします。",
+    "choices": [
+      "不正な",
+      "違法な"
+    ],
+    "answer": "不正な",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 61,
+        "pdfPage": 62,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-22:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-22",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "バスとタクシーの（a. 脱線 b. 衝突）事故で大勢の人がけがをした。",
+    "choices": [
+      "脱線",
+      "衝突"
+    ],
+    "answer": "衝突",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 63,
+        "pdfPage": 64,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-22:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-22",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "ここの学生たちゃ、（a. 被災 b. 被害）した地域のためにお金を集めている。",
+    "choices": [
+      "被災",
+      "被害"
+    ],
+    "answer": "被災",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 63,
+        "pdfPage": 64,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-22:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-22",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "事故の（a. 再発 b. 復興）を防ぐため、人過去の事故が分析&されている。",
+    "choices": [
+      "再発",
+      "復興"
+    ],
+    "answer": "再発",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 63,
+        "pdfPage": 64,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-22:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-22",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "津波警報を聞いて、すぐに（a. 惨事 b. 避難）した。",
+    "choices": [
+      "惨事",
+      "避難"
+    ],
+    "answer": "避難",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 63,
+        "pdfPage": 64,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-23:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-23",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "（a. ひな b. つぼみ）が大きくなってきたから、もうすぐ開花するだろう。",
+    "choices": [
+      "ひな",
+      "つぼみ"
+    ],
+    "answer": "つぼみ",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 65,
+        "pdfPage": 66,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-23:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-23",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "台風で作物が（a. 全小 b. 絶浅）した。",
+    "choices": [
+      "全小",
+      "絶浅"
+    ],
+    "answer": "全小",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 65,
+        "pdfPage": 66,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-23:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-23",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "ヒトはサルから（a. 退化 b. 進化）したと言われている。",
+    "choices": [
+      "退化",
+      "進化"
+    ],
+    "answer": "進化",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 65,
+        "pdfPage": 66,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-23:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-23",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "川の（a. 上流 b. 下流）から冷たい水が流れてくる。",
+    "choices": [
+      "上流",
+      "下流"
+    ],
+    "answer": "上流",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 65,
+        "pdfPage": 66,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-24:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-24",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この川は水がとても（a. 澄んでいて b. 濁っていて）底まで見える。",
+    "choices": [
+      "澄んでいて",
+      "濁っていて"
+    ],
+    "answer": "澄んでいて",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 67,
+        "pdfPage": 68,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-24:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-24",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "春の近くに絵を置いていたら、色が（a. はげて b. あせて）しまった。",
+    "choices": [
+      "はげて",
+      "あせて"
+    ],
+    "answer": "あせて",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 67,
+        "pdfPage": 68,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-24:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-24",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "持ち運びに便利な（a. 徐屈な b. コンパクトな）カメラがいい。",
+    "choices": [
+      "徐屈な",
+      "コンパクトな"
+    ],
+    "answer": "コンパクトな",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 67,
+        "pdfPage": 68,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-24:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-24",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "お店は、あの丸いビルの（a. 並び b. 道なり）にあります。",
+    "choices": [
+      "並び",
+      "道なり"
+    ],
+    "answer": "並び",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 67,
+        "pdfPage": 68,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-25:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-25",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "（a. 最中 b. おしまい）に明日の天気をお伝えします。",
+    "choices": [
+      "最中",
+      "おしまい"
+    ],
+    "answer": "おしまい",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 71,
+        "pdfPage": 72,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-25:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-25",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この仕事は急がないから、（a. 後向し b. 手洋れ）でいいょ。",
+    "choices": [
+      "後向し",
+      "手洋れ"
+    ],
+    "answer": "後向し",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 71,
+        "pdfPage": 72,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-25:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-25",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "（a. 四太時中 b. 連日）の猛げいこが実を結び、優勝することができた。",
+    "choices": [
+      "四太時中",
+      "連日"
+    ],
+    "answer": "連日",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 71,
+        "pdfPage": 72,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-25:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-25",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "父は田舎でのんびりした（a. 晩年 b. 食間）を過ごした。",
+    "choices": [
+      "晩年",
+      "食間"
+    ],
+    "answer": "晩年",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 71,
+        "pdfPage": 72,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-26:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-26",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "市民からの（a. 事前 b. かねてから）の要望に応えて、警察は違法駐車の取り締まり騰器を強化し始めた。",
+    "choices": [
+      "事前",
+      "かねてから"
+    ],
+    "answer": "かねてから",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 73,
+        "pdfPage": 74,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-26:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-26",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "時間がかかったけど、（a. ようやく b. 皮く間に）退院できることになった。",
+    "choices": [
+      "ようやく",
+      "皮く間に"
+    ],
+    "answer": "ようやく",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 73,
+        "pdfPage": 74,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-26:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-26",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "（a. かって b. 先ごろ）行われた住民投票で不正があったことがわかった。",
+    "choices": [
+      "かって",
+      "先ごろ"
+    ],
+    "answer": "先ごろ",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 73,
+        "pdfPage": 74,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-26:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-26",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "ただ今出かけておりますので、メッセージを残してください。（a. 即座に b. 追って）ご連絡します。",
+    "choices": [
+      "即座に",
+      "追って"
+    ],
+    "answer": "追って",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 73,
+        "pdfPage": 74,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-27:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-27",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "こんなところまで（a. わざわざ b. つくづく）届けに来てくれたの?",
+    "choices": [
+      "わざわざ",
+      "つくづく"
+    ],
+    "answer": "わざわざ",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 75,
+        "pdfPage": 76,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-27:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-27",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "引っ越しは（a. なんだかんだP b. ー挙に）お金がかかる。",
+    "choices": [
+      "なんだかんだP",
+      "ー挙に"
+    ],
+    "answer": "なんだかんだP",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 75,
+        "pdfPage": 76,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-27:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-27",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "朝、このクリームを塗ると、夜まで肌が（a. しっとりB b. ぴっしょり）するんです。",
+    "choices": [
+      "しっとりB",
+      "ぴっしょり"
+    ],
+    "answer": "しっとりB",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 75,
+        "pdfPage": 76,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-27:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-27",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "明かりが（a. 転々と b. 点々と）見える。",
+    "choices": [
+      "転々と",
+      "点々と"
+    ],
+    "answer": "点々と",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 75,
+        "pdfPage": 76,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-28:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-28",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "少し塩を入れたら、味が（a. やや b. とりわけ）よくなった。",
+    "choices": [
+      "やや",
+      "とりわけ"
+    ],
+    "answer": "やや",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 77,
+        "pdfPage": 78,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-28:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-28",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "夜中に何度も電話が鳴って（a. とびきり b. すこぶる）迷可だった。",
+    "choices": [
+      "とびきり",
+      "すこぶる"
+    ],
+    "answer": "すこぶる",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 77,
+        "pdfPage": 78,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-28:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-28",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "火事で、家も思い出の品も（a. さっぱり b. ことごとく）燃えてしまった。",
+    "choices": [
+      "さっぱり",
+      "ことごとく"
+    ],
+    "answer": "ことごとく",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 77,
+        "pdfPage": 78,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-28:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-28",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "学生のころは（a. いたって b. もっぱら）サッカーばかりしていた。",
+    "choices": [
+      "いたって",
+      "もっぱら"
+    ],
+    "answer": "もっぱら",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 77,
+        "pdfPage": 78,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-29:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-29",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この小説は登場人物が多く、話が（a. ややこしい b. 久しい）。",
+    "choices": [
+      "ややこしい",
+      "久しい"
+    ],
+    "answer": "ややこしい",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 79,
+        "pdfPage": 80,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-29:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-29",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "取引先を訪問したとき、名刺を忘れて行ってしまい（a. 頼りな b. みっともな）かった。",
+    "choices": [
+      "頼りな",
+      "みっともな"
+    ],
+    "answer": "みっともな",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 79,
+        "pdfPage": 80,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-29:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-29",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この璧は（a. 章い b. もろい）朴料でできているので、すぐに出れる。",
+    "choices": [
+      "章い",
+      "もろい"
+    ],
+    "answer": "もろい",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 79,
+        "pdfPage": 80,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-29:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-29",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "腕が（a. でかく b. だるく）て、力が入らない。",
+    "choices": [
+      "でかく",
+      "だるく"
+    ],
+    "answer": "だるく",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 79,
+        "pdfPage": 80,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-30:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-30",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "生産が（a. 審接 b. 過剰）になれば、価格が暴落するおそれがある。",
+    "choices": [
+      "審接",
+      "過剰"
+    ],
+    "answer": "過剰",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 81,
+        "pdfPage": 82,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-30:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-30",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この山は山頂の手前までは、（a. なだらか b. のどか）な登山道が続いています。",
+    "choices": [
+      "なだらか",
+      "のどか"
+    ],
+    "answer": "なだらか",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 81,
+        "pdfPage": 82,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-30:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-30",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "1ヵ月で10キロ体重を落とそうというのは、（a. 無茶 b. 無難）な計画だ。",
+    "choices": [
+      "無茶",
+      "無難"
+    ],
+    "answer": "無茶",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 81,
+        "pdfPage": 82,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-30:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-30",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼は、世界を相手にした（a. 膨大 b. 准大）な計画を考えている。",
+    "choices": [
+      "膨大",
+      "准大"
+    ],
+    "answer": "准大",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 81,
+        "pdfPage": 82,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-31:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-31",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "看護師には、加者の心情を（a. 寮する b. 案じる）ことが求められる。",
+    "choices": [
+      "寮する",
+      "案じる"
+    ],
+    "answer": "寮する",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 83,
+        "pdfPage": 84,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-31:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-31",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "このチームは今、けがで選手が一人（a. 損なって b. 欠けて）いる。",
+    "choices": [
+      "損なって",
+      "欠けて"
+    ],
+    "answer": "欠けて",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 83,
+        "pdfPage": 84,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-31:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-31",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "新しいダイエット方法がはやっているので、早速（a. 志して b. 試して）みた。",
+    "choices": [
+      "志して",
+      "試して"
+    ],
+    "answer": "試して",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 83,
+        "pdfPage": 84,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-31:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-31",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "事実に（a. 及んで b. 即して）公平に判断してください。",
+    "choices": [
+      "及んで",
+      "即して"
+    ],
+    "answer": "即して",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 83,
+        "pdfPage": 84,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 188
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-32:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-32",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "飛行機墜落のニュースが、テレビで（a. 報じられ b. 説かれ）ていた。",
+    "choices": [
+      "報じられ",
+      "説かれ"
+    ],
+    "answer": "報じられ",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 85,
+        "pdfPage": 86,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-32:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-32",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この仕事は、佐藤さんに（a. 話して b. 任せて）みよう。",
+    "choices": [
+      "話して",
+      "任せて"
+    ],
+    "answer": "任せて",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 85,
+        "pdfPage": 86,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-32:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-32",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この石は幸運を（a. もたらす b. 遂げる）石として、よくネックレスにするそうだ。",
+    "choices": [
+      "もたらす",
+      "遂げる"
+    ],
+    "answer": "もたらす",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 85,
+        "pdfPage": 86,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-32:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-32",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "原子力利用を重視した政策が、自然エネルギーの開発を（a. 拒む b. 阻む）要因ともなった。",
+    "choices": [
+      "拒む",
+      "阻む"
+    ],
+    "answer": "阻む",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 85,
+        "pdfPage": 86,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-33:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-33",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "あの小説は、事実を（a. 誇張 b. 拡散）して書かれている部分が多い。",
+    "choices": [
+      "誇張",
+      "拡散"
+    ],
+    "answer": "誇張",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 89,
+        "pdfPage": 90,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-33:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-33",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この市は来年度から陸の市と（a. 合併 b. 結合）することになっている。",
+    "choices": [
+      "合併",
+      "結合"
+    ],
+    "answer": "合併",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 89,
+        "pdfPage": 90,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-33:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-33",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼の失礼な態度は、私の（a. 解放 b. 許容）範囲を越えている。",
+    "choices": [
+      "解放",
+      "許容"
+    ],
+    "answer": "許容",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 89,
+        "pdfPage": 90,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-33:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-33",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "パソコンを買い替えたので、新しいパソコンにデータを（a. 移行 b. 後退）した。",
+    "choices": [
+      "移行",
+      "後退"
+    ],
+    "answer": "移行",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 89,
+        "pdfPage": 90,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-34:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-34",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この製薬会社では、がん治療の新薬の開発に（a. 着手 b. 実践）した。",
+    "choices": [
+      "着手",
+      "実践"
+    ],
+    "answer": "着手",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 91,
+        "pdfPage": 92,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-34:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-34",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "県は観光事業を（a. 昇進 b. 推進）していく方針を打ち出した。",
+    "choices": [
+      "昇進",
+      "推進"
+    ],
+    "answer": "推進",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 91,
+        "pdfPage": 92,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-34:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-34",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "若者の雇用（a. 促進 b. 催促）を図るために、さまざまな政策が取られている。",
+    "choices": [
+      "促進",
+      "催促"
+    ],
+    "answer": "促進",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 91,
+        "pdfPage": 92,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-34:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-34",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この県は農業がさかんだったが、現在では（a. 脱退 b. 衰退）してしまっている。",
+    "choices": [
+      "脱退",
+      "衰退"
+    ],
+    "answer": "衰退",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 91,
+        "pdfPage": 92,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-35:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-35",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "データの形式を（a. 変換 b. 転換）して、もう一度送ってください。",
+    "choices": [
+      "変換",
+      "転換"
+    ],
+    "answer": "変換",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 93,
+        "pdfPage": 94,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-35:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-35",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "先ほど説明した内容を少し（a. 発中 b. 補足）きせていただきます。",
+    "choices": [
+      "発中",
+      "補足"
+    ],
+    "answer": "補足",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 93,
+        "pdfPage": 94,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-35:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-35",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "期間内に手続きをしなければ、お金を受け取る権利を（a. 廃棄 b. 放棄）したことにきかんないにーーかね莉3けんりはいきほうきなる。",
+    "choices": [
+      "廃棄",
+      "放棄"
+    ],
+    "answer": "放棄",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 93,
+        "pdfPage": 94,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-35:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-35",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "取引先との契約を（a. 破棄 b. 破表）した。",
+    "choices": [
+      "破棄",
+      "破表"
+    ],
+    "answer": "破棄",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 93,
+        "pdfPage": 94,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-36:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-36",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "かばんから手帳を（a. 取り出した b. 引き出した）。",
+    "choices": [
+      "取り出した",
+      "引き出した"
+    ],
+    "answer": "取り出した",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 95,
+        "pdfPage": 96,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-36:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-36",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "日本は古くから、外国の文化を積極的に（a. 取り入れて b. 受け取って）きた。",
+    "choices": [
+      "取り入れて",
+      "受け取って"
+    ],
+    "answer": "取り入れて",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 95,
+        "pdfPage": 96,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-36:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-36",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "運ばれて来た料理に虫が入っていたので、（a. 差しかえて b. 取りかえて）もらった。",
+    "choices": [
+      "差しかえて",
+      "取りかえて"
+    ],
+    "answer": "取りかえて",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 95,
+        "pdfPage": 96,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-36:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-36",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "東京ライオンズは、今月に入って三連勝となり、すっかり勢いを（a. 取り戻した b. 追い込んだ）。",
+    "choices": [
+      "取り戻した",
+      "追い込んだ"
+    ],
+    "answer": "取り戻した",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 95,
+        "pdfPage": 96,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-37:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-37",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "英語については、彼女には全く（a. かないません b. 押さえません）。",
+    "choices": [
+      "かないません",
+      "押さえません"
+    ],
+    "answer": "かないません",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 97,
+        "pdfPage": 98,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-37:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-37",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "人気のライブだから、すぐに予約で（a. 送る b. 埋まる）と時う。",
+    "choices": [
+      "送る",
+      "埋まる"
+    ],
+    "answer": "埋まる",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 97,
+        "pdfPage": 98,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-37:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-37",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼には言っても言わなくても（a. いっしょ b. 幸い）です。",
+    "choices": [
+      "いっしょ",
+      "幸い"
+    ],
+    "answer": "いっしょ",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 97,
+        "pdfPage": 98,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-37:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-37",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "3万2千円か……。3万円を（a. 切った b. 納めた）ら、迷わず買うんだけどなあ。",
+    "choices": [
+      "切った",
+      "納めた"
+    ],
+    "answer": "切った",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 97,
+        "pdfPage": 98,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-38:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-38",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "何か疑問が（a. 招いたら b. 沸いたら）、自分で調べてみましょう。",
+    "choices": [
+      "招いたら",
+      "沸いたら"
+    ],
+    "answer": "沸いたら",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 99,
+        "pdfPage": 100,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-38:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-38",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "取引先からの条件を（a. のんで b. 読んで）、契約することにしました。",
+    "choices": [
+      "のんで",
+      "読んで"
+    ],
+    "answer": "のんで",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 99,
+        "pdfPage": 100,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-38:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-38",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "気はなかったのですが、誤解を（a. 過ぎる b. く）発言でした。",
+    "choices": [
+      "過ぎる",
+      "く"
+    ],
+    "answer": "く",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 99,
+        "pdfPage": 100,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-38:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-38",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "店が軌道に（a. 乗る b. 流れる）までは、しばらく厳しい生活が続きます。",
+    "choices": [
+      "乗る",
+      "流れる"
+    ],
+    "answer": "乗る",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 99,
+        "pdfPage": 100,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-39:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-39",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "失敗したことはしょうがない。次の（a. 筑 b. 教訓）を考えよう。",
+    "choices": [
+      "筑",
+      "教訓"
+    ],
+    "answer": "筑",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 101,
+        "pdfPage": 102,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-39:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-39",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "勉強が（a. 極限 b. 一段落）したので、ちょっと休憩をとることにした。",
+    "choices": [
+      "極限",
+      "一段落"
+    ],
+    "answer": "一段落",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 101,
+        "pdfPage": 102,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-39:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-39",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "簡単な作業なので、（a. コネ b. コツ）をつかめばすぐできるようになりますよ。",
+    "choices": [
+      "コネ",
+      "コツ"
+    ],
+    "answer": "コツ",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 101,
+        "pdfPage": 102,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-39:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-39",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "ひとまず父の手術は成功しましたが、まだ油断は（a. 禁物 b. 下火）です。",
+    "choices": [
+      "禁物",
+      "下火"
+    ],
+    "answer": "禁物",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 101,
+        "pdfPage": 102,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-40:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-40",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "自分でも（a. めど b. わけ）がわからないうちに、こうなってしまったんです。",
+    "choices": [
+      "めど",
+      "わけ"
+    ],
+    "answer": "わけ",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 103,
+        "pdfPage": 104,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-40:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-40",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "このことに関しては、原さんの意見に多く（a. 直感 b. 同感）です。",
+    "choices": [
+      "直感",
+      "同感"
+    ],
+    "answer": "同感",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 103,
+        "pdfPage": 104,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-40:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-40",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "現在、何の（a. ツキ b. 手がかり）もなく、外人逮捕にはまだまだ時間がかかりそうだ。",
+    "choices": [
+      "ツキ",
+      "手がかり"
+    ],
+    "answer": "手がかり",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 103,
+        "pdfPage": 104,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-40:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-40",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "部屋が海暗くて、自分の（a. 手元 b. 先頭）もよく見えません。",
+    "choices": [
+      "手元",
+      "先頭"
+    ],
+    "answer": "手元",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 103,
+        "pdfPage": 104,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-41:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-41",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "友人を手料理で（a. 接待する b. もてなす）。",
+    "choices": [
+      "接待する",
+      "もてなす"
+    ],
+    "answer": "もてなす",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 107,
+        "pdfPage": 108,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-41:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-41",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "先生に勉強の悩みを（a. 告自した b. 打ち明けた）。",
+    "choices": [
+      "告自した",
+      "打ち明けた"
+    ],
+    "answer": "打ち明けた",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 107,
+        "pdfPage": 108,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-41:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-41",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "自分の希望に（a. ふさわしい b. かなった）仕事が見つかった。",
+    "choices": [
+      "ふさわしい",
+      "かなった"
+    ],
+    "answer": "かなった",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 107,
+        "pdfPage": 108,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-41:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-41",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "名前を呼ばれて、後ろを（a. 顧みた b. 振り返った）。",
+    "choices": [
+      "顧みた",
+      "振り返った"
+    ],
+    "answer": "振り返った",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 107,
+        "pdfPage": 108,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-42:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-42",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "あまり厳しく注意しないで、（a. そっけなく b. やんわり）言ったはうがいい。",
+    "choices": [
+      "そっけなく",
+      "やんわり"
+    ],
+    "answer": "やんわり",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 109,
+        "pdfPage": 110,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-42:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-42",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼は（a. やけに b. とっきに）動物に詳しいと思ったら、動物周の職員だった。",
+    "choices": [
+      "やけに",
+      "とっきに"
+    ],
+    "answer": "やけに",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 109,
+        "pdfPage": 110,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-42:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-42",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼は言うことがすぐに変わる。あんな（a. いい加減な b. 厚かましい）人は信用できない。",
+    "choices": [
+      "いい加減な",
+      "厚かましい"
+    ],
+    "answer": "いい加減な",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 109,
+        "pdfPage": 110,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-42:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-42",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "男女は問わないが、できれば経験者が（a. 望ましい b. 好ましい）。",
+    "choices": [
+      "望ましい",
+      "好ましい"
+    ],
+    "answer": "望ましい",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 109,
+        "pdfPage": 110,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-43:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-43",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "旅行の（a. ブラン b. キャリア）を立てる。",
+    "choices": [
+      "ブラン",
+      "キャリア"
+    ],
+    "answer": "ブラン",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 111,
+        "pdfPage": 112,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-43:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-43",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "あわてて服を着たら、表と裏が（a. ばらばら b. あべこべ）になってしまった。",
+    "choices": [
+      "ばらばら",
+      "あべこべ"
+    ],
+    "answer": "あべこべ",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 111,
+        "pdfPage": 112,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-43:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-43",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "このお殺りは、（a. 平年 b. 例年）どおり9月に行われる。",
+    "choices": [
+      "平年",
+      "例年"
+    ],
+    "answer": "例年",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 111,
+        "pdfPage": 112,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-43:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-43",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "明日の会議に向けて、上司に（a. 根回し b. 目の前）しておいた。",
+    "choices": [
+      "根回し",
+      "目の前"
+    ],
+    "answer": "根回し",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 111,
+        "pdfPage": 112,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-44:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-44",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "電車が（a. 遠ざかって b. 遠ざけて）いくのを見送った。",
+    "choices": [
+      "遠ざかって",
+      "遠ざけて"
+    ],
+    "answer": "遠ざかって",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 113,
+        "pdfPage": 114,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-44:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-44",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "私は（a. 漁費 b. 人節約）する癖があって、なかなか貯金できない。",
+    "choices": [
+      "漁費",
+      "人節約"
+    ],
+    "answer": "漁費",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 113,
+        "pdfPage": 114,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-44:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-44",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この物質はがんを（a. 抑制する b. 後退する）効果があるとされている。",
+    "choices": [
+      "抑制する",
+      "後退する"
+    ],
+    "answer": "抑制する",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 113,
+        "pdfPage": 114,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-44:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-44",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "もうすぐ夜が（a. 暮れて b. 明けて）、明るくなってくるだろう。",
+    "choices": [
+      "暮れて",
+      "明けて"
+    ],
+    "answer": "明けて",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 113,
+        "pdfPage": 114,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-45:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-45",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この絵は（a. 悲観的 b. 負象的）すぎて、何を表現したいのかわからない。",
+    "choices": [
+      "悲観的",
+      "負象的"
+    ],
+    "answer": "負象的",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 115,
+        "pdfPage": 116,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-45:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-45",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "面接では、（a. 清潔な b. 軽率な）印象を持たれるように心がけましょう。",
+    "choices": [
+      "清潔な",
+      "軽率な"
+    ],
+    "answer": "清潔な",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 115,
+        "pdfPage": 116,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-45:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-45",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "何度る質問したが、（a. 明瞭な b. 適度な）説明は得られなかった。",
+    "choices": [
+      "明瞭な",
+      "適度な"
+    ],
+    "answer": "明瞭な",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 115,
+        "pdfPage": 116,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-45:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-45",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼は部下に対してはいつも（a. 難解 b. 横柄）だ。",
+    "choices": [
+      "難解",
+      "横柄"
+    ],
+    "answer": "横柄",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 115,
+        "pdfPage": 116,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-46:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-46",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "（a. l最各 b. 最半）の事態は避けたいので、何とか対策を考えよう。",
+    "choices": [
+      "l最各",
+      "最半"
+    ],
+    "answer": "l最各",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 117,
+        "pdfPage": 118,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-46:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-46",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "会社のものを（a. 私的 b. 公的）なことに使ってはならない。",
+    "choices": [
+      "私的",
+      "公的"
+    ],
+    "answer": "私的",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 117,
+        "pdfPage": 118,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-46:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-46",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "いい理論でも（a. 実践 b. 任意）できなければ意味がない。",
+    "choices": [
+      "実践",
+      "任意"
+    ],
+    "answer": "実践",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 117,
+        "pdfPage": 118,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-46:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-46",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "暑いし、疲れたから、（a. 空腹 b. 日除）で休もう。",
+    "choices": [
+      "空腹",
+      "日除"
+    ],
+    "answer": "日除",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 117,
+        "pdfPage": 118,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-47:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-47",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この方法によって、（a. インパクト b. ダイレクト）に顧客の反応を知ることができる。",
+    "choices": [
+      "インパクト",
+      "ダイレクト"
+    ],
+    "answer": "ダイレクト",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 119,
+        "pdfPage": 120,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-47:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-47",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この旅行ブランには、（a. オブプション b. アクティブ）でオペラ鑑質が付いている。",
+    "choices": [
+      "オブプション",
+      "アクティブ"
+    ],
+    "answer": "オブプション",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 119,
+        "pdfPage": 120,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-47:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-47",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼はサッカー界の（a. エリート b. サポート）として、将来を大変期待されている。",
+    "choices": [
+      "エリート",
+      "サポート"
+    ],
+    "answer": "エリート",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 119,
+        "pdfPage": 120,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-47:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-47",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "1ヵ月休みなしで働いたら、とうとう（a. アップ b. ダウン）してしまった。",
+    "choices": [
+      "アップ",
+      "ダウン"
+    ],
+    "answer": "ダウン",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 119,
+        "pdfPage": 120,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-48:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-48",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "衝の（a. ニーズ b. ルーズ）に含っていなければ、いくら安くても売れない。",
+    "choices": [
+      "ニーズ",
+      "ルーズ"
+    ],
+    "answer": "ニーズ",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 121,
+        "pdfPage": 122,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-48:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-48",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "（a. デモ b. ラフ）で構わないので、明日までに改善衆を出してください。",
+    "choices": [
+      "デモ",
+      "ラフ"
+    ],
+    "answer": "ラフ",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 121,
+        "pdfPage": 122,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-48:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-48",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "目の周りは肌が（a. デリケート b. デモンストレーション）なので、あまり薬を付けないほうがいい。",
+    "choices": [
+      "デリケート",
+      "デモンストレーション"
+    ],
+    "answer": "デリケート",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 121,
+        "pdfPage": 122,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-48:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-48",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "このジュースの新しい（a. パッケージ b. モチーフ）は、なかなかデザインがおしゃれだと思う。",
+    "choices": [
+      "パッケージ",
+      "モチーフ"
+    ],
+    "answer": "パッケージ",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 121,
+        "pdfPage": 122,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-49:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-49",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "（a. ぐずぐず b. じめじめ）しないで、さっさと起きなさい。",
+    "choices": [
+      "ぐずぐず",
+      "じめじめ"
+    ],
+    "answer": "ぐずぐず",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 125,
+        "pdfPage": 126,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-49:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-49",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "来月は予定が（a. ぎっしり b. ごちゃごちゃ）埋まっていて、どこにも行けない。",
+    "choices": [
+      "ぎっしり",
+      "ごちゃごちゃ"
+    ],
+    "answer": "ぎっしり",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 125,
+        "pdfPage": 126,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-49:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-49",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "部長は言うことが（a. いそいそ b. ころころ）変わるから、困るよ。",
+    "choices": [
+      "いそいそ",
+      "ころころ"
+    ],
+    "answer": "ころころ",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 125,
+        "pdfPage": 126,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-49:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-49",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼女に何て言ったの?（a. かんかん b. くすくす）だったょ。",
+    "choices": [
+      "かんかん",
+      "くすくす"
+    ],
+    "answer": "かんかん",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 125,
+        "pdfPage": 126,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 189
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-50:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-50",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼の顔を見ただけで（a. ぞろぞろ b. むかむか）する。",
+    "choices": [
+      "ぞろぞろ",
+      "むかむか"
+    ],
+    "answer": "むかむか",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 127,
+        "pdfPage": 128,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-50:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-50",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "落ち着きのない子で、いつも（a. そわそわ b. ひやひや）させられています。",
+    "choices": [
+      "そわそわ",
+      "ひやひや"
+    ],
+    "answer": "ひやひや",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 127,
+        "pdfPage": 128,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-50:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-50",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "家が近いこともあって、おじきさんはよく、（a. ふらりと b. ほうっと）うちにやって来る。",
+    "choices": [
+      "ふらりと",
+      "ほうっと"
+    ],
+    "answer": "ふらりと",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 127,
+        "pdfPage": 128,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-50:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-50",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "その映像を見て、事故の殺ろしきを（a. ひしひし b. びぴくぴく）と感じた。",
+    "choices": [
+      "ひしひし",
+      "びぴくぴく"
+    ],
+    "answer": "ひしひし",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 127,
+        "pdfPage": 128,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-51:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-51",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "留学したいと言ったら、父に（a. 反対派 b. 猛反対）された。",
+    "choices": [
+      "反対派",
+      "猛反対"
+    ],
+    "answer": "猛反対",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 129,
+        "pdfPage": 130,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-51:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-51",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "大学の入学試験が近づいてきたので、（a. 真剣味 b. 緊張感）が高まって来た。",
+    "choices": [
+      "真剣味",
+      "緊張感"
+    ],
+    "answer": "緊張感",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 129,
+        "pdfPage": 130,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-51:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-51",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "ドイツに江在した2放間は、メーセージを（a. 食べ尽くして b. 食べまくって）いました。",
+    "choices": [
+      "食べ尽くして",
+      "食べまくって"
+    ],
+    "answer": "食べまくって",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 129,
+        "pdfPage": 130,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-51:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-51",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "共同で作業をするので、スタッフの採用では協調性を〈（a. 重視 b. 価値観）している。",
+    "choices": [
+      "重視",
+      "価値観"
+    ],
+    "answer": "重視",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 129,
+        "pdfPage": 130,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-52:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-52",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "イヤホンのコードが（a. ねじれて b. ねじって）いて、なかなかほどけない。",
+    "choices": [
+      "ねじれて",
+      "ねじって"
+    ],
+    "answer": "ねじれて",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 131,
+        "pdfPage": 132,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-52:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-52",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "これまでの経験を（a. 生きる b. 生かせる）仕事に就きたいと思っています。",
+    "choices": [
+      "生きる",
+      "生かせる"
+    ],
+    "answer": "生かせる",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 131,
+        "pdfPage": 132,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-52:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-52",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "（a. 改まった b. 済ませた）気持ちで、すがすがしく新年を迎えたい。",
+    "choices": [
+      "改まった",
+      "済ませた"
+    ],
+    "answer": "改まった",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 131,
+        "pdfPage": 132,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-52:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-52",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "長く繁栄を誇ったA国も、結.局は戦争によって（a. 滅びた b. 滅ぼした）のだった。",
+    "choices": [
+      "滅びた",
+      "滅ぼした"
+    ],
+    "answer": "滅びた",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 131,
+        "pdfPage": 132,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-53:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-53",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この研究グループは、この分野で（a. 多大な b. 多量の）成果を上げています。",
+    "choices": [
+      "多大な",
+      "多量の"
+    ],
+    "answer": "多大な",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 133,
+        "pdfPage": 134,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-53:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-53",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "学校の（a. 規則 b. 規約）には鐘うようにしてください。",
+    "choices": [
+      "規則",
+      "規約"
+    ],
+    "answer": "規則",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 133,
+        "pdfPage": 134,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-53:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-53",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "当店の（a. 毎度 b. 通常）の営業時間は、朝10時から夜の8時までです。",
+    "choices": [
+      "毎度",
+      "通常"
+    ],
+    "answer": "通常",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 133,
+        "pdfPage": 134,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-53:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-53",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "このカフェ、今度駅前に（a. 移転 b. 移住）するんだって。",
+    "choices": [
+      "移転",
+      "移住"
+    ],
+    "answer": "移転",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 133,
+        "pdfPage": 134,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-54:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-54",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "さまざまな人が読む文章なので、（a. 平易な b. 安易な）言葉を使ったほうがいい。",
+    "choices": [
+      "平易な",
+      "安易な"
+    ],
+    "answer": "平易な",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 135,
+        "pdfPage": 136,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-54:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-54",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この製品の開発には、ずいぶん（a. 苦心 b. 苦痛）しました。",
+    "choices": [
+      "苦心",
+      "苦痛"
+    ],
+    "answer": "苦心",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 135,
+        "pdfPage": 136,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-54:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-54",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "来年度には、弊社の子会社を（a. 設立 b. 成立）する予定です。",
+    "choices": [
+      "設立",
+      "成立"
+    ],
+    "answer": "設立",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 135,
+        "pdfPage": 136,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-54:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-54",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "まだチェックインまで時間があるから、ちょっと街を（a. 捜索 b. 探索）しようか。",
+    "choices": [
+      "捜索",
+      "探索"
+    ],
+    "answer": "探索",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 135,
+        "pdfPage": 136,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-55:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-55",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "今回の台風によって、（a. いたるところに b. きりがなく）被害が及んでいます。",
+    "choices": [
+      "いたるところに",
+      "きりがなく"
+    ],
+    "answer": "いたるところに",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 137,
+        "pdfPage": 138,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-55:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-55",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "（a. あしからず b. いつの問にか）、残っているのは自分だけになっていた。",
+    "choices": [
+      "あしからず",
+      "いつの問にか"
+    ],
+    "answer": "いつの問にか",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 137,
+        "pdfPage": 138,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-55:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-55",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "二度と同じ過ちは繰り返すまいと、（a. あいづちを打った b. 肝に銘じた）。",
+    "choices": [
+      "あいづちを打った",
+      "肝に銘じた"
+    ],
+    "answer": "肝に銘じた",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 137,
+        "pdfPage": 138,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-55:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-55",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "定員になり次第、受付を終了いたします。（a. あしからず b. 案の定）、ご了了承くいいぃ.しだい。",
+    "choices": [
+      "あしからず",
+      "案の定"
+    ],
+    "answer": "あしからず",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 137,
+        "pdfPage": 138,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-56:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-56",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼は、（a. つじつまを合わせる b. 手直しをする）ために、嘘に嘘を重ねた。",
+    "choices": [
+      "つじつまを合わせる",
+      "手直しをする"
+    ],
+    "answer": "つじつまを合わせる",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 139,
+        "pdfPage": 140,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-56:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-56",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "（a. 何気ない b. 一息つく）間もなく、また次の仕事の依頼が来た。",
+    "choices": [
+      "何気ない",
+      "一息つく"
+    ],
+    "answer": "一息つく",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 139,
+        "pdfPage": 140,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-56:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-56",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "すみません、今忙しいので、（a. 手短に b. 早とちりで）お願いします。",
+    "choices": [
+      "手短に",
+      "早とちりで"
+    ],
+    "answer": "手短に",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 139,
+        "pdfPage": 140,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-56:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-56",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "（a. ひょっとしたら b. 万一）、来年あたりに海外転勤になるかもしれない。",
+    "choices": [
+      "ひょっとしたら",
+      "万一"
+    ],
+    "answer": "ひょっとしたら",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 139,
+        "pdfPage": 140,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-57:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-57",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "この町でも、ときどき外国の人を目に（a. 留まる b. する）ようになった。",
+    "choices": [
+      "留まる",
+      "する"
+    ],
+    "answer": "する",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 143,
+        "pdfPage": 144,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-57:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-57",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "期待をして私が目を（a. かけた b. 歴った）後難が、会社をやめてしまった。",
+    "choices": [
+      "かけた",
+      "歴った"
+    ],
+    "answer": "かけた",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 143,
+        "pdfPage": 144,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-57:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-57",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "まだ小さきい子なので、私の目が（a. 高い b. 届く）ところでしか遊ばせません。",
+    "choices": [
+      "高い",
+      "届く"
+    ],
+    "answer": "届く",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 143,
+        "pdfPage": 144,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-57:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-57",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "ここから（a. 目と暮の先 b. ひどい目）に、昔よく行った公園がある。",
+    "choices": [
+      "目と暮の先",
+      "ひどい目"
+    ],
+    "answer": "目と暮の先",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 143,
+        "pdfPage": 144,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-58:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-58",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "あんな優秀な息子を持てば、親は（a. 顔 b. 鼻）が高いでしょうね。",
+    "choices": [
+      "顔",
+      "鼻"
+    ],
+    "answer": "鼻",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 145,
+        "pdfPage": 146,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-58:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-58",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "会議はずっと重苦しい雰囲気で、息が（a. ひねり b. 詰まり）そうだった。",
+    "choices": [
+      "ひねり",
+      "詰まり"
+    ],
+    "answer": "詰まり",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 145,
+        "pdfPage": 146,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-58:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-58",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼は（a. 声 b. 口）が重く、質問しても何も答えない。",
+    "choices": [
+      "声",
+      "口"
+    ],
+    "answer": "口",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 145,
+        "pdfPage": 146,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-58:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-58",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "何か飲むか聞いても、彼女は験って（a. 首 b. 耳）を横に振るだけだった。",
+    "choices": [
+      "首",
+      "耳"
+    ],
+    "answer": "首",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 145,
+        "pdfPage": 146,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-59:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-59",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "火の勢いは激しきを増し、もう手が（a. つけられない b. 回らない）状態だった。",
+    "choices": [
+      "つけられない",
+      "回らない"
+    ],
+    "answer": "つけられない",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 147,
+        "pdfPage": 148,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-59:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-59",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "あんな悪いやつとは早く手を（a. 打った b. 切った）ほうがいい。",
+    "choices": [
+      "打った",
+      "切った"
+    ],
+    "answer": "切った",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 147,
+        "pdfPage": 148,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-59:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-59",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼は前からテニスが上手だったが、明近また（a. 手を尽くした b. 腕を上げた）ようだ。",
+    "choices": [
+      "手を尽くした",
+      "腕を上げた"
+    ],
+    "answer": "腕を上げた",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 147,
+        "pdfPage": 148,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-59:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-59",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "魚は忌が（a. 棒になる b. 早い）から、早く食べたほうがいい。",
+    "choices": [
+      "棒になる",
+      "早い"
+    ],
+    "answer": "早い",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 147,
+        "pdfPage": 148,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-60:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-60",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼の意見は正しいけど、話し方が（a. 気が重い b. 気に障る）。",
+    "choices": [
+      "気が重い",
+      "気に障る"
+    ],
+    "answer": "気に障る",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 149,
+        "pdfPage": 150,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-60:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-60",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "その時、先生に言われた言華を、しっかりと（a. 胸に刻んだ b. 身になった）。",
+    "choices": [
+      "胸に刻んだ",
+      "身になった"
+    ],
+    "answer": "胸に刻んだ",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 149,
+        "pdfPage": 150,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-60:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-60",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "今週中にやらなければならない仕事が多すぎて、（a. 気が違くなる b. 心を礁われこんしゅうちゅうしごとおおきとおこころ。うばる）。",
+    "choices": [
+      "気が違くなる",
+      "心を礁われこんしゅうちゅうしごとおおきとおこころ。うばる"
+    ],
+    "answer": "気が違くなる",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 149,
+        "pdfPage": 150,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-60:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-60",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "先輩に荷物を持ってもらうのは（a. 気を抜く b. 気が引ける）。",
+    "choices": [
+      "気を抜く",
+      "気が引ける"
+    ],
+    "answer": "気が引ける",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 149,
+        "pdfPage": 150,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-61:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-61",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "台風の影響で、今日の開催は（a. 見当をつける b. 見合わせる）ことになった。",
+    "choices": [
+      "見当をつける",
+      "見合わせる"
+    ],
+    "answer": "見合わせる",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 151,
+        "pdfPage": 152,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-61:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-61",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "野を洗ったら、よく（a. 水来気 b. 水気）を切ったあと、小きく切ってください。",
+    "choices": [
+      "水来気",
+      "水気"
+    ],
+    "answer": "水気",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 151,
+        "pdfPage": 152,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-61:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-61",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "細かいことは気にしなくていいので、積極的に（a. 勝気 b. 意見）を出してください。",
+    "choices": [
+      "勝気",
+      "意見"
+    ],
+    "answer": "意見",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 151,
+        "pdfPage": 152,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-61:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-61",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "誰にどんなことを言われても、彼は（a. ご中 b. ご律）して態度を変えなかった。",
+    "choices": [
+      "ご中",
+      "ご律"
+    ],
+    "answer": "ご中",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 151,
+        "pdfPage": 152,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-62:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-62",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "データはすべて新しいパソコンに（a. 移行 b. 先行）させました。",
+    "choices": [
+      "移行",
+      "先行"
+    ],
+    "answer": "移行",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 153,
+        "pdfPage": 154,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-62:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-62",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "デザインがいいものよりも、（a. 実直 b. 実用）性のあるものを過ぶことになります。",
+    "choices": [
+      "実直",
+      "実用"
+    ],
+    "answer": "実用",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 153,
+        "pdfPage": 154,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-62:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-62",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "担当者の（a. 手貼い b. 手直し）で、貴う会社に商品が届いてしまったようです。",
+    "choices": [
+      "手貼い",
+      "手直し"
+    ],
+    "answer": "手貼い",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 153,
+        "pdfPage": 154,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-62:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-62",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼はG（a. 実証 b. 無実）の罪で巡捕されたかもしれないのです。",
+    "choices": [
+      "実証",
+      "無実"
+    ],
+    "answer": "無実",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 153,
+        "pdfPage": 154,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-63:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-63",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "ごみの回収や分別などの問題は、誰にでもる関係のある（a. 身近な b. 身内の）問題です。",
+    "choices": [
+      "身近な",
+      "身内の"
+    ],
+    "answer": "身近な",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 155,
+        "pdfPage": 156,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-63:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-63",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼女の優しい言葉に、（a. 人情 b. 人柄）の良さが表れていると思った。",
+    "choices": [
+      "人情",
+      "人柄"
+    ],
+    "answer": "人柄",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 155,
+        "pdfPage": 156,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-63:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-63",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "明日は軽い運動るするので、Tシャツなど（a. 身動き b. 身軽）な服装でお越しくだきい。",
+    "choices": [
+      "身動き",
+      "身軽"
+    ],
+    "answer": "身軽",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 155,
+        "pdfPage": 156,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-63:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-63",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "ウォーキングをするときは、（a. 人目 b. 有人）を気にせず、手をしっかり振って歩くようにしましょう。",
+    "choices": [
+      "人目",
+      "有人"
+    ],
+    "answer": "人目",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 155,
+        "pdfPage": 156,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-64:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-64",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "新型のノートパソコンがこのお値段|週末だけの（a. 特有 b. 特価）です。",
+    "choices": [
+      "特有",
+      "特価"
+    ],
+    "answer": "特価",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 157,
+        "pdfPage": 158,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-64:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-64",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "書畑に（a. 不評 b. 不備）がある場合、申し込みを受け付けることはできません。",
+    "choices": [
+      "不評",
+      "不備"
+    ],
+    "answer": "不備",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 157,
+        "pdfPage": 158,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-64:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-64",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "ケーキを初めて作るなら、きちんと（a. 分量 b. 成分）を計って作ったほうがいいですょ。",
+    "choices": [
+      "分量",
+      "成分"
+    ],
+    "answer": "分量",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 157,
+        "pdfPage": 158,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-64:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-64",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "何か（a. 不順 b. 不明）な点がありましたら、お気軽にお尋ねください。",
+    "choices": [
+      "不順",
+      "不明"
+    ],
+    "answer": "不明",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 157,
+        "pdfPage": 158,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-65:pdf-drill:2:1",
+    "chapterId": "n1-speed-master-65",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "彼が世界旅行をやめた本当の理由が、最近になって（a. 明示 b. 判明）した。",
+    "choices": [
+      "明示",
+      "判明"
+    ],
+    "answer": "判明",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 159,
+        "pdfPage": 160,
+        "group": 2,
+        "number": 1,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-65:pdf-drill:2:2",
+    "chapterId": "n1-speed-master-65",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "昼に飲んだ薬の（a. 効力 b. 威力）が薄れて、また傷が痛み出した。",
+    "choices": [
+      "効力",
+      "威力"
+    ],
+    "answer": "効力",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 159,
+        "pdfPage": 160,
+        "group": 2,
+        "number": 2,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-65:pdf-drill:2:3",
+    "chapterId": "n1-speed-master-65",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "朝からずっと勉強して疲れたので、もう（a. 夫力 b. 集中力）が切れてしまった。",
+    "choices": [
+      "夫力",
+      "集中力"
+    ],
+    "answer": "集中力",
+    "answerChoice": "b",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 159,
+        "pdfPage": 160,
+        "group": 2,
+        "number": 3,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  },
+  {
+    "_id": "n1-speed-master-65:pdf-drill:2:4",
+    "chapterId": "n1-speed-master-65",
+    "studyTab": "Vocab",
+    "section": "正しい言葉を選んでください。",
+    "question": "契約に必要な証明書は、コピーではなく、（a. 原本 b. 根本）をお持ちください。",
+    "choices": [
+      "原本",
+      "根本"
+    ],
+    "answer": "原本",
+    "answerChoice": "a",
+    "sourceKind": "book-exercise",
+    "sourceReferences": [
+      {
+        "book": "N1 Speed Master Vocab",
+        "page": 159,
+        "pdfPage": 160,
+        "group": 2,
+        "number": 4,
+        "answerKeyPdfPage": 190
+      }
+    ]
+  }
+]

@@ -72,7 +72,7 @@ test('protects Google accounts and the signed-in manager from edit and deletion'
 test('permanent deletion removes Auth and atomically deletes profile, sessions and exam records',async()=>{
   const {run,calls}=setup();assert.equal((await run('DELETE',{uid:'viewer-uid'})).code,200);
   assert.ok(calls.some(c=>c.action==='auth-delete'));
-  assert.deepEqual(calls.find(c=>c.action==='PATCH').body,{'practiceUsers/viewer-uid':null,'practiceSessions/viewer-uid':null,'mockExamRecords/viewer-uid':null});
+  assert.deepEqual(calls.find(c=>c.action==='PATCH').body,{'practiceUsers/viewer-uid':null,'practiceSessions/viewer-uid':null,'practicePresence/viewer-uid':null,'mockExamRecords/viewer-uid':null});
 });
 test('retries record cleanup when the Auth account has already been deleted',async()=>{
   const {run,calls}=setup({userMissing:true});assert.equal((await run('DELETE',{uid:'viewer-uid'})).code,200);assert.ok(!calls.some(c=>c.action==='auth-delete'));assert.ok(calls.some(c=>c.action==='PATCH'));

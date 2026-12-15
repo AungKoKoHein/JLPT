@@ -1,0 +1,12 @@
+{
+  "vocabularyUnits": 66,
+  "vocabularyCards": 2118,
+  "cardsWithExamples": 2118,
+  "missingExamples": [],
+  "supplementedCards": 1787,
+  "reusedStudyExamples": 150,
+  "originalSupplementExamples": 1637,
+  "correctedOcrHeadwords": 30,
+  "translationMethod": "Existing study translations where reused; offline machine translation with contextual corrections for original supplements. No runtime translation calls.",
+  "reviewLimit": "Coverage and source-preservation checks do not certify all Myanmar translations or historical OCR. Original supplements are not attributed to the textbooks."
+}

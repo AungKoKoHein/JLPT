@@ -1,3 +1,4 @@
+import { AwsLocalized } from './AwsLanguage.jsx';
 import React from 'react';
 
 const isJapaneseNotes = block => ['h2','h3','h4'].includes(block?.type) && /日本語(?:ノート|総まとめ)/.test(block.text || '');
@@ -25,16 +26,16 @@ export default function AwsChapterBody({ blocks }) {
   const groups = [];
   for (let index = 0; index < blocks.length; index++) {
     const block = blocks[index];
-    // Keep each section's Japanese revision notes together, after its explanation.
+    // Group the original revision notes; their text follows the shared language.
     if (isJapaneseNotes(block)) {
       const notes = [block];
       while (blocks[index + 1]?.lang === 'ja' && !['h2','h3','h4'].includes(blocks[index + 1]?.type)) notes.push(blocks[++index]);
-      groups.push(<section className="aws-chapter-japanese" lang="ja" key={index}>{renderBlocks(notes, `notes-${index}`)}</section>);
+      groups.push(<section className="aws-chapter-japanese" data-aws-note lang="ja" key={index}>{renderBlocks(notes.map((item,i)=>i===0?{...item,text:'Note'}:item), `notes-${index}`)}</section>);
     } else {
       const body = [block];
       while (blocks[index + 1] && !isJapaneseNotes(blocks[index + 1])) body.push(blocks[++index]);
       groups.push(<React.Fragment key={index}>{renderBlocks(body, `body-${index}`)}</React.Fragment>);
     }
   }
-  return <div className="aws-chapter-body" lang="my">{groups}</div>;
+  return <AwsLocalized><div className="aws-chapter-body" lang="my">{groups}</div></AwsLocalized>;
 }

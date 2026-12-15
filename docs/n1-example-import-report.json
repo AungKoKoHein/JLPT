@@ -1,0 +1,1746 @@
+{
+  "vocabularyCardsWithExamples": 331,
+  "vocabularyExamples": 331,
+  "kanjiCardsWithExamples": 943,
+  "kanjiExamples": 3352,
+  "missingOCR": [],
+  "reviewRequired": [
+    {
+      "id": "n1-speed-master-01-p17-5",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "明るく、晴れ晴れとしている様子。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-04-p22-25",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "ダルを贈呈する"
+      ]
+    },
+    {
+      "id": "n1-speed-master-04-p22-45",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "异性缘"
+      ]
+    },
+    {
+      "id": "n1-speed-master-05-p24-33",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "病人やけが人の世話をするこ",
+        "と。「介護」は普通に動けない人の",
+        "継続的な生活補助。一般によく使",
+        "うのは「看病」。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-06-p26-13",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "的想法"
+      ]
+    },
+    {
+      "id": "n1-speed-master-08-p30-14",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "出提问答辩的时间",
+        ""
+      ]
+    },
+    {
+      "id": "n1-speed-master-10-p36-13",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "胜出"
+      ]
+    },
+    {
+      "id": "n1-speed-master-10-p36-37",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "込書の控え"
+      ]
+    },
+    {
+      "id": "n1-speed-master-11-p38-41",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "業/農業/工場/生活を営む"
+      ]
+    },
+    {
+      "id": "n1-speed-master-11-p38-44",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "府を悩ます、頭を悩ます問題"
+      ]
+    },
+    {
+      "id": "n1-speed-master-12-p40-37",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "類選考に通る"
+      ]
+    },
+    {
+      "id": "n1-speed-master-14-p44-13",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "议院和参议员"
+      ]
+    },
+    {
+      "id": "n1-speed-master-16-p48-17",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "求均衡"
+      ]
+    },
+    {
+      "id": "n1-speed-master-20-p58-7",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "乐人异刘"
+      ]
+    },
+    {
+      "id": "n1-speed-master-22-p62-26",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "避難所、高台に避難する"
+      ]
+    },
+    {
+      "id": "n1-speed-master-24-p66-18",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "規模の工場」の形もある。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-29-p78-1",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "面白みや魅力がなく、つまらな"
+      ]
+    },
+    {
+      "id": "n1-speed-master-29-p78-6",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "悪い様子。②性的な感じが強",
+        "い様子。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-29-p78-7",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "気分が晴れない、不快な、うる",
+        "さい。～客/勧誘/電話"
+      ]
+    },
+    {
+      "id": "n1-speed-master-29-p78-11",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "不快なものがなかなか取り除け",
+        "ない。圆しつこい汚れ"
+      ]
+    },
+    {
+      "id": "n1-speed-master-29-p78-13",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "体の動きや行動がとても早い。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-29-p78-17",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "主に男性が使う。また、会話で",
+        "はよく「でっかい」と言う。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-29-p78-30",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "久没见面"
+      ]
+    },
+    {
+      "id": "n1-speed-master-29-p78-36",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "複雑で面倒、わかりにくい。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-30-p80-2",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "態度や意見などがはっきりしな",
+        "い様子。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-30-p80-8",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "特に大事であること。囫肝心",
+        "なものを忘れた。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-30-p80-30",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "目的や条件などに合っている。",
+        "②あまり考えていない様子、いい",
+        "かげんな。適当に食事を済ま",
+        "せる"
+      ]
+    },
+    {
+      "id": "n1-speed-master-30-p80-32",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "根拠がなく、いいかげんな。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-30-p80-33",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "普通ではないほどの、かなりの。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-30-p80-35",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "集まって話などしている場の雰",
+        "囲気がおだやかで感じがいいこと。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-30-p80-37",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "静かでおだやかな様子。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-30-p81-3",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "正しく、非難される点がない。",
+        "まともな議論/方法/選択"
+      ]
+    },
+    {
+      "id": "n1-speed-master-30-p81-5",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "通では考えられないひどい様子。",
+        "無茶な頼み/運転/行動"
+      ]
+    },
+    {
+      "id": "n1-speed-master-31-p82-10",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "向ける。耳を傾ける"
+      ]
+    },
+    {
+      "id": "n1-speed-master-31-p82-12",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "夢中になって楽しむ。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-33-p88-17",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "元の形や状態に戻すこと。利",
+        "益を社会に遠元する"
+      ]
+    },
+    {
+      "id": "n1-speed-master-33-p88-25",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "いいかどうか、よく確かめるこ"
+      ]
+    },
+    {
+      "id": "n1-speed-master-34-p90-35",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "公的な立場から費用の支払いを",
+        "求めること（税金、会費など）。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-35-p92-12",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "しつかりとつかむこと。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-35-p92-15",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "あるとよくないものを押し出す",
+        "こと。暴力！影響を排除する"
+      ]
+    },
+    {
+      "id": "n1-speed-master-36-p94-37",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "祖父的死放声痛哭圣早",
+        "叫丛引刘"
+      ]
+    },
+    {
+      "id": "n1-speed-master-37-p96-11",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "做也一样叫"
+      ]
+    },
+    {
+      "id": "n1-speed-master-38-p98-22",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "速"
+      ]
+    },
+    {
+      "id": "n1-speed-master-39-p100-16",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "失敗から学ぶこと。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-39-p100-23",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "的经过"
+      ]
+    },
+    {
+      "id": "n1-speed-master-39-p100-26",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "それまでと変わらず元気である、",
+        "能力を発揮していること。",
+        "unique speech and behavior",
+        "独特的言行",
+        "★発言や行動。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-40-p102-6",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "虑到被書人的心情叫甜召",
+        "明"
+      ]
+    },
+    {
+      "id": "n1-speed-master-40-p102-15",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "物事がうまく進むように、順序",
+        "を整えたり必要な準備をすること。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-40-p102-33",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "区切り。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-41-p106-12",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "暑さや疲れで体力がなくなるこ"
+      ]
+    },
+    {
+      "id": "n1-speed-master-41-p106-13",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "とても疲れること"
+      ]
+    },
+    {
+      "id": "n1-speed-master-41-p106-30",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "さかんにほめて、意欲が向くよ",
+        "うにすること。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-41-p106-32",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "反省する"
+      ]
+    },
+    {
+      "id": "n1-speed-master-41-p106-33",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "考えや配慮を向けること。ー",
+        "年を願みる"
+      ]
+    },
+    {
+      "id": "n1-speed-master-42-p108-8",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "どこにでもある"
+      ]
+    },
+    {
+      "id": "n1-speed-master-42-p108-17",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "相手に対して親しみの気持ちや",
+        "心配りがない様子。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-42-p108-19",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "あまり時間がかからないうちに。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-42-p108-20",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "近いうちに。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-42-p108-22",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "(改めて基本的なことを確認し",
+        "て）最初から。圆そもそもこれ",
+        "は私の物だ。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-42-p108-30",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "穏やかに、ソフトな感じで。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-42-p108-31",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "はっきりそれと言わず、遠回し"
+      ]
+    },
+    {
+      "id": "n1-speed-master-42-p108-32",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "抵抗や問題がなく、事が進む様"
+      ]
+    },
+    {
+      "id": "n1-speed-master-42-p108-34",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "普通と違って、妙に。例いや",
+        "に親切だ。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-43-p110-13",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "物事の順序。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-43-p110-14",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "物事を進める手順や準備。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-43-p110-15",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "事がうまく運ぶように、事前に",
+        "関係者の理解や協力を得ておくこ"
+      ]
+    },
+    {
+      "id": "n1-speed-master-43-p110-26",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "それぞれで違う様子。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-43-p110-27",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "いろいろあって、まとまりがな",
+        "い様子。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-48-p120-6",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "神"
+      ]
+    },
+    {
+      "id": "n1-speed-master-48-p120-20",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "頼む"
+      ]
+    },
+    {
+      "id": "n1-speed-master-48-p120-33",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "録音や録画でなく、そのまま直",
+        "接放送すること。②（ジャズや",
+        "ポップスなどの）演奏会"
+      ]
+    },
+    {
+      "id": "n1-speed-master-49-p124-15",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "事が簡単に変わる様子。",
+        "休みなく、少しずつ努力を続ける"
+      ]
+    },
+    {
+      "id": "n1-speed-master-50-p126-5",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "粘り気を含む液体が続いて流"
+      ]
+    },
+    {
+      "id": "n1-speed-master-50-p126-6",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "物事が長々と続いて区切りかるな"
+      ]
+    },
+    {
+      "id": "n1-speed-master-51-p128-4",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "まさに、ちようど。",
+        "囫真後ろ、真夜中、真ん中、真ん",
+        "前、真つ黒"
+      ]
+    },
+    {
+      "id": "n1-speed-master-51-p128-5",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "この、その。",
+        "当日、当社、当店、当校"
+      ]
+    },
+    {
+      "id": "n1-speed-master-51-p128-6",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "すぐれて有名な。",
+        "名曲、名所、名店、名人、名物、",
+        "名声"
+      ]
+    },
+    {
+      "id": "n1-speed-master-51-p128-13",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "激しく~し続ける。",
+        "買い／読み／食べ／遊びまくる"
+      ]
+    },
+    {
+      "id": "n1-speed-master-51-p128-15",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "見方、考え方。",
+        "人生/結婚観"
+      ]
+    },
+    {
+      "id": "n1-speed-master-51-p128-24",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "それを味わうだけの内容。",
+        "新鮮/真剣/面白味"
+      ]
+    },
+    {
+      "id": "n1-speed-master-51-p128-25",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "例季節柄、風邪を引きやすい。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-51-p128-27",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "～するだけの意味や価値。",
+        "囫生きがいを見つける、教えがい",
+        "のある生徒"
+      ]
+    },
+    {
+      "id": "n1-speed-master-52-p130-33",
+      "reason": "Unrecognized printed label",
+      "text": [
+        ""
+      ]
+    },
+    {
+      "id": "n1-speed-master-53-p132-9",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "事情などを知っていること。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-53-p132-10",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "理解・納得をすること。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-53-p132-11",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "正しい、それでいいと認めること。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-53-p132-12",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "頼み・願いを受け入れること。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-56-p138-15",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "ったにないが、もしも」とい"
+      ]
+    },
+    {
+      "id": "n1-speed-master-66-p160-15",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "塩分や油分などが多いこと。"
+      ]
+    },
+    {
+      "id": "n1-speed-master-66-p161-1",
+      "reason": "Unrecognized printed label",
+      "text": [
+        "达国家和发展中国家礼",
+        ""
+      ]
+    },
+    {
+      "id": "n1-kanji-master-01-p13-8",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.86899,
+      "text": [
+        "壁にペンキを塗る",
+        "人の顔に泥を塗る",
+        "塗り薬",
+        "船の塗装がはげる",
+        "塗料"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-01-p14-4",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.81173,
+      "text": [
+        "講義を聴く",
+        "聽解問題",
+        "聽覚が鋭い",
+        "聽講生",
+        "聽診器"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-01-p15-8",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.88867,
+      "text": [
+        "船が揺れる",
+        "揺りかご",
+        "風に枝が揺らぐ",
+        "揺るがない信念",
+        "体を揺する癖",
+        "枝を揺さぶる",
+        "心を揺さぶる",
+        "足を小刻みに揺すぶる",
+        "動揺する"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-01-p16-3",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.0,
+      "text": [
+        "神に誓う",
+        "心に誓う",
+        "誓いを立てる",
+        "結婚の誓約をする",
+        ""
+      ]
+    },
+    {
+      "id": "n1-kanji-master-01-p16-6",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.8917,
+      "text": [
+        "苦しい練習に耐える",
+        "夏の暑さに耐える",
+        "耐久性の高い材料",
+        "耐震構造の家",
+        "耐熱ガラス"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-01-p16-8",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.8869,
+      "text": [
+        "突然の地震に慌てる",
+        "慌ただいいー日",
+        "大慌てで出かけた",
+        "世界恐慌"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-02-p18-4",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.88035,
+      "text": [
+        "席を譲る",
+        "道を讓る",
+        "親譲りの性格",
+        "相手に譲歩を求める",
+        "財産を譲渡する"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-03-p28-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.85562,
+      "text": [
+        "遠方に嫁ぐ",
+        "お嫁さん",
+        "美しい花嫁",
+        "責任を転嫁する"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-03-p30-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.83931,
+      "text": [
+        "生命を貴ぶ",
+        "真実を貴ぶ",
+        "貴八命",
+        "貴い身分の方",
+        "貴重な経験",
+        "貴重品",
+        "高貴な生まれ"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-03-p31-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.83766,
+      "text": [
+        "徳の高い人",
+        "道徳的な行い",
+        "人徳のある人",
+        "謙讓の美徳"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-03-p31-4",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.75024,
+      "text": [
+        "新郎新婦",
+        "一郎さん"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-03-p31-6",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.88293,
+      "text": [
+        "己の責任を果たす",
+        "自己を見つめる",
+        "自己責任",
+        "利己主義",
+        "20年来の知己"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-03-p31-8",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.87683,
+      "text": [
+        "匿名の投書",
+        "隠匿罪",
+        "財産を秘匿する"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-04-p34-7",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.88306,
+      "text": [
+        "湯に漬かる",
+        "洗濯物を水に漬けける",
+        "塩に漬ける",
+        "漬け物",
+        "お茶漬け",
+        "一夜漬けの試験勉強"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-04-p37-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.80889,
+      "text": [
+        "縄で縛る",
+        "縄跳び",
+        "縄張リ",
+        "沖縄県",
+        "縄文時代"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-04-p37-5",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.85597,
+      "text": [
+        "お茶をお盆に乗せる",
+        "お盆休み",
+        "盆踊り",
+        "盆地"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-04-p38-5",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.84331,
+      "text": [
+        "城の周囲に堀をめぐらす",
+        "釣堀で魚を釣る",
+        "掘二たつ"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-04-p38-6",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.83138,
+      "text": [
+        "炉に火を入れる",
+        "炉端に集まる",
+        "暖炉の火",
+        "溶鉱炉"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-04-p38-7",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.81159,
+      "text": [
+        "芳いい香り",
+        "成績が方しくない",
+        "芳香剂"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-04-p38-8",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.82585,
+      "text": [
+        "焦け臭い",
+        "汁臭い",
+        "生こみが臭う",
+        "悪昊を放つ",
+        "面倒臭"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-05-p45-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.85622,
+      "text": [
+        "幼稚な考え",
+        "幼稚園",
+        "川に稚魚を放流する",
+        "稚児"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-05-p45-3",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.84323,
+      "text": [
+        "猛獣",
+        "猛然と戦う",
+        "今年は猛暑だった"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-05-p46-5",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.0,
+      "text": [
+        "平凡な人生を送る",
+        "非凡な才能",
+        "",
+        "彼の理論は凡人にはわからない",
+        "辞典の使い方を凡例で見る"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-05-p47-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.0,
+      "text": [
+        "星が瞬いている",
+        "瞬く間に時間が経った",
+        "一瞬のできごと",
+        "立った瞬間目まいがした",
+        "",
+        "決定的瞬間をカメラに収める"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-06-p53-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.87247,
+      "text": [
+        "この子は祖母によく懐いている",
+        "飼い犬を懐けける",
+        "昔を懐かしむ",
+        "子供の頃が懐かしい",
+        "懐に手を入れる",
+        "懐疑心を持つ",
+        "懷中時計"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-07-p60-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.84448,
+      "text": [
+        "植物の茎",
+        "地下茎",
+        "歯茎が腫れる"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-07-p60-8",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.85044,
+      "text": [
+        "樹木がない高地",
+        "街路樹を植える",
+        "果樹園",
+        "富士の樹海",
+        "樹氷",
+        "新政権を樹立する"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-07-p61-6",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.88562,
+      "text": [
+        "山で獣の足跡を見つけた",
+        "獣道",
+        "猛獣",
+        "獣医を目指す"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-07-p61-8",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.76296,
+      "text": [
+        "猟に出る",
+        "狩猟の免許を取得する",
+        "獵犬",
+        "保護区で密猟が行われる",
+        "獵奇的殺人"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-07-p62-3",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.68981,
+      "text": [
+        "亜熱带気候",
+        "彼の絵はゴッホの亜流だ",
+        "亜細亜"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-07-p63-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.0,
+      "text": [
+        "潮が満ちる",
+        "潮風",
+        "満潮·干潮",
+        "世の中の風潮",
+        "最高潮に達する",
+        "",
+        "頬を紅潮させる"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-07-p64-6",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.84018,
+      "text": [
+        "首都圈",
+        "優勝圈内に入る",
+        "地下鉄で携帯電話が圏外になった",
+        "大気圈"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-08-p69-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.6976,
+      "text": [
+        "繭から生糸をとる",
+        "繭糸"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-08-p69-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.75586,
+      "text": [
+        "蚕が繭玉を作る",
+        "養蚕業を営む",
+        "蚕系"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-08-p69-3",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.79859,
+      "text": [
+        "蚕が桑の葉を食べる",
+        "桑畑",
+        "桑園面積が減っている"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-08-p70-4",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.8998,
+      "text": [
+        "山甲の灯台"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-09-p76-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.89244,
+      "text": [
+        "船舶",
+        "舶白来の品"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-09-p77-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.87652,
+      "text": [
+        "稲を刈る",
+        "稲作農家",
+        "稲妻が走る",
+        "水稲耕作"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-09-p77-3",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.7366,
+      "text": [
+        "穂が出る",
+        "麦の穂",
+        "稲穗",
+        "筆の穗先",
+        "出穗"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-11-p92-4",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.88796,
+      "text": [
+        "異国の趣がある町",
+        "趣味をもつ",
+        "募金の趣旨に賛同する",
+        "演技に趣向を凝らす"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-11-p92-5",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.85642,
+      "text": [
+        "川で魚を釣る",
+        "釣果を競う",
+        "甘い言葉で客を釣る",
+        "お釣り",
+        "釣銭が足りない"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-11-p94-5",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.82158,
+      "text": [
+        "高級マンションで優雅に暮らす",
+        "雅楽を聽く"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-12-p99-6",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.8884,
+      "text": [
+        "美しい自然は国の誉れだ",
+        "名選手として誉れ高い",
+        "文化勲章を頂くという名誉",
+        "名誉挽回に努める",
+        "栄誉に輝く"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-13-p108-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.89472,
+      "text": [
+        "瞳を閉じる",
+        "瞳孔力開く"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-13-p108-8",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.88861,
+      "text": [
+        "爪をかむ癖",
+        "髪に癖がつく",
+        "口癖",
+        "甘いものが癖になる",
+        "悪い習癖を直す",
+        "潔癖な性格"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-13-p110-6",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.61231,
+      "text": [
+        "腎臟"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-13-p110-7",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.85214,
+      "text": [
+        "尿検査",
+        "糖尿病",
+        "子供の夜尿症",
+        "尿素入リハンドクリーム"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-13-p112-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.83074,
+      "text": [
+        "金属を精錬する",
+        "心身を鍛錬する",
+        "鍊金術"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-14-p114-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.89886,
+      "text": [
+        "秘密をもらす",
+        "人家が密集した地域",
+        "人口密度",
+        "両国の密接な関係",
+        "麻薬の密輸",
+        "精密検查",
+        "内密に処理する",
+        "厳密な審査"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-14-p117-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.88431,
+      "text": [
+        "交通事故の犧牲者",
+        "犧牲を払う"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-15-p128-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.89026,
+      "text": [
+        "礼儀正しい学生",
+        "行儀がいいい子供",
+        "律儀な人",
+        "地球儀",
+        "儀式を執り行う"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-15-p129-5",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.75456,
+      "text": [
+        "1年の計は元旦にあり",
+        "作業を一旦中止する",
+        "旦那"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-16-p130-5",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.86837,
+      "text": [
+        "貯金のために検約する",
+        "倹約家"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-16-p131-3",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.89348,
+      "text": [
+        "任地に赴く",
+        "足の赴くままに散歩する",
+        "海外支店に赴任する",
+        "单身赴任",
+        "病気が快方に赴く"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-16-p132-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.0,
+      "text": [
+        "飛行機が上空を旋回する",
+        "堂々と凱旋する",
+        "仕事を斡旋する",
+        "旋風を巻き起こす",
+        "美しい旋律",
+        ""
+      ]
+    },
+    {
+      "id": "n1-kanji-master-16-p133-7",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.86926,
+      "text": [
+        "戸籍抄本",
+        "「竹取物語』",
+        "を抄訳する"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-17-p138-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.85215,
+      "text": [
+        "如才がない",
+        "如来像",
+        "写真が被害の大きさを如実に物語る",
+        "如月"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-17-p138-4",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.86624,
+      "text": [
+        "暁の空",
+        "成功した暁には乾杯しよう",
+        "春暁"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-17-p139-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.8704,
+      "text": [
+        "壱萬円",
+        "壱意専心"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-17-p139-7",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.88765,
+      "text": [
+        "問題を一括して検討する",
+        "今期の総括",
+        "部門を統括する",
+        "包括的な見解を述べる",
+        "括払"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-17-p140-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.7757,
+      "text": [
+        "ロレンズ"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-18-p143-5",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.73837,
+      "text": [
+        "子供が犬と戯れる",
+        "戯曲",
+        "子供のお遊戯会を見る",
+        "子供の悪戲"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-18-p144-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.85775,
+      "text": [
+        "謎を解く",
+        "謎に包まれた事件",
+        "宇宙の謎",
+        "谜謎で遊ぶ"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-18-p144-4",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.8345,
+      "text": [
+        "御霊をまつる",
+        "言葉には言霊が宿る",
+        "幽霊",
+        "公園のような霊園",
+        "悪霊"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-19-p152-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.88632,
+      "text": [
+        "天然繊維と合成繊維",
+        "豆は食物繊維が豊富だ",
+        "体力を維持する"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-19-p152-4",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.86938,
+      "text": [
+        "絹のスカーフ",
+        "絹糸",
+        "正絹の織物"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-19-p155-5",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.86395,
+      "text": [
+        "靴を履く",
+        "履き物",
+        "履歷書",
+        "契約を履行する",
+        "専門科目の履修登録",
+        "草履"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-20-p156-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.74026,
+      "text": [
+        "両親からの送金で生活費を賄う",
+        "贈贿",
+        "企業のトップが収賄で逮捕された"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-20-p156-8",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.71008,
+      "text": [
+        "トランプに大金を賭ける",
+        "睹十事",
+        "マージャン賭博で捕まる"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-20-p159-3",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.89153,
+      "text": [
+        "空虚な日々",
+        "虚偽の証言",
+        "虚弱体質",
+        "虚空を国む"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-20-p160-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.84754,
+      "text": [
+        "奴隷",
+        "嫌な奴",
+        "冷奴"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-20-p160-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.75238,
+      "text": [
+        "奴隷",
+        "大国に隷属する"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-21-p165-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.86392,
+      "text": [
+        "道路を舗装する",
+        "店舗を構える",
+        "五代続老铺"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-21-p165-3",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.67294,
+      "text": [
+        "花壇の柵を作る",
+        "铁栅"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-22-p166-3",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.83446,
+      "text": [
+        "鶏肉を串に刺す",
+        "串焼き"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-22-p166-7",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.76072,
+      "text": [
+        "付箋にメモを書く",
+        "便箋"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-22-p168-5",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.86418,
+      "text": [
+        "鍋の蓋",
+        "蓋を開ける",
+        "頭蓋骨"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-23-p176-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.89549,
+      "text": [
+        "爪が剝がれる",
+        "ペンキが剝げる",
+        "化けけの皮を剝がす",
+        "木の皮を剝ぐ",
+        "虎の剝製",
+        "剥奪される"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-23-p177-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.89319,
+      "text": [
+        "痛みが鎮まる",
+        "内乱を鎮める",
+        "心を鎮める",
+        "デモを鎮圧する",
+        "山火事が鎮火した",
+        "政界の重鎮",
+        "鎮静剤"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-23-p178-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.8875,
+      "text": [
+        "花の香りを嗅ぐ",
+        "嗅ぎタバコ",
+        "犬は嗅覚が優れている"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-23-p178-3",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.84577,
+      "text": [
+        "通行人に金品を乞う",
+        "教えを乞う",
+        "近日上映、",
+        "乞う二期待"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-23-p178-5",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.87422,
+      "text": [
+        "天井から雨が漏る",
+        "雨漏リがひどい",
+        "ガスが漏れる",
+        "試験問題が外部に漏れる",
+        "ため息を漏らす",
+        "個人情報の漏洩を防ぐ"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-23-p179-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.8937,
+      "text": [
+        "将来を危惧する",
+        "絶滅危惧種"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-24-p183-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.77219,
+      "text": [
+        "救命艇",
+        "竞競竞艇"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-24-p184-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.87596,
+      "text": [
+        "裏庭の崖が崩れた",
+        "崖っ縁に立たされる",
+        "断崖絶壁"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-24-p184-5",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.85572,
+      "text": [
+        "炭坑内の事故",
+        "坑道"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-25-p189-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.88501,
+      "text": [
+        "緻密に織られた布",
+        "緻密な仕事ぶリり",
+        "精緻を極めた細工"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-26-p193-3",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.89182,
+      "text": [
+        "咽喉",
+        "咽頭ガン"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-26-p195-3",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.81818,
+      "text": [
+        "臼と杵で餅をつく",
+        "臼歯",
+        "肩を脱臼する"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-26-p195-4",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.71345,
+      "text": [
+        "打撲傷を負う",
+        "ガンを撲滅する",
+        "麻薬撲滅運動",
+        "相撲"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-27-p202-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.86443,
+      "text": [
+        "潮か引き干潟か現れる",
+        "新潟県"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-28-p204-7",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.88654,
+      "text": [
+        "語彙"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-28-p205-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.84492,
+      "text": [
+        "羞职心を持つ"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-30-p214-2",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.89733,
+      "text": [
+        "斑点",
+        "蒙古斑",
+        "斑模様"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-30-p214-6",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.87675,
+      "text": [
+        "名誉毀損"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-30-p214-7",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.75672,
+      "text": [
+        "証拠隱蔽"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-30-p215-5",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.89942,
+      "text": [
+        "净瑠璃"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-30-p215-7",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.88402,
+      "text": [
+        "禁錮刑に処す"
+      ]
+    },
+    {
+      "id": "n1-kanji-master-30-p216-1",
+      "reason": "OCR confidence below 90%",
+      "confidence": 0.87389,
+      "text": [
+        "像を青銅で鋳る",
+        "鋳物",
+        "鋳型",
+        "貨幣を鋳造する"
+      ]
+    }
+  ],
+  "missingMyanmarExamples": 0
+}

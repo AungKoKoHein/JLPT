@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-12-08T07:39:21.146Z",
+  "sourceHash": "8982c7bc3c0f6c66767dda0ac33f1159f7ae4d86972eb043cce69f88796b41d5",
+  "technicalTermCount": 284,
+  "technicalTermHash": "65da045ccd42e2d69903c1ee25056685efd1effbdb497c5020dafa494db58477",
+  "sourceStrings": 4306,
+  "languages": {
+    "my": {
+      "required": 1771,
+      "available": 1771,
+      "manualCorrections": 60,
+      "reviewedCandidates": 0
+    },
+    "en": {
+      "required": 3197,
+      "available": 3197,
+      "manualCorrections": 39,
+      "reviewedCandidates": 0
+    },
+    "ja": {
+      "required": 3644,
+      "available": 3644,
+      "manualCorrections": 103,
+      "reviewedCandidates": 0
+    }
+  },
+  "blockingIssues": [],
+  "semanticReviewCandidates": []
+}

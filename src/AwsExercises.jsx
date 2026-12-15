@@ -1,3 +1,4 @@
+import { AwsLocalized } from './AwsLanguage.jsx';
 import React, { useId } from 'react';
 import { awsExercisesByChapter, exerciseText as t } from './awsExercises.js';
 
@@ -45,7 +46,7 @@ export default function AwsExercises({ chapter, language, onLanguageChange, prog
       return next;
     });
   }
-  return <section className="aws-exercises exercises" lang={language} aria-label={text('title')}>
+  return <AwsLocalized><section className="aws-exercises exercises" lang={language} aria-label={text('title')}>
     <div className="aws-exercise-toolbar">
       <h3>{text('title')} · {items.length} {text('count')}</h3>
       <label className="aws-exercise-language">{text('language')}
@@ -90,5 +91,5 @@ export default function AwsExercises({ chapter, language, onLanguageChange, prog
         </li>;
       })}
     </ol>
-  </section>;
+  </section></AwsLocalized>;
 }

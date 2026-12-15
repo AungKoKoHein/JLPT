@@ -8,9 +8,11 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 ROOT = Path(__file__).resolve().parent.parent
-sources = [ROOT / '.migration-backups/language-review/n3.json', ROOT / 'migrations/n2-soumatome-catalog.json']
+sources = [ROOT / '.migration-backups/language-review/n3.json', ROOT / 'migrations/n2-soumatome-catalog.json', ROOT / 'migrations/n3-catalog.json', ROOT / 'src/n1Catalog.json']
 characters = set()
 for source in sources:
+    if not source.exists():
+        continue
     value = json.loads(source.read_text(encoding='utf-8'))
     content = json.loads(value['payload']) if 'payload' in value else value
     cards = content.get('kanjiCards', []) + [card for chapter in content.get('baselineKanjiChapters', []) for card in chapter['cards']]
@@ -23,7 +25,7 @@ with urllib.request.urlopen(request, timeout=60) as response:
 with urllib.request.urlopen(f'https://codeload.github.com/KanjiVG/kanjivg/zip/{revision}', timeout=180) as response:
     archive = zipfile.ZipFile(io.BytesIO(response.read()))
 prefix = archive.namelist()[0].split('/')[0]
-result = {}
+result = json.loads((ROOT / 'src/kanjiStrokeData.json').read_text(encoding='utf-8'))
 missing = []
 for character in sorted(characters):
     name = f'{prefix}/kanji/{ord(character):05x}.svg'

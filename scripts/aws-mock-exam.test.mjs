@@ -5,13 +5,15 @@ import { awsAnswerStatus } from '../src/awsPractice.js';
 import { routesForLevel, studyTabFromPath } from '../src/studyRoutes.js';
 import { canViewTab } from '../src/viewerTabAccess.js';
 
-test('mock attempts contain 60 unique, gradable questions with fixed domain quotas', () => {
+test('mock attempts contain 65 unique questions with 50 scored by domain and 15 hidden unscored', () => {
   const signatures = new Set();
   for (let i = 0; i < 30; i++) {
     const questions = createAwsMockExam();
-    assert.equal(questions.length, 60);
-    assert.equal(new Set(questions.map(q => q.id)).size, 60);
-    for (const domain of awsMockDomains) assert.equal(questions.filter(q => q.examDomain === domain.id).length, domain.count);
+    assert.equal(questions.length, 65);
+    assert.equal(new Set(questions.map(q => q.id)).size, 65);
+    assert.equal(questions.filter(q=>q.simulatedScored).length,50);
+    assert.equal(questions.filter(q=>!q.simulatedScored).length,15);
+    for (const domain of awsMockDomains) assert.equal(questions.filter(q => q.simulatedScored && q.examDomain === domain.id).length, domain.count);
     for (const q of questions) {
       assert.equal(q.answers.length, q.selectCount);
       assert.equal(awsAnswerStatus(q, q.answers, true), 'Correct');

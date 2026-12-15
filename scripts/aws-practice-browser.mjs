@@ -12,7 +12,7 @@ const server = await createServer({ configFile: false, logLevel: 'error', plugin
   configureServer(server) {
     server.middlewares.use('/__practice-check', async (_req, res) => {
       res.setHeader('Content-Type', 'text/html');
-      res.end(await server.transformIndexHtml('/__practice-check', `<html><head><meta name="viewport" content="width=device-width, initial-scale=1"></head><body><div id="root"></div><script type="module">import React from 'react';import{createRoot}from'react-dom/client';import AwsApp from '/src/AwsApp.jsx';import '/src/app.css';import '/src/design.css';createRoot(document.getElementById('root')).render(React.createElement(AwsApp));</script></body></html>`));
+      res.end(await server.transformIndexHtml('/__practice-check', `<html><head><meta name="viewport" content="width=device-width, initial-scale=1"></head><body><div id="root"></div><script type="module">import React from 'react';import{createRoot}from'react-dom/client';import AwsApp from '/src/AwsApp.jsx';import '/src/app.css';import '/src/design.css';localStorage.setItem('aws-study-language:v1','en');createRoot(document.getElementById('root')).render(React.createElement(AwsApp));</script></body></html>`));
     });
   },
 }], server: { host: '127.0.0.1', port: 0 } });
@@ -36,10 +36,11 @@ try {
   const cdp = (method, params) => send(method, params, sessionId);
   const evaluate = async (expression) => { const result = await cdp('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true }); if (result.exceptionDetails) throw Error(JSON.stringify(result.exceptionDetails)); return result.result.value; };
   const until = async (expression) => { for (let i = 0; i < 100; i++) { if (await evaluate(expression)) return; await new Promise(resolve => setTimeout(resolve, 100)); } throw Error(`Timed out: ${expression}`); };
-  const click = (text) => evaluate(`[...document.querySelectorAll('button')].find(b=>b.textContent.trim()===${JSON.stringify(text)}).click()`);
+  const click = (text) => evaluate(`[...document.querySelectorAll('button')].find(b=>b.dataset.awsTab===${JSON.stringify(text)}||b.textContent.trim()===${JSON.stringify(text)}).click()`);
   await cdp('Page.enable');
   await cdp('Emulation.setDeviceMetricsOverride', { width: 1440, height: 1000, deviceScaleFactor: 1, mobile: false });
   await cdp('Page.navigate', { url: `http://127.0.0.1:${server.config.server.port}/__practice-check` });
+  await until(`document.querySelector('[data-aws-language-select]')?.getAttribute('aria-busy')==='false' && document.querySelector('main')?.dataset.awsLanguage==='en'`);
   await until(`document.querySelector('button') !== null`);
   assert.equal(await evaluate(`document.querySelectorAll('[data-aws-lesson]').length`),9);
   // The sidebar bottom must fit before the page has scrolled to its sticky top.
@@ -147,7 +148,7 @@ try {
   };
   await evaluate(`document.getElementById('aws-view-exercises').click()`);
   await until(`document.querySelectorAll('[data-aws-exercise]').length===5`);
-  assert.equal(await evaluate(`document.querySelector('.aws-exercises').lang`),'ja','New users start with Japanese exercises');
+  assert.equal(await evaluate(`document.querySelector('.aws-exercises').lang`),'en','Exercises use the shared saved AWS language');
   await setExerciseLanguage('en');
   assert.equal(await evaluate(`document.querySelectorAll('.aws-exercise-list li:first-child button').length`),1,'Only one answer button per question');
   assert.equal(await evaluate(`[...document.querySelectorAll('.aws-exercises button')].some(b=>b.textContent==='Check answer')`),false);
@@ -209,7 +210,7 @@ try {
   await evaluate(`document.querySelector('.aws-exercise-list input').click()`);
   await click('Show answer');
   assert.equal(await evaluate(`document.querySelector('.aws-exercise-feedback').dataset.correct`),String(expectedIndex===0),'Incorrect answers are graded too');
-  assert.equal(await evaluate(`localStorage.getItem('aws-exercise-language')`),'en');
+  assert.equal(await evaluate(`localStorage.getItem('aws-study-language:v1')`),'en');
   await evaluate(`document.querySelector('.aws-exercises').scrollIntoView({block:'start'});document.activeElement?.blur()`);
   await evaluate(`new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))`);
   await cdp('Page.captureScreenshot',{format:'png'}).then(({data})=>fs.writeFileSync(path.resolve('.tmp-python/aws-exercises-mobile.png'),Buffer.from(data,'base64')));
@@ -221,7 +222,7 @@ try {
     await evaluate(`document.querySelector('#aws-question-select').value=${number-1};document.querySelector('#aws-question-select').dispatchEvent(new Event('change',{bubbles:true}))`);
     await until(`document.querySelector('#aws-question-heading').textContent==='Question #${number}'`);
   };
-  assert.equal(await evaluate(`document.querySelectorAll('#aws-question-select option').length`),684);
+  assert.equal(await evaluate(`document.querySelectorAll('#aws-question-select option').length`),704);
   assert.equal(await evaluate(`document.querySelector('#aws-question-select').closest('header') !== null`),true);
   assert.equal(await evaluate(`document.body.textContent.includes('Go to question')`),false);
   assert.equal(await evaluate(`document.querySelector('.aws-source-page')`),null);
@@ -243,7 +244,7 @@ try {
     else assert.notEqual(prompt, englishPrompt, `${language} translates the question`);
     assert.equal(await evaluate(`document.querySelector('.aws-answer-letter[aria-pressed=true]').textContent`),'D','Language changes preserve selected answers');
     assert.equal(await evaluate(`document.querySelector('.aws-answer-letter.correct').textContent`),'A','Language changes preserve grading');
-    assert.equal(await evaluate(`localStorage.getItem('aws-exercise-language')`),language,'Practice and exercises share the saved language');
+    assert.equal(await evaluate(`localStorage.getItem('aws-study-language:v1')`),language,'Practice and exercises share the saved language');
   }
   assert.equal(await evaluate(`document.querySelector('.aws-answer-feedback, .aws-key-source')`),null);
   assert.equal(await evaluate(`document.body.textContent.includes('Your answer:') || document.body.textContent.includes('Answer key: supplied solution notes.')`),false);
@@ -270,7 +271,7 @@ try {
     assert.deepEqual(await evaluate(`[...document.querySelectorAll('.aws-answer-letter[aria-pressed=true]')].map(b=>b.textContent)`),['A','B']);
     assert.equal(await evaluate(`document.querySelector('.aws-explanation p').lang`),language);
   }
-  await click('Results (2/684)');
+  await click('Results (2/704)');
   assert.ok(await evaluate(`document.querySelector('.aws-results').textContent.includes('Correct: 1 / 2 graded') && document.querySelector('.aws-results').textContent.includes('0 ungraded')`));
   await click('Back to questions');
   await jump(679);
@@ -304,12 +305,13 @@ try {
     await setPracticeLanguage(language);
     assert.equal(await evaluate(`document.querySelector('.aws-source-body').lang`),language,'Last question has translated text');
   }
+  await jump(704);
   await click('Finish');
-  assert.ok(await evaluate(`document.querySelector('.aws-results').textContent.includes('3 / 684 submitted')`));
+  assert.ok(await evaluate(`document.querySelector('.aws-results').textContent.includes('3 / 704 submitted')`));
   await click('Start over');
   assert.equal(await evaluate(`document.querySelector('#aws-question-heading').textContent`),'Question #1');
   assert.equal(await evaluate(`document.querySelectorAll('.aws-answer-letter[aria-pressed=true]').length`),0);
   await click('Quit practice');
   await until(`document.querySelector('.study-session-view') === null`);
-  console.log('PASS: Parts 1–4, all 30 chapters and 150 exercises, related Practice sources, Japanese default, Myanmar/English/Japanese switching, answer preservation, grading, answer keys, reset, source credits and responsive layouts. Existing 684-question Practice flow, grading, navigation, policy images, results, restart and quit also pass.');
+  console.log('PASS: Parts 1–4, all 30 chapters and 150 exercises, related Practice sources, shared language preference, Myanmar/English/Japanese switching, answer preservation, grading, answer keys, reset, source credits and responsive layouts. Existing 684-question Practice flow, grading, navigation, policy images, results, restart and quit also pass.');
 } finally {socket?.close();chrome.kill();await server.close();}

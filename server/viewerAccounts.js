@@ -29,7 +29,7 @@ export function createViewerAccountHandler({ getAuth, request = fetch, now = Dat
       if (req.method === 'DELETE') {
         if (user) await auth.deleteUser(input.uid);
         try {
-          await db('', { method: 'PATCH', body: JSON.stringify({ [`practiceUsers/${input.uid}`]: null, [`practiceSessions/${input.uid}`]: null, [`mockExamRecords/${input.uid}`]: null }) });
+          await db('', { method: 'PATCH', body: JSON.stringify({ [`practiceUsers/${input.uid}`]: null, [`practiceSessions/${input.uid}`]: null, [`practicePresence/${input.uid}`]: null, [`mockExamRecords/${input.uid}`]: null }) });
         } catch { throw new AccountError(503, 'The login was deleted, but record cleanup did not finish. Retry Delete permanently to finish removing the records.'); }
         return res.status(200).json({ message: `Viewer account ${profile.username} and its records were permanently deleted.` });
       }

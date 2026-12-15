@@ -1,4 +1,13 @@
-# Start here for cloud work
+# Historical cloud batch handoff
+
+Current project handover: [AI_HANDOVER.md](AI_HANDOVER.md), updated 2026-12-15.
+The instructions below describe the older practice-explanation baseline only.
+They do not represent all current uncommitted PC work. The owner's current
+restriction prohibits commit, push, merge and production deployment until the
+final report is explicitly approved; the historical branch-only push instruction
+below is suspended for this maintenance task. No new schedule was activated.
+
+## Original baseline instructions
 
 Repository: `AungKoKoHein/JLPT`
 

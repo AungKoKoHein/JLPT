@@ -1,0 +1,47 @@
+.aws-language-setting { display:flex; align-items:center; flex-wrap:wrap; gap:10px 20px; margin:16px 0; }
+.aws-language-setting label { display:flex; align-items:center; flex-wrap:wrap; gap:8px 14px; font-size:.9rem; }
+.aws-language-setting select { min-height:44px; max-width:100%; padding:8px 14px; border:1px solid var(--line); border-radius:8px; background:var(--surface); color:var(--ink); font:inherit; }
+.aws-language-setting select:focus-visible { outline:3px solid var(--focus); outline-offset:3px; }
+.aws-language-setting .aws-translation-note { flex-basis:100%; margin:0; max-width:900px; color:var(--muted); font-size:.8rem; line-height:1.8; }
+.aws-language-compact { margin:0; min-width:0; }
+.aws-language-setting [role=status],.aws-language-setting [role=alert] { font-size:.8rem; }
+.aws-study-dashboard [lang=en],.aws-study-dashboard [lang=ja] { overflow-wrap:anywhere; }
+@media(max-width:600px) { .aws-language-setting label { width:100%; justify-content:space-between; }.aws-language-compact label { gap:6px; font-size:.75rem; }.aws-language-compact select { padding:6px 8px; } }
+
+/* The shared dashboard grid has three fixed slots. AWS also needs a full
+   language row, so let its header controls wrap in normal document flow. */
+.study-dashboard.aws-study-dashboard .study-page-header .study-page-heading {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:14px 20px;
+}
+.aws-study-dashboard .study-header-topline > .eyebrow { order:0; flex:0 0 auto; }
+.aws-study-dashboard .study-page-heading > .level-switch { order:1; flex:0 0 auto; margin:0; }
+.aws-study-dashboard .study-page-heading .study-header-account {
+  order:2;
+  flex:1 1 360px;
+  width:auto;
+  justify-content:flex-end;
+  flex-wrap:wrap;
+}
+.aws-study-dashboard .study-page-heading > .aws-language-setting {
+  order:3;
+  flex:1 1 100%;
+  min-width:0;
+  margin:0;
+  padding-top:12px;
+  border-top:1px solid var(--line);
+  gap:6px 16px;
+}
+.aws-study-dashboard .study-page-heading .aws-translation-note { max-width:none; }
+@media(max-width:1000px) {
+  .aws-study-dashboard .study-page-heading .study-header-account {
+    flex-basis:100%;
+    justify-content:space-between;
+  }
+}
+@media(max-width:600px) {
+  .aws-study-dashboard .study-page-heading > .level-switch { flex:1 1 100%; }
+  .aws-study-dashboard .study-page-heading .study-header-account { gap:10px; }
+}

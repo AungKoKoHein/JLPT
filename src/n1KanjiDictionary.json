@@ -1,0 +1,5498 @@
+{
+  "亜": {
+    "on": "ア",
+    "kun": "つぐ",
+    "strokes": 7,
+    "meaning": "Asia; rank next; come after; -ous"
+  },
+  "哀": {
+    "on": "アイ",
+    "kun": "あわれ・あわれむ・かなしい",
+    "strokes": 9,
+    "meaning": "pathetic; grief; sorrow; pathos; pity; sympathize"
+  },
+  "挨": {
+    "on": "アイ",
+    "kun": "ひらく",
+    "strokes": 10,
+    "meaning": "approach; draw near; push open"
+  },
+  "扱": {
+    "on": "ソウ・キュウ",
+    "kun": "あつかい・あつかう・あつかる・こく",
+    "strokes": 6,
+    "meaning": "handle; entertain; thresh; strip"
+  },
+  "闇": {
+    "on": "アン・オン",
+    "kun": "やみ・くらい",
+    "strokes": 17,
+    "meaning": "get dark; gloom; disorder"
+  },
+  "偉": {
+    "on": "イ",
+    "kun": "えらい",
+    "strokes": 12,
+    "meaning": "admirable; greatness; remarkable; conceited; famous; excellent"
+  },
+  "威": {
+    "on": "イ",
+    "kun": "おどす・おどし・おどかす",
+    "strokes": 9,
+    "meaning": "intimidate; dignity; majesty; menace; threaten"
+  },
+  "尉": {
+    "on": "イ・ジョウ",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "military officer; jailer; old man; rank"
+  },
+  "慰": {
+    "on": "イ",
+    "kun": "なぐさめる・なぐさむ",
+    "strokes": 15,
+    "meaning": "consolation; amusement; seduce; cheer; make sport of; comfort; console"
+  },
+  "椅": {
+    "on": "イ",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "chair"
+  },
+  "為": {
+    "on": "イ",
+    "kun": "ため・なる・なす・する・たり・つくる・なり",
+    "strokes": 9,
+    "meaning": "do; change; make; benefit; welfare; be of use; reach to; try; practice; cost; serve as; good; advantage; as a result of"
+  },
+  "畏": {
+    "on": "イ",
+    "kun": "おそれる・かしこまる・かしこ・かしこし",
+    "strokes": 9,
+    "meaning": "fear; majestic; graciously; be apprehensive"
+  },
+  "維": {
+    "on": "イ",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "fiber; tie; rope"
+  },
+  "緯": {
+    "on": "イ",
+    "kun": "よこいと・ぬき",
+    "strokes": 16,
+    "meaning": "horizontal; woof; left & right; (parallels of) latitude; prediction"
+  },
+  "萎": {
+    "on": "イ",
+    "kun": "な・しおれる・しなびる・しぼむ・なえる",
+    "strokes": 11,
+    "meaning": "wither; droop; lame"
+  },
+  "遺": {
+    "on": "イ・ユイ",
+    "kun": "のこす",
+    "strokes": 15,
+    "meaning": "bequeath; leave behind; reserve"
+  },
+  "壱": {
+    "on": "イチ・イツ",
+    "kun": "ひとつ",
+    "strokes": 7,
+    "meaning": "one (in documents)"
+  },
+  "溢": {
+    "on": "イツ",
+    "kun": "こぼれる・あふれる・みちる",
+    "strokes": 13,
+    "meaning": "overflow; inundate; spill"
+  },
+  "逸": {
+    "on": "イツ",
+    "kun": "それる・そらす・はぐれる",
+    "strokes": 11,
+    "meaning": "deviate; idleness; leisure; miss the mark; evade; elude; parry; diverge"
+  },
+  "稲": {
+    "on": "トウ・テ",
+    "kun": "いね・いな-",
+    "strokes": 14,
+    "meaning": "rice plant"
+  },
+  "芋": {
+    "on": "ウ",
+    "kun": "いも",
+    "strokes": 6,
+    "meaning": "taro; yam; tuber"
+  },
+  "咽": {
+    "on": "イン・エン・エツ",
+    "kun": "むせぶ・むせる・のど・のむ",
+    "strokes": 9,
+    "meaning": "throat; choked; smothered; stuffy"
+  },
+  "姻": {
+    "on": "イン",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "matrimony; marry"
+  },
+  "淫": {
+    "on": "イン",
+    "kun": "ひたす・ほしいまま・みだら・みだれる・みだり",
+    "strokes": 11,
+    "meaning": "lewdness; licentiousness"
+  },
+  "陰": {
+    "on": "イン",
+    "kun": "かげ・かげる",
+    "strokes": 11,
+    "meaning": "shade; yin; negative; sex organs; secret; shadow"
+  },
+  "隠": {
+    "on": "イン・オン",
+    "kun": "かくす・かくし・かくれる・よる",
+    "strokes": 14,
+    "meaning": "conceal; hide; cover"
+  },
+  "韻": {
+    "on": "イン",
+    "kun": "",
+    "strokes": 19,
+    "meaning": "rhyme; elegance; tone"
+  },
+  "臼": {
+    "on": "キュウ・グ",
+    "kun": "うす・うすづく",
+    "strokes": 6,
+    "meaning": "mortar"
+  },
+  "渦": {
+    "on": "カ",
+    "kun": "うず",
+    "strokes": 12,
+    "meaning": "whirlpool; eddy; vortex"
+  },
+  "唄": {
+    "on": "バイ",
+    "kun": "うた・うたう",
+    "strokes": 10,
+    "meaning": "song; ballad"
+  },
+  "浦": {
+    "on": "ホ",
+    "kun": "うら",
+    "strokes": 10,
+    "meaning": "bay; creek; inlet; gulf; beach; seacoast"
+  },
+  "詠": {
+    "on": "エイ",
+    "kun": "よむ・うたう",
+    "strokes": 12,
+    "meaning": "recitation; poem; song; composing"
+  },
+  "疫": {
+    "on": "エキ・ヤク",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "epidemic"
+  },
+  "悦": {
+    "on": "エツ",
+    "kun": "よろこぶ・よろこばす",
+    "strokes": 10,
+    "meaning": "ecstasy; joy; rapture"
+  },
+  "閲": {
+    "on": "エツ",
+    "kun": "けみする",
+    "strokes": 15,
+    "meaning": "review; inspection; revision"
+  },
+  "堰": {
+    "on": "エン",
+    "kun": "せき・せく",
+    "strokes": 12,
+    "meaning": "dam; prevent; stop up"
+  },
+  "怨": {
+    "on": "エン・オン・ウン",
+    "kun": "うらむ・うらみ・うらめしい",
+    "strokes": 9,
+    "meaning": "grudge; show resentment; be jealous"
+  },
+  "沿": {
+    "on": "エン",
+    "kun": "そう・-ぞい",
+    "strokes": 8,
+    "meaning": "run alongside; follow along; run along; lie along"
+  },
+  "演": {
+    "on": "エン",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "performance; act; play; render; stage"
+  },
+  "猿": {
+    "on": "エン",
+    "kun": "さる",
+    "strokes": 13,
+    "meaning": "monkey"
+  },
+  "縁": {
+    "on": "エン・-ネン",
+    "kun": "ふち・ふちどる・ゆかり・よすが・へり・えにし",
+    "strokes": 15,
+    "meaning": "affinity; relation; connection; edge; border; verge; brink"
+  },
+  "艶": {
+    "on": "エン",
+    "kun": "つや・なまめかしい・あでやか・つやめく・なまめく",
+    "strokes": 19,
+    "meaning": "glossy; luster; glaze; polish; charm; colorful; captivating"
+  },
+  "鉛": {
+    "on": "エン",
+    "kun": "なまり",
+    "strokes": 13,
+    "meaning": "lead"
+  },
+  "凹": {
+    "on": "オウ",
+    "kun": "くぼむ・へこむ・ぼこ",
+    "strokes": 5,
+    "meaning": "concave; hollow; sunken"
+  },
+  "旺": {
+    "on": "オウ",
+    "kun": "さかん",
+    "strokes": 8,
+    "meaning": "flourishing; successful; beautiful; vigorous"
+  },
+  "翁": {
+    "on": "オウ",
+    "kun": "おきな",
+    "strokes": 10,
+    "meaning": "venerable old man"
+  },
+  "乙": {
+    "on": "オツ・イツ",
+    "kun": "おと-・きのと",
+    "strokes": 1,
+    "meaning": "the latter; duplicate; strange; witty; fishhook radical (no. 5)"
+  },
+  "俺": {
+    "on": "エン",
+    "kun": "おれ・われ",
+    "strokes": 10,
+    "meaning": "I; myself"
+  },
+  "卸": {
+    "on": "シャ",
+    "kun": "おろす・おろし・おろし",
+    "strokes": 9,
+    "meaning": "wholesale"
+  },
+  "恩": {
+    "on": "オン",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "grace; kindness; goodness; favor; mercy; blessing; benefit"
+  },
+  "穏": {
+    "on": "オン",
+    "kun": "おだやか",
+    "strokes": 16,
+    "meaning": "calm; quiet; moderation"
+  },
+  "佳": {
+    "on": "カ",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "excellent; beautiful; good; pleasing; skilled"
+  },
+  "嫁": {
+    "on": "カ",
+    "kun": "よめ・とつぐ・いく・ゆく",
+    "strokes": 13,
+    "meaning": "marry into; bride"
+  },
+  "寡": {
+    "on": "カ",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "widow; minority; few"
+  },
+  "暇": {
+    "on": "カ",
+    "kun": "ひま・いとま",
+    "strokes": 13,
+    "meaning": "spare time; rest; leisure; time; leave of absence"
+  },
+  "架": {
+    "on": "カ",
+    "kun": "かける・かかる",
+    "strokes": 9,
+    "meaning": "erect; frame; mount; support; shelf; construct"
+  },
+  "禍": {
+    "on": "カ",
+    "kun": "わざわい",
+    "strokes": 13,
+    "meaning": "calamity; misfortune; evil; curse"
+  },
+  "箇": {
+    "on": "カ・コ",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "counter for articles"
+  },
+  "苛": {
+    "on": "カ",
+    "kun": "いじめる・さいなむ・いらだつ・からい・こまかい",
+    "strokes": 8,
+    "meaning": "torment; scold; chastise"
+  },
+  "蚊": {
+    "on": "ブン",
+    "kun": "か",
+    "strokes": 10,
+    "meaning": "mosquito"
+  },
+  "牙": {
+    "on": "ガ・ゲ",
+    "kun": "きば・は",
+    "strokes": 5,
+    "meaning": "tusk; fang; tusk radical (no. 92)"
+  },
+  "芽": {
+    "on": "ガ",
+    "kun": "め",
+    "strokes": 8,
+    "meaning": "bud; sprout; spear; germ"
+  },
+  "賀": {
+    "on": "ガ",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "congratulations; joy"
+  },
+  "雅": {
+    "on": "ガ",
+    "kun": "みやび",
+    "strokes": 13,
+    "meaning": "gracious; elegant; graceful; refined"
+  },
+  "塊": {
+    "on": "カイ・ケ",
+    "kun": "かたまり・つちくれ",
+    "strokes": 13,
+    "meaning": "clod; lump; chunk; clot; mass"
+  },
+  "怪": {
+    "on": "カイ・ケ",
+    "kun": "あやしい・あやしむ",
+    "strokes": 8,
+    "meaning": "suspicious; mystery; apparition"
+  },
+  "悔": {
+    "on": "カイ",
+    "kun": "くいる・くやむ・くやしい",
+    "strokes": 9,
+    "meaning": "repent; regret"
+  },
+  "懐": {
+    "on": "カイ・エ",
+    "kun": "ふところ・なつかしい・なつかしむ・なつく・なつける・なずける・いだく・おもう",
+    "strokes": 16,
+    "meaning": "feelings; heart; yearn; miss someone; become attached to; bosom; breast; pocket"
+  },
+  "戒": {
+    "on": "カイ",
+    "kun": "いましめる",
+    "strokes": 7,
+    "meaning": "commandment"
+  },
+  "拐": {
+    "on": "カイ",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "kidnap; falsify"
+  },
+  "劾": {
+    "on": "ガイ",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "censure; criminal investigation"
+  },
+  "崖": {
+    "on": "ガイ・ゲ・ギ",
+    "kun": "がけ・きし・はて",
+    "strokes": 11,
+    "meaning": "cliff; bluff; precipice"
+  },
+  "慨": {
+    "on": "ガイ",
+    "kun": "なげく",
+    "strokes": 13,
+    "meaning": "rue; be sad; sigh; lament"
+  },
+  "概": {
+    "on": "ガイ",
+    "kun": "おおむね",
+    "strokes": 14,
+    "meaning": "outline; condition; approximation; generally"
+  },
+  "涯": {
+    "on": "ガイ",
+    "kun": "はて",
+    "strokes": 11,
+    "meaning": "horizon; shore; limit; bound"
+  },
+  "蓋": {
+    "on": "ガイ・カイ・コウ",
+    "kun": "ふた・けだし・おおう・かさ・かこう",
+    "strokes": 13,
+    "meaning": "cover; lid; flap"
+  },
+  "該": {
+    "on": "ガイ",
+    "kun": "",
+    "strokes": 13,
+    "meaning": "above-stated; the said; that specific"
+  },
+  "骸": {
+    "on": "ガイ・カイ",
+    "kun": "むくろ",
+    "strokes": 16,
+    "meaning": "bone; body; corpse"
+  },
+  "垣": {
+    "on": "エン",
+    "kun": "かき",
+    "strokes": 9,
+    "meaning": "hedge; fence; wall"
+  },
+  "柿": {
+    "on": "シ",
+    "kun": "かき",
+    "strokes": 9,
+    "meaning": "persimmon"
+  },
+  "嚇": {
+    "on": "カク",
+    "kun": "おどす",
+    "strokes": 17,
+    "meaning": "menacing; dignity; majesty; threaten"
+  },
+  "獲": {
+    "on": "カク",
+    "kun": "える",
+    "strokes": 16,
+    "meaning": "seize; get; find; earn; acquire; can; may; able to"
+  },
+  "穫": {
+    "on": "カク",
+    "kun": "",
+    "strokes": 18,
+    "meaning": "harvest; reap"
+  },
+  "較": {
+    "on": "カク・コウ",
+    "kun": "くらべる",
+    "strokes": 13,
+    "meaning": "contrast; compare"
+  },
+  "郭": {
+    "on": "カク",
+    "kun": "くるわ",
+    "strokes": 11,
+    "meaning": "enclosure; quarters; fortification; red-light district"
+  },
+  "閣": {
+    "on": "カク",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "tower; tall building; palace"
+  },
+  "隔": {
+    "on": "カク",
+    "kun": "へだてる・へだたる",
+    "strokes": 13,
+    "meaning": "isolate; alternate; distance; separate; gulf"
+  },
+  "岳": {
+    "on": "ガク",
+    "kun": "たけ",
+    "strokes": 8,
+    "meaning": "point; peak; mountain"
+  },
+  "顎": {
+    "on": "ガク",
+    "kun": "あご・あぎと",
+    "strokes": 18,
+    "meaning": "jaw; chin; gill"
+  },
+  "潟": {
+    "on": "セキ",
+    "kun": "かた・-がた",
+    "strokes": 15,
+    "meaning": "lagoon"
+  },
+  "喝": {
+    "on": "カツ",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "hoarse; scold"
+  },
+  "括": {
+    "on": "カツ",
+    "kun": "くくる",
+    "strokes": 9,
+    "meaning": "fasten; tie up; arrest; constrict"
+  },
+  "渇": {
+    "on": "カツ",
+    "kun": "かわく",
+    "strokes": 11,
+    "meaning": "thirst; dry up; parch"
+  },
+  "滑": {
+    "on": "カツ・コツ",
+    "kun": "すべる・なめらか",
+    "strokes": 13,
+    "meaning": "slippery; slide; slip; fail exam"
+  },
+  "葛": {
+    "on": "カツ・カチ",
+    "kun": "つづら・くず",
+    "strokes": 11,
+    "meaning": "arrowroot; kudzu"
+  },
+  "褐": {
+    "on": "カツ",
+    "kun": "",
+    "strokes": 13,
+    "meaning": "brown; woollen kimono"
+  },
+  "且": {
+    "on": "ショ・ソ・ショウ",
+    "kun": "かつ",
+    "strokes": 5,
+    "meaning": "moreover; also; furthermore"
+  },
+  "釜": {
+    "on": "フ",
+    "kun": "かま",
+    "strokes": 10,
+    "meaning": "kettle; cauldron; iron pot"
+  },
+  "鎌": {
+    "on": "レン・ケン",
+    "kun": "かま",
+    "strokes": 18,
+    "meaning": "sickle; scythe; trick"
+  },
+  "鴨": {
+    "on": "オウ",
+    "kun": "かも・あひる",
+    "strokes": 16,
+    "meaning": "wild duck; easy mark"
+  },
+  "刈": {
+    "on": "ガイ・カイ",
+    "kun": "かる",
+    "strokes": 4,
+    "meaning": "reap; cut; clip; trim; prune"
+  },
+  "瓦": {
+    "on": "ガ",
+    "kun": "かわら・ぐらむ",
+    "strokes": 5,
+    "meaning": "tile; gram"
+  },
+  "冠": {
+    "on": "カン",
+    "kun": "かんむり",
+    "strokes": 9,
+    "meaning": "crown; best; peerless"
+  },
+  "勘": {
+    "on": "カン",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "intuition; perception; check; compare; sixth sense"
+  },
+  "喚": {
+    "on": "カン",
+    "kun": "わめく",
+    "strokes": 12,
+    "meaning": "yell; cry; call; scream; summon"
+  },
+  "堪": {
+    "on": "カン・タン",
+    "kun": "たえる・たまる・こらえる・こたえる",
+    "strokes": 12,
+    "meaning": "withstand; endure; support; resist"
+  },
+  "寛": {
+    "on": "カン",
+    "kun": "くつろぐ・ひろい・ゆるやか",
+    "strokes": 13,
+    "meaning": "tolerant; leniency; generosity; relax; feel at home; be at ease; broadminded"
+  },
+  "幹": {
+    "on": "カン",
+    "kun": "みき",
+    "strokes": 13,
+    "meaning": "tree trunk; main part; talent; capability"
+  },
+  "慣": {
+    "on": "カン",
+    "kun": "なれる・ならす",
+    "strokes": 14,
+    "meaning": "accustomed; get used to; become experienced"
+  },
+  "憾": {
+    "on": "カン",
+    "kun": "うらむ",
+    "strokes": 16,
+    "meaning": "remorse; regret; be sorry"
+  },
+  "敢": {
+    "on": "カン",
+    "kun": "あえて・あえない・あえず",
+    "strokes": 12,
+    "meaning": "daring; brave; bold; sad; tragic; pitiful"
+  },
+  "棺": {
+    "on": "カン",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "coffin; casket"
+  },
+  "款": {
+    "on": "カン",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "goodwill; article; section; friendship; collusion"
+  },
+  "監": {
+    "on": "カン",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "oversee; official; govt office; rule; administer"
+  },
+  "緩": {
+    "on": "カン",
+    "kun": "ゆるい・ゆるやか・ゆるむ・ゆるめる",
+    "strokes": 15,
+    "meaning": "slacken; loosen; relax; lessen; be moderate; ease"
+  },
+  "肝": {
+    "on": "カン",
+    "kun": "きも",
+    "strokes": 7,
+    "meaning": "liver; pluck; nerve; chutzpah"
+  },
+  "艦": {
+    "on": "カン",
+    "kun": "",
+    "strokes": 21,
+    "meaning": "warship"
+  },
+  "貫": {
+    "on": "カン",
+    "kun": "つらぬく・ぬく・ぬき",
+    "strokes": 11,
+    "meaning": "pierce; 8 1/3lbs; penetrate; brace"
+  },
+  "還": {
+    "on": "カン",
+    "kun": "かえる",
+    "strokes": 16,
+    "meaning": "send back; return"
+  },
+  "鑑": {
+    "on": "カン",
+    "kun": "かんがみる・かがみ",
+    "strokes": 23,
+    "meaning": "specimen; take warning from; learn from"
+  },
+  "閑": {
+    "on": "カン",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "leisure"
+  },
+  "陥": {
+    "on": "カン",
+    "kun": "おちいる・おとしいれる",
+    "strokes": 10,
+    "meaning": "collapse; fall into; cave in; fall (castle); slide into"
+  },
+  "韓": {
+    "on": "カン",
+    "kun": "から・いげた",
+    "strokes": 18,
+    "meaning": "Korea"
+  },
+  "玩": {
+    "on": "ガン",
+    "kun": "もちあそぶ・もてあそぶ",
+    "strokes": 8,
+    "meaning": "play; take pleasure in; trifle with; make sport of"
+  },
+  "癌": {
+    "on": "ガン",
+    "kun": "",
+    "strokes": 17,
+    "meaning": "cancer; cancerous evil"
+  },
+  "頑": {
+    "on": "ガン",
+    "kun": "かたくな",
+    "strokes": 13,
+    "meaning": "stubborn; foolish; firmly"
+  },
+  "伎": {
+    "on": "ギ・キ",
+    "kun": "わざ・わざおぎ",
+    "strokes": 6,
+    "meaning": "deed; skill"
+  },
+  "奇": {
+    "on": "キ",
+    "kun": "くしき・あやしい・くし・めずらしい",
+    "strokes": 8,
+    "meaning": "strange; strangeness; curiosity"
+  },
+  "幾": {
+    "on": "キ",
+    "kun": "いく-・いくつ・いくら",
+    "strokes": 12,
+    "meaning": "how many; how much; how far; how long; some; several"
+  },
+  "忌": {
+    "on": "キ",
+    "kun": "いむ・いみ・いまわしい",
+    "strokes": 7,
+    "meaning": "mourning; abhor; detestable; death anniversary"
+  },
+  "揮": {
+    "on": "キ",
+    "kun": "ふるう",
+    "strokes": 12,
+    "meaning": "brandish; wave; wag; swing; shake"
+  },
+  "旗": {
+    "on": "キ",
+    "kun": "はた",
+    "strokes": 14,
+    "meaning": "flag; banner; standard"
+  },
+  "既": {
+    "on": "キ",
+    "kun": "すでに",
+    "strokes": 10,
+    "meaning": "previously; already; long ago"
+  },
+  "棋": {
+    "on": "キ",
+    "kun": "ご",
+    "strokes": 12,
+    "meaning": "chess piece; Japanese chess; shogi"
+  },
+  "棄": {
+    "on": "キ",
+    "kun": "すてる",
+    "strokes": 13,
+    "meaning": "abandon; throw away; discard; resign; reject; sacrifice"
+  },
+  "汽": {
+    "on": "キ",
+    "kun": "",
+    "strokes": 7,
+    "meaning": "vapor; steam"
+  },
+  "紀": {
+    "on": "キ",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "chronicle; account; narrative; history; annals; geologic period"
+  },
+  "貴": {
+    "on": "キ",
+    "kun": "たっとい・とうとい・たっとぶ・とうとぶ",
+    "strokes": 12,
+    "meaning": "precious; value; prize; esteem; honor"
+  },
+  "軌": {
+    "on": "キ",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "rut; wheel; track; model; way of doing"
+  },
+  "輝": {
+    "on": "キ",
+    "kun": "かがやく",
+    "strokes": 15,
+    "meaning": "radiance; shine; sparkle; gleam; twinkle"
+  },
+  "騎": {
+    "on": "キ",
+    "kun": "",
+    "strokes": 18,
+    "meaning": "equestrian; riding on horses; counter for equestrians"
+  },
+  "鬼": {
+    "on": "キ",
+    "kun": "おに・おに-",
+    "strokes": 10,
+    "meaning": "ghost; devil"
+  },
+  "亀": {
+    "on": "キ・キュウ・キン",
+    "kun": "かめ",
+    "strokes": 11,
+    "meaning": "tortoise; turtle"
+  },
+  "偽": {
+    "on": "ギ・カ",
+    "kun": "いつわる・にせ・いつわり",
+    "strokes": 11,
+    "meaning": "falsehood; lie; deceive; pretend; counterfeit; forgery"
+  },
+  "儀": {
+    "on": "ギ",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "ceremony; rule; affair; case; a matter"
+  },
+  "宜": {
+    "on": "ギ",
+    "kun": "よろしい・よろしく",
+    "strokes": 8,
+    "meaning": "best regards; good"
+  },
+  "戯": {
+    "on": "ギ・ゲ",
+    "kun": "たわむれる・ざれる・じゃれる",
+    "strokes": 15,
+    "meaning": "frolic; play; sport"
+  },
+  "擬": {
+    "on": "ギ",
+    "kun": "まがい・もどき",
+    "strokes": 17,
+    "meaning": "mimic; aim (a gun) at; nominate; imitate"
+  },
+  "欺": {
+    "on": "ギ",
+    "kun": "あざむく",
+    "strokes": 12,
+    "meaning": "deceit; cheat; delude"
+  },
+  "犠": {
+    "on": "ギ・キ",
+    "kun": "いけにえ",
+    "strokes": 17,
+    "meaning": "sacrifice"
+  },
+  "吉": {
+    "on": "キチ・キツ",
+    "kun": "よし",
+    "strokes": 6,
+    "meaning": "good luck; joy; congratulations"
+  },
+  "却": {
+    "on": "キャク",
+    "kun": "かえって・しりぞく・しりぞける",
+    "strokes": 7,
+    "meaning": "instead; on the contrary; rather; step back; withdraw; retreat"
+  },
+  "脚": {
+    "on": "キャク・キャ・カク",
+    "kun": "あし",
+    "strokes": 11,
+    "meaning": "skids; leg; undercarriage; lower part; base"
+  },
+  "虐": {
+    "on": "ギャク",
+    "kun": "しいたげる",
+    "strokes": 9,
+    "meaning": "tyrannize; oppress"
+  },
+  "及": {
+    "on": "キュウ",
+    "kun": "およぶ・および・および・およぼす",
+    "strokes": 3,
+    "meaning": "reach out; exert; exercise; cause"
+  },
+  "宮": {
+    "on": "キュウ・グウ・ク・クウ",
+    "kun": "みや",
+    "strokes": 10,
+    "meaning": "Shinto shrine; constellations; palace; princess"
+  },
+  "弓": {
+    "on": "キュウ",
+    "kun": "ゆみ",
+    "strokes": 3,
+    "meaning": "bow; bow (archery, violin)"
+  },
+  "朽": {
+    "on": "キュウ",
+    "kun": "くちる",
+    "strokes": 6,
+    "meaning": "decay; rot; remain in seclusion"
+  },
+  "窮": {
+    "on": "キュウ・キョウ",
+    "kun": "きわめる・きわまる・きわまり・きわみ",
+    "strokes": 15,
+    "meaning": "hard up; destitute; suffer; perplexed; cornered"
+  },
+  "糾": {
+    "on": "キュウ",
+    "kun": "ただす",
+    "strokes": 9,
+    "meaning": "twist; ask; investigate; verify"
+  },
+  "拠": {
+    "on": "キョ・コ",
+    "kun": "よる",
+    "strokes": 8,
+    "meaning": "foothold; based on; follow; therefore"
+  },
+  "虚": {
+    "on": "キョ・コ",
+    "kun": "むなしい・うつろ",
+    "strokes": 11,
+    "meaning": "void; emptiness; unpreparedness; crack; fissure; untruth"
+  },
+  "享": {
+    "on": "キョウ・コウ",
+    "kun": "うける",
+    "strokes": 8,
+    "meaning": "enjoy; receive; undergo; answer (phone); take; get; catch"
+  },
+  "凶": {
+    "on": "キョウ",
+    "kun": "",
+    "strokes": 4,
+    "meaning": "villain; evil; bad luck; disaster"
+  },
+  "峡": {
+    "on": "キョウ・コウ",
+    "kun": "はざま",
+    "strokes": 9,
+    "meaning": "gorge; ravine"
+  },
+  "恭": {
+    "on": "キョウ",
+    "kun": "うやうやしい",
+    "strokes": 10,
+    "meaning": "respect; reverent"
+  },
+  "狂": {
+    "on": "キョウ",
+    "kun": "くるう・くるおしい・くるおしい",
+    "strokes": 7,
+    "meaning": "lunatic; insane; crazy; confuse"
+  },
+  "矯": {
+    "on": "キョウ",
+    "kun": "ためる",
+    "strokes": 17,
+    "meaning": "rectify; straighten; correct; reform; cure; control; pretend; falsify"
+  },
+  "脅": {
+    "on": "キョウ",
+    "kun": "おびやかす・おどす・おどかす",
+    "strokes": 10,
+    "meaning": "threaten; coerce"
+  },
+  "興": {
+    "on": "コウ・キョウ",
+    "kun": "おこる・おこす",
+    "strokes": 16,
+    "meaning": "entertain; revive; retrieve; interest; pleasure"
+  },
+  "郷": {
+    "on": "キョウ・ゴウ",
+    "kun": "さと",
+    "strokes": 11,
+    "meaning": "home town; village; native place; district"
+  },
+  "驚": {
+    "on": "キョウ",
+    "kun": "おどろく・おどろかす",
+    "strokes": 22,
+    "meaning": "wonder; be surprised; frightened; amazed"
+  },
+  "仰": {
+    "on": "ギョウ・コウ",
+    "kun": "あおぐ・おおせ・おっしゃる・おっしゃる",
+    "strokes": 6,
+    "meaning": "face-up; look up; depend; seek; respect; revere; drink; take"
+  },
+  "暁": {
+    "on": "ギョウ・キョウ",
+    "kun": "あかつき・さとる",
+    "strokes": 12,
+    "meaning": "daybreak; dawn; in the event"
+  },
+  "桐": {
+    "on": "トウ・ドウ",
+    "kun": "きり",
+    "strokes": 10,
+    "meaning": "paulownia"
+  },
+  "僅": {
+    "on": "キン・ゴン",
+    "kun": "わずか",
+    "strokes": 12,
+    "meaning": "a wee bit"
+  },
+  "巾": {
+    "on": "キン・フク",
+    "kun": "おおい・ちきり・きれ",
+    "strokes": 3,
+    "meaning": "towel; hanging scroll; width; cloth radical (no. 50)"
+  },
+  "錦": {
+    "on": "キン",
+    "kun": "にしき",
+    "strokes": 16,
+    "meaning": "brocade; fine dress; honors"
+  },
+  "斤": {
+    "on": "キン",
+    "kun": "",
+    "strokes": 4,
+    "meaning": "axe; 1.32 lb; catty; counter for loaves of bread; axe radical (no. 69)"
+  },
+  "琴": {
+    "on": "キン・ゴン",
+    "kun": "こと",
+    "strokes": 12,
+    "meaning": "harp; koto"
+  },
+  "襟": {
+    "on": "キン",
+    "kun": "えり",
+    "strokes": 18,
+    "meaning": "collar; neck; lapel; one's inner feelings"
+  },
+  "謹": {
+    "on": "キン",
+    "kun": "つつしむ",
+    "strokes": 17,
+    "meaning": "discreet; reverently; humbly"
+  },
+  "吟": {
+    "on": "ギン",
+    "kun": "",
+    "strokes": 7,
+    "meaning": "versify; singing; recital"
+  },
+  "倶": {
+    "on": "グ・ク",
+    "kun": "ともに",
+    "strokes": 10,
+    "meaning": "both; together; alike"
+  },
+  "駆": {
+    "on": "ク",
+    "kun": "かける・かる",
+    "strokes": 14,
+    "meaning": "drive; run; gallop; advance; inspire; impel"
+  },
+  "駒": {
+    "on": "ク",
+    "kun": "こま",
+    "strokes": 15,
+    "meaning": "pony; horse; colt"
+  },
+  "愚": {
+    "on": "グ",
+    "kun": "おろか",
+    "strokes": 13,
+    "meaning": "foolish; folly; absurdity; stupid"
+  },
+  "虞": {
+    "on": "グ",
+    "kun": "おそれ・おもんぱかる・はかる・うれえる・あざむく・あやまる・のぞむ・たのしむ",
+    "strokes": 13,
+    "meaning": "fear; uneasiness; anxiety; concern; expectation; consideration"
+  },
+  "遇": {
+    "on": "グウ",
+    "kun": "あう",
+    "strokes": 12,
+    "meaning": "meet; encounter; interview; treat; entertain; receive; deal with"
+  },
+  "串": {
+    "on": "カン・ケン・セン",
+    "kun": "くし・つらぬく",
+    "strokes": 7,
+    "meaning": "spit; skewer"
+  },
+  "窟": {
+    "on": "クツ・コツ",
+    "kun": "いわや・いはや・あな",
+    "strokes": 13,
+    "meaning": "cavern"
+  },
+  "靴": {
+    "on": "カ",
+    "kun": "くつ",
+    "strokes": 13,
+    "meaning": "shoes"
+  },
+  "熊": {
+    "on": "ユウ",
+    "kun": "くま",
+    "strokes": 14,
+    "meaning": "bear"
+  },
+  "栗": {
+    "on": "リツ・リ",
+    "kun": "くり・おののく",
+    "strokes": 10,
+    "meaning": "chestnut"
+  },
+  "繰": {
+    "on": "ソウ",
+    "kun": "くる",
+    "strokes": 19,
+    "meaning": "winding; reel; spin; turn (pages); look up; refer to"
+  },
+  "桑": {
+    "on": "ソウ",
+    "kun": "くわ",
+    "strokes": 10,
+    "meaning": "mulberry"
+  },
+  "勲": {
+    "on": "クン",
+    "kun": "いさお",
+    "strokes": 15,
+    "meaning": "meritorious deed; merit"
+  },
+  "薫": {
+    "on": "クン",
+    "kun": "かおる",
+    "strokes": 16,
+    "meaning": "send forth fragrance; fragrant; be scented; smoke (tobacco)"
+  },
+  "郡": {
+    "on": "グン",
+    "kun": "こおり",
+    "strokes": 10,
+    "meaning": "county; district"
+  },
+  "啓": {
+    "on": "ケイ",
+    "kun": "ひらく・さとす",
+    "strokes": 11,
+    "meaning": "disclose; open; say"
+  },
+  "径": {
+    "on": "ケイ",
+    "kun": "みち・こみち・さしわたし・ただちに",
+    "strokes": 8,
+    "meaning": "diameter; path; method"
+  },
+  "慶": {
+    "on": "ケイ",
+    "kun": "よろこび",
+    "strokes": 15,
+    "meaning": "jubilation; congratulate; rejoice; be happy"
+  },
+  "憩": {
+    "on": "ケイ",
+    "kun": "いこい・いこう",
+    "strokes": 16,
+    "meaning": "recess; rest; relax; repose"
+  },
+  "掲": {
+    "on": "ケイ",
+    "kun": "かかげる",
+    "strokes": 11,
+    "meaning": "put up (a notice); put up; hoist; display; hang out; publish; describe"
+  },
+  "渓": {
+    "on": "ケイ",
+    "kun": "たに・たにがわ",
+    "strokes": 11,
+    "meaning": "mountain stream; valley"
+  },
+  "稽": {
+    "on": "ケイ",
+    "kun": "かんがえる・とどめる",
+    "strokes": 15,
+    "meaning": "think; consider"
+  },
+  "系": {
+    "on": "ケイ",
+    "kun": "",
+    "strokes": 7,
+    "meaning": "lineage; system"
+  },
+  "継": {
+    "on": "ケイ",
+    "kun": "つぐ・まま-",
+    "strokes": 13,
+    "meaning": "inherit; succeed; continue; patch; graft (tree)"
+  },
+  "茎": {
+    "on": "ケイ・キョウ",
+    "kun": "くき",
+    "strokes": 8,
+    "meaning": "stalk; stem"
+  },
+  "蛍": {
+    "on": "ケイ",
+    "kun": "ほたる",
+    "strokes": 11,
+    "meaning": "lightning-bug; firefly"
+  },
+  "計": {
+    "on": "ケイ",
+    "kun": "はかる・はからう",
+    "strokes": 9,
+    "meaning": "plot; plan; scheme; measure"
+  },
+  "詣": {
+    "on": "ケイ・ゲイ",
+    "kun": "けいする・まいる・いたる・もうでる",
+    "strokes": 13,
+    "meaning": "visit a temple; arrive; attain"
+  },
+  "鶏": {
+    "on": "ケイ",
+    "kun": "にわとり・とり",
+    "strokes": 19,
+    "meaning": "chicken"
+  },
+  "鯨": {
+    "on": "ゲイ",
+    "kun": "くじら",
+    "strokes": 19,
+    "meaning": "whale"
+  },
+  "桁": {
+    "on": "コウ",
+    "kun": "けた",
+    "strokes": 10,
+    "meaning": "beam; girder; spar; unit or column (accounting)"
+  },
+  "傑": {
+    "on": "ケツ",
+    "kun": "すぐれる",
+    "strokes": 13,
+    "meaning": "greatness; excellence"
+  },
+  "剣": {
+    "on": "ケン",
+    "kun": "つるぎ",
+    "strokes": 10,
+    "meaning": "sabre; sword; blade; clock hand"
+  },
+  "圏": {
+    "on": "ケン",
+    "kun": "かこい",
+    "strokes": 12,
+    "meaning": "sphere; circle; radius; range"
+  },
+  "堅": {
+    "on": "ケン",
+    "kun": "かたい・-がたい",
+    "strokes": 12,
+    "meaning": "strict; hard; solid; tough; tight; reliable"
+  },
+  "憲": {
+    "on": "ケン",
+    "kun": "",
+    "strokes": 16,
+    "meaning": "constitution; law"
+  },
+  "懸": {
+    "on": "ケン・ケ",
+    "kun": "かける・かかる",
+    "strokes": 20,
+    "meaning": "state of suspension; hang; depend; consult; distant; far apart"
+  },
+  "拳": {
+    "on": "ケン・ゲン",
+    "kun": "こぶし",
+    "strokes": 10,
+    "meaning": "fist"
+  },
+  "献": {
+    "on": "ケン・コン",
+    "kun": "たてまつる",
+    "strokes": 13,
+    "meaning": "offering; counter for drinks; present; offer"
+  },
+  "絹": {
+    "on": "ケン",
+    "kun": "きぬ",
+    "strokes": 13,
+    "meaning": "silk"
+  },
+  "謙": {
+    "on": "ケン",
+    "kun": "へりくだる",
+    "strokes": 17,
+    "meaning": "self-effacing; humble oneself; condescend; be modest"
+  },
+  "遣": {
+    "on": "ケン",
+    "kun": "つかう・-つかい・-づかい・つかわす・やる",
+    "strokes": 13,
+    "meaning": "dispatch; despatch; send; give; donate; do; undertake"
+  },
+  "鍵": {
+    "on": "ケン",
+    "kun": "かぎ",
+    "strokes": 17,
+    "meaning": "key"
+  },
+  "幻": {
+    "on": "ゲン",
+    "kun": "まぼろし",
+    "strokes": 4,
+    "meaning": "phantasm; vision; dream; illusion; apparition"
+  },
+  "弦": {
+    "on": "ゲン",
+    "kun": "つる",
+    "strokes": 8,
+    "meaning": "bowstring; chord; hypotenuse"
+  },
+  "舷": {
+    "on": "ゲン",
+    "kun": "ふなばた・ふなべり",
+    "strokes": 11,
+    "meaning": "gunwale"
+  },
+  "孤": {
+    "on": "コ",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "orphan; alone"
+  },
+  "己": {
+    "on": "コ・キ",
+    "kun": "おのれ・つちのと・な",
+    "strokes": 3,
+    "meaning": "self"
+  },
+  "弧": {
+    "on": "コ",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "arc; arch; bow"
+  },
+  "故": {
+    "on": "コ",
+    "kun": "ゆえ・ふるい・もと",
+    "strokes": 9,
+    "meaning": "happenstance; especially; intentionally; reason; cause; circumstances; the late; therefore; consequently"
+  },
+  "股": {
+    "on": "コ",
+    "kun": "また・もも",
+    "strokes": 8,
+    "meaning": "thigh; crotch"
+  },
+  "虎": {
+    "on": "コ",
+    "kun": "とら",
+    "strokes": 8,
+    "meaning": "tiger; drunkard"
+  },
+  "誇": {
+    "on": "コ",
+    "kun": "ほこる",
+    "strokes": 13,
+    "meaning": "boast; be proud; pride; triumphantly"
+  },
+  "跨": {
+    "on": "コ・カ",
+    "kun": "またがる・またがる・またぐ",
+    "strokes": 13,
+    "meaning": "be; sit or stand astride; extend over; straddle"
+  },
+  "顧": {
+    "on": "コ",
+    "kun": "かえりみる",
+    "strokes": 21,
+    "meaning": "look back; review; examine oneself; turn around"
+  },
+  "鼓": {
+    "on": "コ",
+    "kun": "つづみ",
+    "strokes": 13,
+    "meaning": "drum; beat; rouse; muster"
+  },
+  "呉": {
+    "on": "ゴ",
+    "kun": "くれる・くれ",
+    "strokes": 7,
+    "meaning": "give; do something for; kingdom of Wu"
+  },
+  "娯": {
+    "on": "ゴ",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "recreation; pleasure"
+  },
+  "悟": {
+    "on": "ゴ",
+    "kun": "さとる",
+    "strokes": 10,
+    "meaning": "enlightenment; perceive; discern; realize; understand"
+  },
+  "碁": {
+    "on": "ゴ",
+    "kun": "",
+    "strokes": 13,
+    "meaning": "Go"
+  },
+  "乞": {
+    "on": "コツ・キツ・キ・キケ・コチ",
+    "kun": "こう",
+    "strokes": 3,
+    "meaning": "beg; invite; ask"
+  },
+  "侯": {
+    "on": "コウ",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "marquis; lord; daimyo"
+  },
+  "功": {
+    "on": "コウ・ク",
+    "kun": "いさお",
+    "strokes": 5,
+    "meaning": "achievement; merits; success; honor; credit"
+  },
+  "勾": {
+    "on": "コウ・ク",
+    "kun": "かぎ・まがる",
+    "strokes": 4,
+    "meaning": "be bent; slope; capture"
+  },
+  "后": {
+    "on": "コウ・ゴ",
+    "kun": "きさき",
+    "strokes": 6,
+    "meaning": "empress; queen; after; behind; back; later"
+  },
+  "喉": {
+    "on": "コウ",
+    "kun": "のど",
+    "strokes": 12,
+    "meaning": "throat; voice"
+  },
+  "坑": {
+    "on": "コウ",
+    "kun": "",
+    "strokes": 7,
+    "meaning": "pit; hole"
+  },
+  "孔": {
+    "on": "コウ・ク",
+    "kun": "あな",
+    "strokes": 4,
+    "meaning": "cavity; hole; slit; very; great; exceedingly"
+  },
+  "孝": {
+    "on": "コウ・キョウ",
+    "kun": "",
+    "strokes": 7,
+    "meaning": "filial piety; child's respect"
+  },
+  "巧": {
+    "on": "コウ",
+    "kun": "たくみ・たくむ・うまい",
+    "strokes": 5,
+    "meaning": "adroit; skilled; ingenuity"
+  },
+  "恒": {
+    "on": "コウ",
+    "kun": "つね・つねに",
+    "strokes": 9,
+    "meaning": "constancy; always"
+  },
+  "慌": {
+    "on": "コウ",
+    "kun": "あわてる・あわただしい",
+    "strokes": 12,
+    "meaning": "disconcerted; be confused; lose one's head"
+  },
+  "抗": {
+    "on": "コウ",
+    "kun": "あらがう",
+    "strokes": 7,
+    "meaning": "confront; resist; defy; oppose"
+  },
+  "拘": {
+    "on": "コウ",
+    "kun": "かかわる",
+    "strokes": 8,
+    "meaning": "arrest; seize; concerned; adhere to; despite"
+  },
+  "控": {
+    "on": "コウ",
+    "kun": "ひかえる・ひかえ",
+    "strokes": 11,
+    "meaning": "withdraw; draw in; hold back; refrain from; be moderate"
+  },
+  "溝": {
+    "on": "コウ",
+    "kun": "みぞ",
+    "strokes": 13,
+    "meaning": "gutter; ditch; sewer; drain; 10**32"
+  },
+  "甲": {
+    "on": "コウ・カン",
+    "kun": "きのえ",
+    "strokes": 5,
+    "meaning": "armor; high (voice); A grade; first class; former; instep; carapace"
+  },
+  "皇": {
+    "on": "コウ・オウ",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "emperor"
+  },
+  "硬": {
+    "on": "コウ",
+    "kun": "かたい",
+    "strokes": 12,
+    "meaning": "stiff; hard"
+  },
+  "稿": {
+    "on": "コウ",
+    "kun": "わら・したがき",
+    "strokes": 15,
+    "meaning": "draft; copy; manuscript; straw"
+  },
+  "絞": {
+    "on": "コウ",
+    "kun": "しぼる・しめる・しまる",
+    "strokes": 12,
+    "meaning": "strangle; constrict; wring"
+  },
+  "綱": {
+    "on": "コウ",
+    "kun": "つな",
+    "strokes": 14,
+    "meaning": "hawser; class (genus); rope; cord; cable"
+  },
+  "耕": {
+    "on": "コウ",
+    "kun": "たがやす",
+    "strokes": 10,
+    "meaning": "till; plow; cultivate"
+  },
+  "衡": {
+    "on": "コウ",
+    "kun": "",
+    "strokes": 16,
+    "meaning": "equilibrium; measuring rod; scale"
+  },
+  "郊": {
+    "on": "コウ",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "outskirts; suburbs; rural area"
+  },
+  "酵": {
+    "on": "コウ",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "fermentation"
+  },
+  "項": {
+    "on": "コウ",
+    "kun": "うなじ",
+    "strokes": 12,
+    "meaning": "paragraph; nape of neck; clause; item; term (expression)"
+  },
+  "剛": {
+    "on": "ゴウ",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "sturdy; strength"
+  },
+  "拷": {
+    "on": "ゴウ",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "torture; beat"
+  },
+  "豪": {
+    "on": "ゴウ",
+    "kun": "えらい",
+    "strokes": 14,
+    "meaning": "overpowering; great; powerful; excelling; Australia"
+  },
+  "克": {
+    "on": "コク",
+    "kun": "かつ",
+    "strokes": 7,
+    "meaning": "overcome; kindly; skillfully"
+  },
+  "穀": {
+    "on": "コク",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "cereals; grain"
+  },
+  "酷": {
+    "on": "コク",
+    "kun": "ひどい",
+    "strokes": 14,
+    "meaning": "cruel; severe; atrocious; unjust"
+  },
+  "頃": {
+    "on": "ケイ・キョウ",
+    "kun": "ころ・ごろ・しばらく",
+    "strokes": 11,
+    "meaning": "time; about; toward"
+  },
+  "墾": {
+    "on": "コン",
+    "kun": "はる・ひらく",
+    "strokes": 16,
+    "meaning": "ground-breaking; open up farmland"
+  },
+  "恨": {
+    "on": "コン",
+    "kun": "うらむ・うらめしい",
+    "strokes": 9,
+    "meaning": "regret; bear a grudge; resentment; malice; hatred"
+  },
+  "懇": {
+    "on": "コン",
+    "kun": "ねんごろ",
+    "strokes": 17,
+    "meaning": "sociable; kind; courteous; hospitable; cordial"
+  },
+  "昆": {
+    "on": "コン",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "descendants; elder brother; insect"
+  },
+  "痕": {
+    "on": "コン",
+    "kun": "あと",
+    "strokes": 11,
+    "meaning": "mark; foot print"
+  },
+  "魂": {
+    "on": "コン",
+    "kun": "たましい・たま",
+    "strokes": 14,
+    "meaning": "soul; spirit"
+  },
+  "沙": {
+    "on": "サ・シャ",
+    "kun": "すな・よなげる",
+    "strokes": 7,
+    "meaning": "sand"
+  },
+  "詐": {
+    "on": "サ",
+    "kun": "いつわる",
+    "strokes": 12,
+    "meaning": "lie; falsehood; deceive; pretend"
+  },
+  "鎖": {
+    "on": "サ",
+    "kun": "くさり・とざす",
+    "strokes": 18,
+    "meaning": "chain; irons; connection"
+  },
+  "挫": {
+    "on": "ザ・サ",
+    "kun": "くじく・くじける",
+    "strokes": 10,
+    "meaning": "crush; break; sprain; discourage"
+  },
+  "塞": {
+    "on": "ソク・サイ",
+    "kun": "ふさぐ・とりで・みちる",
+    "strokes": 13,
+    "meaning": "close; shut; cover; block; obstruct"
+  },
+  "宰": {
+    "on": "サイ",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "superintend; manager; rule"
+  },
+  "栽": {
+    "on": "サイ",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "plantation; planting"
+  },
+  "采": {
+    "on": "サイ",
+    "kun": "とる・いろどり",
+    "strokes": 8,
+    "meaning": "dice; form; appearance; take; gather; coloring"
+  },
+  "砕": {
+    "on": "サイ",
+    "kun": "くだく・くだける",
+    "strokes": 9,
+    "meaning": "smash; break; crush; familiar; popular"
+  },
+  "斎": {
+    "on": "サイ",
+    "kun": "とき・つつしむ・ものいみ・いむ・いわう・いつく",
+    "strokes": 11,
+    "meaning": "purification; Buddhist food; room; worship; avoid; alike"
+  },
+  "裁": {
+    "on": "サイ",
+    "kun": "たつ・さばく",
+    "strokes": 12,
+    "meaning": "tailor; judge; decision; cut out (pattern)"
+  },
+  "載": {
+    "on": "サイ",
+    "kun": "のせる・のる",
+    "strokes": 13,
+    "meaning": "ride; board; get on; place; spread; 10**44; record; publish"
+  },
+  "際": {
+    "on": "サイ",
+    "kun": "きわ・-ぎわ",
+    "strokes": 14,
+    "meaning": "occasion; side; edge; verge; dangerous; adventurous; indecent; time; when"
+  },
+  "削": {
+    "on": "サク",
+    "kun": "けずる・はつる・そぐ",
+    "strokes": 9,
+    "meaning": "plane; sharpen; whittle; pare; shave"
+  },
+  "柵": {
+    "on": "サク・サン",
+    "kun": "しがらむ・しがらみ・とりで・やらい",
+    "strokes": 9,
+    "meaning": "stockade; fence; weir; entwine around"
+  },
+  "索": {
+    "on": "サク",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "cord; rope; searching; inquiring"
+  },
+  "錯": {
+    "on": "サク・シャク",
+    "kun": "",
+    "strokes": 16,
+    "meaning": "confused; mix; be in disorder"
+  },
+  "拶": {
+    "on": "サツ",
+    "kun": "せまる",
+    "strokes": 9,
+    "meaning": "be imminent; draw close"
+  },
+  "撮": {
+    "on": "サツ",
+    "kun": "とる・つまむ・-どり",
+    "strokes": 15,
+    "meaning": "snapshot; take pictures"
+  },
+  "擦": {
+    "on": "サツ",
+    "kun": "する・すれる・-ずれ・こする・こすれる",
+    "strokes": 17,
+    "meaning": "grate; rub; scratch; scrape; chafe; scour"
+  },
+  "惨": {
+    "on": "サン・ザン",
+    "kun": "みじめ・いたむ・むごい",
+    "strokes": 11,
+    "meaning": "wretched; disaster; cruelty; harsh"
+  },
+  "桟": {
+    "on": "サン・セン",
+    "kun": "かけはし",
+    "strokes": 10,
+    "meaning": "scaffold; cleat; frame; jetty; bolt (door)"
+  },
+  "蚕": {
+    "on": "サン・テン",
+    "kun": "かいこ・こ",
+    "strokes": 10,
+    "meaning": "silkworm"
+  },
+  "酸": {
+    "on": "サン",
+    "kun": "すい",
+    "strokes": 14,
+    "meaning": "acid; bitterness; sour; tart"
+  },
+  "斬": {
+    "on": "ザン・サン・セン・ゼン",
+    "kun": "きる",
+    "strokes": 11,
+    "meaning": "beheading; kill; murder"
+  },
+  "嗣": {
+    "on": "シ",
+    "kun": "",
+    "strokes": 13,
+    "meaning": "heir; succeed"
+  },
+  "志": {
+    "on": "シ",
+    "kun": "シリング・こころざす・こころざし",
+    "strokes": 7,
+    "meaning": "intention; plan; resolve; aspire; motive; hopes; shilling"
+  },
+  "施": {
+    "on": "シ・セ",
+    "kun": "ほどこす",
+    "strokes": 9,
+    "meaning": "give; bestow; perform; alms"
+  },
+  "旨": {
+    "on": "シ",
+    "kun": "むね・うまい",
+    "strokes": 6,
+    "meaning": "delicious; relish; show a liking for; purport; will; clever; expert"
+  },
+  "至": {
+    "on": "シ",
+    "kun": "いたる",
+    "strokes": 6,
+    "meaning": "climax; arrive; proceed; reach; attain; result in"
+  },
+  "諮": {
+    "on": "シ",
+    "kun": "はかる",
+    "strokes": 16,
+    "meaning": "consult with"
+  },
+  "賜": {
+    "on": "シ",
+    "kun": "たまわる・たまう・たもう",
+    "strokes": 15,
+    "meaning": "grant; gift; boon; results"
+  },
+  "雌": {
+    "on": "シ",
+    "kun": "め-・めす・めん",
+    "strokes": 14,
+    "meaning": "feminine; female"
+  },
+  "飼": {
+    "on": "シ",
+    "kun": "かう",
+    "strokes": 13,
+    "meaning": "domesticate; raise; keep; feed"
+  },
+  "侍": {
+    "on": "ジ・シ",
+    "kun": "さむらい・はべる",
+    "strokes": 8,
+    "meaning": "waiter; samurai; wait upon; serve"
+  },
+  "慈": {
+    "on": "ジ",
+    "kun": "いつくしむ",
+    "strokes": 13,
+    "meaning": "mercy"
+  },
+  "滋": {
+    "on": "ジ・シ",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "nourishing; more & more; be luxuriant; planting; turbidity"
+  },
+  "治": {
+    "on": "ジ・チ",
+    "kun": "おさめる・おさまる・なおる・なおす",
+    "strokes": 8,
+    "meaning": "reign; be at peace; calm down; subdue; quell; govt; cure; heal; rule; conserve"
+  },
+  "璽": {
+    "on": "ジ",
+    "kun": "",
+    "strokes": 19,
+    "meaning": "emperor's seal"
+  },
+  "磁": {
+    "on": "ジ",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "magnet; porcelain"
+  },
+  "軸": {
+    "on": "ジク",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "axis; pivot; stem; stalk; counter for book scrolls"
+  },
+  "叱": {
+    "on": "シツ・シチ・カ",
+    "kun": "しかる",
+    "strokes": 5,
+    "meaning": "scold; reprove"
+  },
+  "執": {
+    "on": "シツ・シュウ",
+    "kun": "とる",
+    "strokes": 11,
+    "meaning": "tenacious; take hold; grasp; take to heart"
+  },
+  "嫉": {
+    "on": "シツ",
+    "kun": "そねむ・ねたむ・にくむ",
+    "strokes": 13,
+    "meaning": "jealous; envy"
+  },
+  "漆": {
+    "on": "シツ",
+    "kun": "うるし",
+    "strokes": 14,
+    "meaning": "lacquer; varnish; seven"
+  },
+  "疾": {
+    "on": "シツ",
+    "kun": "はやい",
+    "strokes": 10,
+    "meaning": "rapidly"
+  },
+  "芝": {
+    "on": "シ",
+    "kun": "しば",
+    "strokes": 6,
+    "meaning": "turf; lawn"
+  },
+  "舎": {
+    "on": "シャ・セキ",
+    "kun": "やどる",
+    "strokes": 8,
+    "meaning": "cottage; inn; hut; house; mansion"
+  },
+  "赦": {
+    "on": "シャ",
+    "kun": "ゆるす",
+    "strokes": 11,
+    "meaning": "pardon; forgiveness"
+  },
+  "煮": {
+    "on": "シャ",
+    "kun": "にる・-に・にえる・にやす",
+    "strokes": 12,
+    "meaning": "boil; cook"
+  },
+  "社": {
+    "on": "シャ",
+    "kun": "やしろ",
+    "strokes": 7,
+    "meaning": "company; firm; office; association; shrine"
+  },
+  "遮": {
+    "on": "シャ",
+    "kun": "さえぎる",
+    "strokes": 14,
+    "meaning": "intercept; interrupt; obstruct"
+  },
+  "蛇": {
+    "on": "ジャ・ダ・イ・ヤ",
+    "kun": "へび",
+    "strokes": 11,
+    "meaning": "snake; serpent; hard drinker"
+  },
+  "邪": {
+    "on": "ジャ",
+    "kun": "よこしま",
+    "strokes": 8,
+    "meaning": "wicked; injustice; wrong"
+  },
+  "尺": {
+    "on": "シャク・セキ",
+    "kun": "さし",
+    "strokes": 4,
+    "meaning": "shaku; Japanese foot; measure; scale; rule"
+  },
+  "爵": {
+    "on": "シャク",
+    "kun": "",
+    "strokes": 17,
+    "meaning": "baron; peerage; court rank"
+  },
+  "釈": {
+    "on": "シャク・セキ",
+    "kun": "とく・すてる・ゆるす",
+    "strokes": 11,
+    "meaning": "explanation"
+  },
+  "寂": {
+    "on": "ジャク・セキ",
+    "kun": "さび・さびしい・さびれる・さみしい",
+    "strokes": 11,
+    "meaning": "loneliness; quietly; mellow; mature; death of a priest"
+  },
+  "朱": {
+    "on": "シュ",
+    "kun": "あけ",
+    "strokes": 6,
+    "meaning": "vermilion; cinnabar; scarlet; red; bloody"
+  },
+  "殊": {
+    "on": "シュ",
+    "kun": "こと",
+    "strokes": 10,
+    "meaning": "particularly; especially; exceptionally"
+  },
+  "狩": {
+    "on": "シュ",
+    "kun": "かる・かり・-がり",
+    "strokes": 9,
+    "meaning": "hunt; raid; gather"
+  },
+  "珠": {
+    "on": "シュ",
+    "kun": "たま",
+    "strokes": 10,
+    "meaning": "pearl; gem; jewel"
+  },
+  "腫": {
+    "on": "シュ・ショウ",
+    "kun": "はれる・はれ・はらす・はれもの",
+    "strokes": 13,
+    "meaning": "tumor; swelling"
+  },
+  "趣": {
+    "on": "シュ",
+    "kun": "おもむき・おもむく",
+    "strokes": 15,
+    "meaning": "purport; gist; elegance; interest; proceed to; tend; become"
+  },
+  "儒": {
+    "on": "ジュ",
+    "kun": "",
+    "strokes": 16,
+    "meaning": "Confucian"
+  },
+  "呪": {
+    "on": "ジュ・シュ・シュウ・ズ",
+    "kun": "まじなう・のろい・まじない・のろう",
+    "strokes": 8,
+    "meaning": "spell; curse; charm; malediction"
+  },
+  "寿": {
+    "on": "ジュ・ス・シュウ",
+    "kun": "ことぶき・ことぶく・ことほぐ",
+    "strokes": 7,
+    "meaning": "longevity; congratulations; one's natural life"
+  },
+  "樹": {
+    "on": "ジュ",
+    "kun": "き",
+    "strokes": 16,
+    "meaning": "timber; trees; wood; establish; set up"
+  },
+  "囚": {
+    "on": "シュウ",
+    "kun": "とらわれる",
+    "strokes": 5,
+    "meaning": "captured; criminal; arrest; catch"
+  },
+  "愁": {
+    "on": "シュウ",
+    "kun": "うれえる・うれい",
+    "strokes": 13,
+    "meaning": "distress; grieve; lament; be anxious"
+  },
+  "秀": {
+    "on": "シュウ",
+    "kun": "ひいでる",
+    "strokes": 7,
+    "meaning": "excel; excellence; beauty; surpass"
+  },
+  "臭": {
+    "on": "シュウ",
+    "kun": "くさい・-くさい・におう・におい",
+    "strokes": 9,
+    "meaning": "stinking; ill-smelling; suspicious looking; odor; savor; fragrance; be fragrant; stink; glow; be bright"
+  },
+  "襲": {
+    "on": "シュウ",
+    "kun": "おそう・かさね",
+    "strokes": 22,
+    "meaning": "attack; advance on; succeed to; pile; heap"
+  },
+  "蹴": {
+    "on": "シュク・シュウ",
+    "kun": "ける",
+    "strokes": 19,
+    "meaning": "kick"
+  },
+  "酬": {
+    "on": "シュウ・シュ・トウ",
+    "kun": "むくいる",
+    "strokes": 13,
+    "meaning": "repay; reward; retribution"
+  },
+  "醜": {
+    "on": "シュウ",
+    "kun": "みにくい・しこ",
+    "strokes": 17,
+    "meaning": "ugly; unclean; shame; bad looking"
+  },
+  "獣": {
+    "on": "ジュウ",
+    "kun": "けもの・けだもの",
+    "strokes": 16,
+    "meaning": "animal; beast"
+  },
+  "叔": {
+    "on": "シュク",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "uncle; youth"
+  },
+  "淑": {
+    "on": "シュク",
+    "kun": "しとやか",
+    "strokes": 11,
+    "meaning": "graceful; gentle; pure"
+  },
+  "粛": {
+    "on": "シュク・スク",
+    "kun": "つつしむ",
+    "strokes": 11,
+    "meaning": "solemn; quietly; softly"
+  },
+  "熟": {
+    "on": "ジュク",
+    "kun": "うれる",
+    "strokes": 15,
+    "meaning": "mellow; ripen; mature; acquire skill"
+  },
+  "俊": {
+    "on": "シュン",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "sagacious; genius; excellence"
+  },
+  "瞬": {
+    "on": "シュン",
+    "kun": "またたく・まじろぐ",
+    "strokes": 18,
+    "meaning": "wink; blink; twinkle"
+  },
+  "准": {
+    "on": "ジュン",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "quasi-; semi-; associate"
+  },
+  "循": {
+    "on": "ジュン",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "sequential; follow"
+  },
+  "旬": {
+    "on": "ジュン・シュン",
+    "kun": "",
+    "strokes": 6,
+    "meaning": "decameron; ten-day period; season (for specific products)"
+  },
+  "殉": {
+    "on": "ジュン",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "martyrdom; follow by resigning"
+  },
+  "潤": {
+    "on": "ジュン",
+    "kun": "うるおう・うるおす・うるむ",
+    "strokes": 15,
+    "meaning": "wet; be watered; profit by; receive benefits; favor; charm; steep"
+  },
+  "盾": {
+    "on": "ジュン",
+    "kun": "たて",
+    "strokes": 9,
+    "meaning": "shield; escutcheon; pretext"
+  },
+  "巡": {
+    "on": "ジュン",
+    "kun": "めぐる・めぐり",
+    "strokes": 6,
+    "meaning": "patrol; go around; circumference"
+  },
+  "庶": {
+    "on": "ショ",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "commoner; all; bastard"
+  },
+  "諸": {
+    "on": "ショ",
+    "kun": "もろ",
+    "strokes": 15,
+    "meaning": "various; many; several; together"
+  },
+  "叙": {
+    "on": "ジョ",
+    "kun": "ついず・ついで",
+    "strokes": 9,
+    "meaning": "confer; relate; narrate; describe"
+  },
+  "徐": {
+    "on": "ジョ",
+    "kun": "おもむろに",
+    "strokes": 10,
+    "meaning": "gradually; slowly; deliberately; gently"
+  },
+  "償": {
+    "on": "ショウ",
+    "kun": "つぐなう",
+    "strokes": 17,
+    "meaning": "reparation; make up for; recompense; redeem"
+  },
+  "匠": {
+    "on": "ショウ",
+    "kun": "たくみ",
+    "strokes": 6,
+    "meaning": "artisan; workman; carpenter"
+  },
+  "升": {
+    "on": "ショウ",
+    "kun": "ます",
+    "strokes": 4,
+    "meaning": "measuring box; 1.8 liter"
+  },
+  "唱": {
+    "on": "ショウ",
+    "kun": "となえる",
+    "strokes": 11,
+    "meaning": "chant; recite; call upon; yell"
+  },
+  "宵": {
+    "on": "ショウ",
+    "kun": "よい",
+    "strokes": 10,
+    "meaning": "wee hours; evening; early night"
+  },
+  "尚": {
+    "on": "ショウ",
+    "kun": "なお",
+    "strokes": 8,
+    "meaning": "esteem; furthermore; still; yet"
+  },
+  "彰": {
+    "on": "ショウ",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "patent; clear"
+  },
+  "抄": {
+    "on": "ショウ",
+    "kun": "",
+    "strokes": 7,
+    "meaning": "extract; selection; summary; copy; spread thin"
+  },
+  "掌": {
+    "on": "ショウ",
+    "kun": "てのひら・たなごころ",
+    "strokes": 12,
+    "meaning": "palm of hand; rule; administer; conduct"
+  },
+  "晶": {
+    "on": "ショウ",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "sparkle; clear; crystal"
+  },
+  "渉": {
+    "on": "ショウ",
+    "kun": "わたる",
+    "strokes": 11,
+    "meaning": "ford; go cross; transit; ferry; import; involve"
+  },
+  "焦": {
+    "on": "ショウ",
+    "kun": "こげる・こがす・こがれる・あせる・じれる・じらす",
+    "strokes": 12,
+    "meaning": "char; hurry; impatient; irritate; burn; scorch; singe"
+  },
+  "硝": {
+    "on": "ショウ",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "nitrate; saltpeter"
+  },
+  "礁": {
+    "on": "ショウ",
+    "kun": "",
+    "strokes": 17,
+    "meaning": "reef; sunken rock"
+  },
+  "祥": {
+    "on": "ショウ",
+    "kun": "さいわい・きざし・よい・つまびらか",
+    "strokes": 10,
+    "meaning": "auspicious; happiness; blessedness; good omen; good fortune"
+  },
+  "称": {
+    "on": "ショウ",
+    "kun": "たたえる・となえる・あげる・かなう・はかり・はかる・ほめる",
+    "strokes": 10,
+    "meaning": "appellation; praise; admire; name; title; fame"
+  },
+  "肖": {
+    "on": "ショウ",
+    "kun": "あやかる",
+    "strokes": 7,
+    "meaning": "resemblance"
+  },
+  "衝": {
+    "on": "ショウ",
+    "kun": "つく",
+    "strokes": 15,
+    "meaning": "collide; brunt; highway; opposition (astronomy); thrust; pierce; stab; prick"
+  },
+  "訟": {
+    "on": "ショウ",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "sue; accuse"
+  },
+  "詔": {
+    "on": "ショウ",
+    "kun": "みことのり",
+    "strokes": 12,
+    "meaning": "imperial edict"
+  },
+  "鐘": {
+    "on": "ショウ",
+    "kun": "かね",
+    "strokes": 20,
+    "meaning": "bell; gong; chimes"
+  },
+  "障": {
+    "on": "ショウ",
+    "kun": "さわる",
+    "strokes": 14,
+    "meaning": "hinder; hurt; harm"
+  },
+  "丈": {
+    "on": "ジョウ",
+    "kun": "たけ・だけ",
+    "strokes": 3,
+    "meaning": "length; ten shaku; measure; Mr.; Ms.; height; stature; all (one has); only; that's all; merely"
+  },
+  "剰": {
+    "on": "ジョウ",
+    "kun": "あまつさえ・あまり・あまる",
+    "strokes": 11,
+    "meaning": "surplus; besides"
+  },
+  "嬢": {
+    "on": "ジョウ",
+    "kun": "むすめ",
+    "strokes": 16,
+    "meaning": "lass; girl; Miss; daughter"
+  },
+  "常": {
+    "on": "ジョウ",
+    "kun": "つね・とこ-",
+    "strokes": 11,
+    "meaning": "usual; ordinary; normal; common; regular; continually; always; long-lasting"
+  },
+  "畳": {
+    "on": "ジョウ・チョウ",
+    "kun": "たたむ・たたみ・かさなる",
+    "strokes": 12,
+    "meaning": "tatami mat; counter for tatami mats; fold; shut up; do away with"
+  },
+  "蒸": {
+    "on": "ジョウ・セイ",
+    "kun": "むす・むれる・むらす",
+    "strokes": 13,
+    "meaning": "steam; heat; sultry; foment; get musty"
+  },
+  "譲": {
+    "on": "ジョウ",
+    "kun": "ゆずる",
+    "strokes": 20,
+    "meaning": "defer; turnover; transfer; convey"
+  },
+  "錠": {
+    "on": "ジョウ",
+    "kun": "",
+    "strokes": 16,
+    "meaning": "lock; fetters; shackles"
+  },
+  "嘱": {
+    "on": "ショク",
+    "kun": "しょくする・たのむ",
+    "strokes": 15,
+    "meaning": "entrust; request; send a message"
+  },
+  "拭": {
+    "on": "ショク・シキ",
+    "kun": "ぬぐう・ふく",
+    "strokes": 9,
+    "meaning": "wipe; mop; swab"
+  },
+  "殖": {
+    "on": "ショク",
+    "kun": "ふえる・ふやす",
+    "strokes": 12,
+    "meaning": "augment; increase; multiply; raise"
+  },
+  "織": {
+    "on": "ショク・シキ",
+    "kun": "おる・おり・おり・-おり・-おり",
+    "strokes": 18,
+    "meaning": "weave; fabric"
+  },
+  "辱": {
+    "on": "ジョク",
+    "kun": "はずかしめる",
+    "strokes": 10,
+    "meaning": "embarrass; humiliate; shame"
+  },
+  "尻": {
+    "on": "コウ",
+    "kun": "しり",
+    "strokes": 5,
+    "meaning": "buttocks; hips; butt; rear"
+  },
+  "唇": {
+    "on": "シン",
+    "kun": "くちびる",
+    "strokes": 10,
+    "meaning": "lips"
+  },
+  "審": {
+    "on": "シン",
+    "kun": "つまびらか・つぶさに",
+    "strokes": 15,
+    "meaning": "hearing; judge; trial"
+  },
+  "慎": {
+    "on": "シン",
+    "kun": "つつしむ・つつましい・つつし・つつしみ",
+    "strokes": 13,
+    "meaning": "humility; be careful; discreet; prudent"
+  },
+  "浸": {
+    "on": "シン",
+    "kun": "ひたす・ひたる・つかる",
+    "strokes": 10,
+    "meaning": "immersed; soak; dip; steep; moisten; wet; dunk"
+  },
+  "紳": {
+    "on": "シン",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "sire; good belt; gentleman"
+  },
+  "芯": {
+    "on": "シン",
+    "kun": "",
+    "strokes": 7,
+    "meaning": "wick"
+  },
+  "薪": {
+    "on": "シン",
+    "kun": "たきぎ・まき",
+    "strokes": 16,
+    "meaning": "fuel; firewood; kindling"
+  },
+  "仁": {
+    "on": "ジン・ニ・ニン",
+    "kun": "",
+    "strokes": 4,
+    "meaning": "humanity; virtue; benevolence; charity; man; kernel"
+  },
+  "刃": {
+    "on": "ジン・ニン",
+    "kun": "は・やいば・きる",
+    "strokes": 3,
+    "meaning": "blade; sword; edge"
+  },
+  "尋": {
+    "on": "ジン",
+    "kun": "たずねる・ひろ",
+    "strokes": 12,
+    "meaning": "inquire; fathom; look for"
+  },
+  "甚": {
+    "on": "ジン",
+    "kun": "はなはだ・はなはだしい",
+    "strokes": 9,
+    "meaning": "tremendously; very; great; exceedingly"
+  },
+  "尽": {
+    "on": "ジン・サン",
+    "kun": "つきる・つくす・つかす・-づく・-ずく・ことごとく",
+    "strokes": 6,
+    "meaning": "exhaust; use up; run out of; deplete; befriend; serve"
+  },
+  "腎": {
+    "on": "ジン",
+    "kun": "",
+    "strokes": 13,
+    "meaning": "kidney"
+  },
+  "迅": {
+    "on": "ジン",
+    "kun": "",
+    "strokes": 6,
+    "meaning": "swift; fast"
+  },
+  "陣": {
+    "on": "ジン",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "camp; battle array; ranks; position; sudden; brief time"
+  },
+  "須": {
+    "on": "ス・シュ",
+    "kun": "すべからく・すべし・ひげ・まつ・もちいる・もとめる",
+    "strokes": 12,
+    "meaning": "ought; by all means; necessarily"
+  },
+  "酢": {
+    "on": "サク",
+    "kun": "す",
+    "strokes": 12,
+    "meaning": "vinegar; sour; acid; tart"
+  },
+  "垂": {
+    "on": "スイ",
+    "kun": "たれる・たらす・たれ・-たれ・なんなんとす",
+    "strokes": 8,
+    "meaning": "droop; suspend; hang; slouch"
+  },
+  "帥": {
+    "on": "スイ",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "commander; leading troops; governor"
+  },
+  "推": {
+    "on": "スイ",
+    "kun": "おす",
+    "strokes": 11,
+    "meaning": "conjecture; infer; guess; suppose; support; push (for)"
+  },
+  "炊": {
+    "on": "スイ",
+    "kun": "たく・-だき",
+    "strokes": 8,
+    "meaning": "cook; boil"
+  },
+  "粋": {
+    "on": "スイ",
+    "kun": "いき",
+    "strokes": 10,
+    "meaning": "chic; style; purity; essence; pith; cream; elite; choice"
+  },
+  "衰": {
+    "on": "スイ",
+    "kun": "おとろえる",
+    "strokes": 10,
+    "meaning": "decline; wane; weaken"
+  },
+  "遂": {
+    "on": "スイ",
+    "kun": "とげる・ついに",
+    "strokes": 12,
+    "meaning": "consummate; accomplish; attain; commit (suicide)"
+  },
+  "随": {
+    "on": "ズイ",
+    "kun": "まにまに・したがう",
+    "strokes": 12,
+    "meaning": "follow; though; notwithstanding; while; during; both; all; obey; submit to; comply; at the mercy of (the waves)"
+  },
+  "髄": {
+    "on": "ズイ",
+    "kun": "",
+    "strokes": 19,
+    "meaning": "marrow; pith; essence"
+  },
+  "崇": {
+    "on": "スウ",
+    "kun": "あがめる",
+    "strokes": 11,
+    "meaning": "adore; respect; revere; worship"
+  },
+  "枢": {
+    "on": "スウ・シュ",
+    "kun": "とぼそ・からくり",
+    "strokes": 8,
+    "meaning": "hinge; pivot; door; center of things"
+  },
+  "据": {
+    "on": "キョ",
+    "kun": "すえる・すわる",
+    "strokes": 11,
+    "meaning": "set; lay a foundation; install; equip; squat down; sit down"
+  },
+  "雀": {
+    "on": "ジャク・ジャン・サク・シャク",
+    "kun": "すずめ",
+    "strokes": 11,
+    "meaning": "sparrow"
+  },
+  "裾": {
+    "on": "キョ・コ",
+    "kun": "すそ",
+    "strokes": 13,
+    "meaning": "cuff; hem; foot of mountain"
+  },
+  "澄": {
+    "on": "チョウ",
+    "kun": "すむ・すます・-すます",
+    "strokes": 15,
+    "meaning": "lucidity; be clear; clear; clarify; settle; strain; look grave"
+  },
+  "寸": {
+    "on": "スン",
+    "kun": "",
+    "strokes": 3,
+    "meaning": "measurement; tenth of a shaku; a little; small"
+  },
+  "畝": {
+    "on": "ボウ・ホ・モ・ム",
+    "kun": "せ・うね",
+    "strokes": 10,
+    "meaning": "furrow; thirty tsubo; ridge; rib"
+  },
+  "是": {
+    "on": "ゼ・シ",
+    "kun": "これ・この・ここ",
+    "strokes": 9,
+    "meaning": "just so; this; right; justice"
+  },
+  "凄": {
+    "on": "セイ・サイ",
+    "kun": "さむい・すごい・すさまじい",
+    "strokes": 10,
+    "meaning": "uncanny; weird; threatening; horrible"
+  },
+  "征": {
+    "on": "セイ",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "subjugate; attack the rebellious; collect taxes"
+  },
+  "牲": {
+    "on": "セイ",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "animal sacrifice; offering"
+  },
+  "聖": {
+    "on": "セイ・ショウ",
+    "kun": "ひじり",
+    "strokes": 13,
+    "meaning": "holy; saint; sage; master; priest"
+  },
+  "誓": {
+    "on": "セイ",
+    "kun": "ちかう",
+    "strokes": 14,
+    "meaning": "vow; swear; pledge"
+  },
+  "請": {
+    "on": "セイ・シン・ショウ",
+    "kun": "こう・うける",
+    "strokes": 15,
+    "meaning": "solicit; invite; ask"
+  },
+  "逝": {
+    "on": "セイ",
+    "kun": "ゆく・いく",
+    "strokes": 10,
+    "meaning": "departed; die"
+  },
+  "醒": {
+    "on": "セイ",
+    "kun": "さます・さめる",
+    "strokes": 16,
+    "meaning": "awake; be disillusioned; sober up"
+  },
+  "斉": {
+    "on": "セイ・サイ",
+    "kun": "そろう・ひとしい・ひとしく・あたる・はやい",
+    "strokes": 8,
+    "meaning": "adjusted; alike; equal; similar variety of"
+  },
+  "隻": {
+    "on": "セキ",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "vessels; counter for ships; fish; birds; arrows; one of a pair"
+  },
+  "惜": {
+    "on": "セキ",
+    "kun": "おしい・おしむ",
+    "strokes": 11,
+    "meaning": "pity; be sparing of; frugal; stingy; regret"
+  },
+  "戚": {
+    "on": "ソク・セキ",
+    "kun": "いたむ・うれえる・みうち",
+    "strokes": 11,
+    "meaning": "grieve; relatives"
+  },
+  "析": {
+    "on": "セキ",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "chop; divide; tear; analyze"
+  },
+  "脊": {
+    "on": "セキ",
+    "kun": "せ・せい",
+    "strokes": 10,
+    "meaning": "stature; height; spine"
+  },
+  "拙": {
+    "on": "セツ",
+    "kun": "つたない",
+    "strokes": 8,
+    "meaning": "bungling; clumsy; unskillful"
+  },
+  "窃": {
+    "on": "セツ",
+    "kun": "ぬすむ・ひそか",
+    "strokes": 9,
+    "meaning": "stealth; steal; secret; private; hushed"
+  },
+  "仙": {
+    "on": "セン・セント",
+    "kun": "",
+    "strokes": 5,
+    "meaning": "hermit; wizard; cent"
+  },
+  "宣": {
+    "on": "セン",
+    "kun": "のたまう",
+    "strokes": 9,
+    "meaning": "proclaim; say; announce"
+  },
+  "扇": {
+    "on": "セン",
+    "kun": "おうぎ",
+    "strokes": 10,
+    "meaning": "fan; folding fan"
+  },
+  "栓": {
+    "on": "セン",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "plug; bolt; cork; bung; stopper"
+  },
+  "染": {
+    "on": "セン",
+    "kun": "そめる・そまる・しみる・しみ",
+    "strokes": 9,
+    "meaning": "dye; color; paint; stain; print"
+  },
+  "潜": {
+    "on": "セン",
+    "kun": "ひそむ・もぐる・かくれる・くぐる・ひそめる",
+    "strokes": 15,
+    "meaning": "submerge; conceal; hide; lower (voice); hush"
+  },
+  "煎": {
+    "on": "セン",
+    "kun": "せんじる・いる・にる",
+    "strokes": 13,
+    "meaning": "broil; parch; roast; boil"
+  },
+  "旋": {
+    "on": "セン",
+    "kun": "めぐる・いばり",
+    "strokes": 11,
+    "meaning": "rotation; go around"
+  },
+  "繊": {
+    "on": "セン",
+    "kun": "",
+    "strokes": 17,
+    "meaning": "slender; fine; thin kimono"
+  },
+  "羨": {
+    "on": "セン・エン",
+    "kun": "うらやむ・あまり",
+    "strokes": 13,
+    "meaning": "envious; be jealous; covet"
+  },
+  "腺": {
+    "on": "セン",
+    "kun": "",
+    "strokes": 13,
+    "meaning": "gland; (kokuji)"
+  },
+  "薦": {
+    "on": "セン",
+    "kun": "すすめる",
+    "strokes": 16,
+    "meaning": "recommend; mat; advise; encourage; offer"
+  },
+  "詮": {
+    "on": "セン",
+    "kun": "せんずる・かい・あきらか",
+    "strokes": 13,
+    "meaning": "discussion; methods called for; selection; result"
+  },
+  "践": {
+    "on": "セン",
+    "kun": "ふむ",
+    "strokes": 13,
+    "meaning": "tread; step on; trample; practice; carry through"
+  },
+  "遷": {
+    "on": "セン",
+    "kun": "うつる・うつす・みやこがえ",
+    "strokes": 15,
+    "meaning": "transition; move; change"
+  },
+  "銭": {
+    "on": "セン・ゼン",
+    "kun": "ぜに・すき",
+    "strokes": 14,
+    "meaning": "coin; .01 yen; money"
+  },
+  "漸": {
+    "on": "ゼン",
+    "kun": "ようやく・やや・ようよう・すすむ",
+    "strokes": 14,
+    "meaning": "steadily; gradually advancing; finally; barely"
+  },
+  "禅": {
+    "on": "ゼン・セン",
+    "kun": "しずか・ゆずる",
+    "strokes": 13,
+    "meaning": "Zen; silent meditation"
+  },
+  "繕": {
+    "on": "ゼン",
+    "kun": "つくろう",
+    "strokes": 18,
+    "meaning": "darning; repair; mend; trim; tidy up; adjust"
+  },
+  "膳": {
+    "on": "ゼン・セン",
+    "kun": "かしわ・すすめる・そなえる",
+    "strokes": 16,
+    "meaning": "small low table; tray"
+  },
+  "塑": {
+    "on": "ソ",
+    "kun": "でく",
+    "strokes": 13,
+    "meaning": "model; molding"
+  },
+  "措": {
+    "on": "ソ",
+    "kun": "おく",
+    "strokes": 11,
+    "meaning": "set aside; give up; suspend; discontinue; lay aside; except"
+  },
+  "曽": {
+    "on": "ソウ・ソ・ゾウ",
+    "kun": "かつ・かつて・すなわち",
+    "strokes": 11,
+    "meaning": "formerly; once; before; ever; never; ex-"
+  },
+  "狙": {
+    "on": "ソ・ショ",
+    "kun": "ねらう・ねらい",
+    "strokes": 8,
+    "meaning": "aim at; sight; shadow; stalk"
+  },
+  "礎": {
+    "on": "ソ",
+    "kun": "いしずえ",
+    "strokes": 18,
+    "meaning": "cornerstone; foundation stone"
+  },
+  "租": {
+    "on": "ソ",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "tariff; crop tax; borrowing"
+  },
+  "粗": {
+    "on": "ソ",
+    "kun": "あらい・あら-",
+    "strokes": 11,
+    "meaning": "coarse; rough; rugged"
+  },
+  "素": {
+    "on": "ソ・ス",
+    "kun": "もと",
+    "strokes": 10,
+    "meaning": "elementary; principle; naked; uncovered"
+  },
+  "訴": {
+    "on": "ソ",
+    "kun": "うったえる",
+    "strokes": 12,
+    "meaning": "accusation; sue; complain of pain; appeal to"
+  },
+  "遡": {
+    "on": "ソ・サク",
+    "kun": "さかのぼる",
+    "strokes": 13,
+    "meaning": "go upstream; retrace the past"
+  },
+  "僧": {
+    "on": "ソウ",
+    "kun": "",
+    "strokes": 13,
+    "meaning": "Buddhist priest; monk"
+  },
+  "創": {
+    "on": "ソウ・ショウ",
+    "kun": "つくる・はじめる・きず・けずしける",
+    "strokes": 12,
+    "meaning": "genesis; wound; injury; hurt; start; originate"
+  },
+  "倉": {
+    "on": "ソウ",
+    "kun": "くら",
+    "strokes": 10,
+    "meaning": "godown; warehouse; storehouse; cellar; treasury"
+  },
+  "喪": {
+    "on": "ソウ",
+    "kun": "も",
+    "strokes": 12,
+    "meaning": "miss; mourning"
+  },
+  "壮": {
+    "on": "ソウ",
+    "kun": "さかん",
+    "strokes": 6,
+    "meaning": "robust; manhood; prosperity"
+  },
+  "奏": {
+    "on": "ソウ",
+    "kun": "かなでる",
+    "strokes": 9,
+    "meaning": "play music; speak to a ruler; complete"
+  },
+  "爽": {
+    "on": "ソウ",
+    "kun": "あきらか・さわやか・たがう",
+    "strokes": 11,
+    "meaning": "refreshing; bracing; resonant; sweet; clear"
+  },
+  "挿": {
+    "on": "ソウ",
+    "kun": "さす・はさむ",
+    "strokes": 10,
+    "meaning": "insert; put in; graft; wear (sword)"
+  },
+  "操": {
+    "on": "ソウ・サン",
+    "kun": "みさお・あやつる",
+    "strokes": 16,
+    "meaning": "maneuver; manipulate; operate; steer; chastity; virginity; fidelity"
+  },
+  "曹": {
+    "on": "ソウ・ゾウ",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "office; official; comrade; fellow"
+  },
+  "槽": {
+    "on": "ソウ",
+    "kun": "ふね",
+    "strokes": 15,
+    "meaning": "vat; tub; tank"
+  },
+  "痩": {
+    "on": "ソウ・チュウ・シュウ・シュ",
+    "kun": "やせる",
+    "strokes": 12,
+    "meaning": "get thin"
+  },
+  "葬": {
+    "on": "ソウ",
+    "kun": "ほうむる",
+    "strokes": 12,
+    "meaning": "interment; bury; shelve"
+  },
+  "藻": {
+    "on": "ソウ",
+    "kun": "も",
+    "strokes": 19,
+    "meaning": "seaweed; duckweed"
+  },
+  "遭": {
+    "on": "ソウ",
+    "kun": "あう・あわせる",
+    "strokes": 14,
+    "meaning": "encounter; meet; party; association; interview; join"
+  },
+  "霜": {
+    "on": "ソウ",
+    "kun": "しも",
+    "strokes": 17,
+    "meaning": "frost"
+  },
+  "蔵": {
+    "on": "ゾウ・ソウ",
+    "kun": "くら・おさめる・かくれる",
+    "strokes": 15,
+    "meaning": "storehouse; hide; own; have; possess"
+  },
+  "促": {
+    "on": "ソク",
+    "kun": "うながす",
+    "strokes": 9,
+    "meaning": "stimulate; urge; press; demand; incite"
+  },
+  "捉": {
+    "on": "ソク・サク",
+    "kun": "とらえる",
+    "strokes": 10,
+    "meaning": "catch; capture"
+  },
+  "俗": {
+    "on": "ゾク",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "vulgar; customs; manners; worldliness; mundane things"
+  },
+  "属": {
+    "on": "ゾク・ショク",
+    "kun": "さかん・つく・やから",
+    "strokes": 12,
+    "meaning": "belong; genus; subordinate official; affiliated"
+  },
+  "賊": {
+    "on": "ゾク",
+    "kun": "",
+    "strokes": 13,
+    "meaning": "burglar; rebel; traitor; robber"
+  },
+  "袖": {
+    "on": "シュウ",
+    "kun": "そで",
+    "strokes": 10,
+    "meaning": "sleeve; wing (building); extension; give cold shoulder"
+  },
+  "損": {
+    "on": "ソン",
+    "kun": "そこなう・そこなう・-そこなう・そこねる・-そこねる",
+    "strokes": 13,
+    "meaning": "damage; loss; disadvantage; hurt; injure"
+  },
+  "遜": {
+    "on": "ソン",
+    "kun": "したがう・へりくだる・ゆずる",
+    "strokes": 13,
+    "meaning": "humble; modest"
+  },
+  "汰": {
+    "on": "タ・タイ",
+    "kun": "おごる・にごる・よなげる",
+    "strokes": 7,
+    "meaning": "washing; sieving; filtering; weeding out; luxury"
+  },
+  "唾": {
+    "on": "ダ・タ",
+    "kun": "つば・つばき",
+    "strokes": 11,
+    "meaning": "saliva; sputum"
+  },
+  "堕": {
+    "on": "ダ",
+    "kun": "おちる・くずす・くずれる",
+    "strokes": 12,
+    "meaning": "degenerate; descend to; lapse into"
+  },
+  "妥": {
+    "on": "ダ",
+    "kun": "",
+    "strokes": 7,
+    "meaning": "gentle; peace; satisfactory; appropriate"
+  },
+  "惰": {
+    "on": "ダ",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "lazy; laziness"
+  },
+  "駄": {
+    "on": "ダ・タ",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "burdensome; pack horse; horse load; send by horse; trivial; worthless"
+  },
+  "堆": {
+    "on": "タイ・ツイ",
+    "kun": "うずたかい",
+    "strokes": 11,
+    "meaning": "piled high"
+  },
+  "耐": {
+    "on": "タイ",
+    "kun": "たえる",
+    "strokes": 9,
+    "meaning": "-proof; enduring"
+  },
+  "怠": {
+    "on": "タイ",
+    "kun": "おこたる・なまける",
+    "strokes": 9,
+    "meaning": "neglect; laziness"
+  },
+  "泰": {
+    "on": "タイ",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "peaceful; calm; peace; easy; Thailand; extreme; excessive; great"
+  },
+  "胎": {
+    "on": "タイ",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "womb; uterus"
+  },
+  "逮": {
+    "on": "タイ",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "apprehend; chase"
+  },
+  "卓": {
+    "on": "タク",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "eminent; table; desk; high"
+  },
+  "択": {
+    "on": "タク",
+    "kun": "えらぶ",
+    "strokes": 7,
+    "meaning": "choose; select; elect; prefer"
+  },
+  "拓": {
+    "on": "タク",
+    "kun": "ひらく",
+    "strokes": 8,
+    "meaning": "clear (the land); open; break up (land)"
+  },
+  "託": {
+    "on": "タク",
+    "kun": "かこつける・かこつ・かこつける",
+    "strokes": 10,
+    "meaning": "consign; requesting; entrusting with; pretend; hint"
+  },
+  "諾": {
+    "on": "ダク",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "consent; assent; agreement"
+  },
+  "但": {
+    "on": "タン",
+    "kun": "ただし",
+    "strokes": 7,
+    "meaning": "however; but"
+  },
+  "奪": {
+    "on": "ダツ",
+    "kun": "うばう",
+    "strokes": 14,
+    "meaning": "rob; take by force; snatch away; dispossess; plunder; usurp"
+  },
+  "棚": {
+    "on": "ホウ",
+    "kun": "たな・-だな",
+    "strokes": 12,
+    "meaning": "shelf; ledge; rack; mount; mantle; trellis"
+  },
+  "丹": {
+    "on": "タン",
+    "kun": "に",
+    "strokes": 4,
+    "meaning": "rust-colored; red; red lead; pills; sincerity"
+  },
+  "嘆": {
+    "on": "タン",
+    "kun": "なげく・なげかわしい",
+    "strokes": 13,
+    "meaning": "sigh; lament; moan; grieve; sigh of admiration"
+  },
+  "旦": {
+    "on": "タン・ダン",
+    "kun": "あきらか・あきら・ただし・あさ・あした",
+    "strokes": 5,
+    "meaning": "daybreak; dawn; morning"
+  },
+  "淡": {
+    "on": "タン",
+    "kun": "あわい",
+    "strokes": 11,
+    "meaning": "thin; faint; pale; fleeting"
+  },
+  "綻": {
+    "on": "タン",
+    "kun": "ほころびる",
+    "strokes": 14,
+    "meaning": "be rent; ripped; unravel; run; begin to open; smile"
+  },
+  "胆": {
+    "on": "タン",
+    "kun": "きも",
+    "strokes": 9,
+    "meaning": "gall bladder; courage; pluck; nerve"
+  },
+  "鍛": {
+    "on": "タン",
+    "kun": "きたえる",
+    "strokes": 17,
+    "meaning": "forge; discipline; train"
+  },
+  "壇": {
+    "on": "ダン・タン",
+    "kun": "",
+    "strokes": 16,
+    "meaning": "podium; stage; rostrum; terrace"
+  },
+  "弾": {
+    "on": "ダン・タン",
+    "kun": "ひく・-ひき・はずむ・たま・はじく・はじける・ただす・はじきゆみ",
+    "strokes": 12,
+    "meaning": "bullet; twang; flip; snap"
+  },
+  "暖": {
+    "on": "ダン・ノン",
+    "kun": "あたたか・あたたかい・あたたまる・あたためる",
+    "strokes": 13,
+    "meaning": "warmth"
+  },
+  "痴": {
+    "on": "チ",
+    "kun": "しれる・おろか",
+    "strokes": 13,
+    "meaning": "stupid; foolish"
+  },
+  "稚": {
+    "on": "チ・ジ",
+    "kun": "いとけない・おさない・おくて・おでる",
+    "strokes": 13,
+    "meaning": "immature; young"
+  },
+  "蓄": {
+    "on": "チク",
+    "kun": "たくわえる",
+    "strokes": 13,
+    "meaning": "amass; raise; hoard; store"
+  },
+  "逐": {
+    "on": "チク",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "pursue; drive away; chase; accomplish; attain; commit"
+  },
+  "嫡": {
+    "on": "チャク・テキ",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "legitimate wife; direct descent (non-bastard)"
+  },
+  "忠": {
+    "on": "チュウ",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "loyalty; fidelity; faithfulness"
+  },
+  "抽": {
+    "on": "チュウ",
+    "kun": "ひき-",
+    "strokes": 8,
+    "meaning": "pluck; pull; extract; excel"
+  },
+  "鋳": {
+    "on": "チュウ・イ・シュ・シュウ",
+    "kun": "いる",
+    "strokes": 15,
+    "meaning": "casting; mint"
+  },
+  "猪": {
+    "on": "チョ",
+    "kun": "い・いのしし",
+    "strokes": 11,
+    "meaning": "boar"
+  },
+  "庁": {
+    "on": "チョウ・テイ",
+    "kun": "やくしょ",
+    "strokes": 5,
+    "meaning": "government office"
+  },
+  "弔": {
+    "on": "チョウ",
+    "kun": "とむらう・とぶらう",
+    "strokes": 4,
+    "meaning": "condolences; mourning; funeral"
+  },
+  "彫": {
+    "on": "チョウ",
+    "kun": "ほる・-ぼり",
+    "strokes": 11,
+    "meaning": "carve; engrave; chisel"
+  },
+  "懲": {
+    "on": "チョウ",
+    "kun": "こりる・こらす・こらしめる",
+    "strokes": 18,
+    "meaning": "penal; chastise; punish; discipline"
+  },
+  "挑": {
+    "on": "チョウ",
+    "kun": "いどむ",
+    "strokes": 9,
+    "meaning": "challenge; contend for; make love to"
+  },
+  "潮": {
+    "on": "チョウ",
+    "kun": "しお・うしお",
+    "strokes": 15,
+    "meaning": "tide; salt water; opportunity"
+  },
+  "眺": {
+    "on": "チョウ",
+    "kun": "ながめる",
+    "strokes": 11,
+    "meaning": "stare; watch; look at; see; scrutinize"
+  },
+  "聴": {
+    "on": "チョウ・テイ",
+    "kun": "きく・ゆるす",
+    "strokes": 17,
+    "meaning": "listen; headstrong; naughty; careful inquiry"
+  },
+  "腸": {
+    "on": "チョウ",
+    "kun": "はらわた・わた",
+    "strokes": 13,
+    "meaning": "intestines; guts; bowels; viscera"
+  },
+  "蝶": {
+    "on": "チョウ",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "butterfly"
+  },
+  "跳": {
+    "on": "チョウ",
+    "kun": "はねる・とぶ・-とび",
+    "strokes": 13,
+    "meaning": "hop; leap up; spring; jerk; prance; buck; splash; sputter; snap"
+  },
+  "鳥": {
+    "on": "チョウ",
+    "kun": "とり",
+    "strokes": 11,
+    "meaning": "bird; chicken"
+  },
+  "勅": {
+    "on": "チョク",
+    "kun": "いましめる・みことのり",
+    "strokes": 9,
+    "meaning": "imperial order"
+  },
+  "捗": {
+    "on": "チョク・ホ",
+    "kun": "はかどる",
+    "strokes": 10,
+    "meaning": "make progress"
+  },
+  "鎮": {
+    "on": "チン",
+    "kun": "しずめる・しずまる・おさえ",
+    "strokes": 18,
+    "meaning": "tranquilize; ancient peace-preservation centers"
+  },
+  "陳": {
+    "on": "チン",
+    "kun": "ひねる",
+    "strokes": 11,
+    "meaning": "exhibit; state; relate; explain"
+  },
+  "墜": {
+    "on": "ツイ",
+    "kun": "おちる・おつ",
+    "strokes": 15,
+    "meaning": "crash; fall (down)"
+  },
+  "椎": {
+    "on": "ツイ・スイ",
+    "kun": "つち・うつ",
+    "strokes": 12,
+    "meaning": "chinquapin; mallet; spine"
+  },
+  "追": {
+    "on": "ツイ",
+    "kun": "おう",
+    "strokes": 9,
+    "meaning": "chase; drive away; follow; pursue; meanwhile"
+  },
+  "漬": {
+    "on": "シ",
+    "kun": "つける・つかる・-づけ・-づけ",
+    "strokes": 14,
+    "meaning": "pickling; soak; moisten; steep"
+  },
+  "坪": {
+    "on": "ヘイ",
+    "kun": "つぼ",
+    "strokes": 8,
+    "meaning": "two-mat area; approx. thirty-six sq ft"
+  },
+  "爪": {
+    "on": "ソウ",
+    "kun": "つめ・つま-",
+    "strokes": 4,
+    "meaning": "claw; nail; talon"
+  },
+  "釣": {
+    "on": "チョウ",
+    "kun": "つる・つり・つり-",
+    "strokes": 11,
+    "meaning": "angling; fish; catch; allure; ensnare"
+  },
+  "鶴": {
+    "on": "カク",
+    "kun": "つる",
+    "strokes": 21,
+    "meaning": "crane; stork"
+  },
+  "亭": {
+    "on": "テイ・チン",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "pavilion; restaurant; mansion; arbor; cottage; vaudeville; music hall; stage name"
+  },
+  "偵": {
+    "on": "テイ",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "spy"
+  },
+  "貞": {
+    "on": "テイ・ジョウ",
+    "kun": "ただしい・さだ",
+    "strokes": 9,
+    "meaning": "upright; chastity; constancy; righteousness"
+  },
+  "呈": {
+    "on": "テイ",
+    "kun": "",
+    "strokes": 7,
+    "meaning": "display; offer; present; send; exhibit"
+  },
+  "堤": {
+    "on": "テイ",
+    "kun": "つつみ",
+    "strokes": 12,
+    "meaning": "dike; bank; embankment"
+  },
+  "帝": {
+    "on": "テイ",
+    "kun": "みかど",
+    "strokes": 9,
+    "meaning": "sovereign; the emperor; god; creator"
+  },
+  "廷": {
+    "on": "テイ",
+    "kun": "",
+    "strokes": 7,
+    "meaning": "courts; imperial court; government office"
+  },
+  "抵": {
+    "on": "テイ",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "resist; reach; touch"
+  },
+  "提": {
+    "on": "テイ・チョウ・ダイ",
+    "kun": "さげる",
+    "strokes": 12,
+    "meaning": "propose; take along; carry in hand"
+  },
+  "締": {
+    "on": "テイ",
+    "kun": "しまる・しまり・しめる・-しめ・-じめ",
+    "strokes": 15,
+    "meaning": "tighten; tie; shut; lock; fasten"
+  },
+  "艇": {
+    "on": "テイ",
+    "kun": "",
+    "strokes": 13,
+    "meaning": "rowboat; small boat"
+  },
+  "訂": {
+    "on": "テイ",
+    "kun": "ただす",
+    "strokes": 9,
+    "meaning": "revise; correct; decide"
+  },
+  "諦": {
+    "on": "テイ・タイ",
+    "kun": "あきらめる・つまびらか・まこと",
+    "strokes": 16,
+    "meaning": "truth; clarity; abandon; give up"
+  },
+  "邸": {
+    "on": "テイ",
+    "kun": "やしき",
+    "strokes": 8,
+    "meaning": "residence; mansion"
+  },
+  "摘": {
+    "on": "テキ",
+    "kun": "つむ",
+    "strokes": 14,
+    "meaning": "pinch; pick; pluck; trim; clip; summarize"
+  },
+  "笛": {
+    "on": "テキ",
+    "kun": "ふえ",
+    "strokes": 11,
+    "meaning": "flute; clarinet; pipe; whistle; bagpipe; piccolo"
+  },
+  "溺": {
+    "on": "デキ・ジョウ・ニョウ",
+    "kun": "いばり・おぼれる",
+    "strokes": 13,
+    "meaning": "drown; indulge"
+  },
+  "哲": {
+    "on": "テツ",
+    "kun": "さとい・あきらか",
+    "strokes": 10,
+    "meaning": "philosophy; clear"
+  },
+  "徹": {
+    "on": "テツ",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "penetrate; clear; pierce; strike home; sit up (all night)"
+  },
+  "撤": {
+    "on": "テツ",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "remove; withdraw; disarm; dismantle; reject; exclude"
+  },
+  "轍": {
+    "on": "テツ",
+    "kun": "わだちい・わだち",
+    "strokes": 19,
+    "meaning": "rut; wheel track"
+  },
+  "迭": {
+    "on": "テツ",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "transfer; alternation"
+  },
+  "典": {
+    "on": "テン・デン",
+    "kun": "ふみ・のり",
+    "strokes": 8,
+    "meaning": "code; ceremony; law; rule"
+  },
+  "填": {
+    "on": "テン・チン",
+    "kun": "はまる・はめる・うずめる・しずめる・ふさぐ",
+    "strokes": 13,
+    "meaning": "fill in"
+  },
+  "添": {
+    "on": "テン",
+    "kun": "そえる・そう",
+    "strokes": 11,
+    "meaning": "annexed; accompany; marry; suit; meet; satisfy; attach; append; garnish; imitate"
+  },
+  "貼": {
+    "on": "テン・チョウ",
+    "kun": "はる・つく",
+    "strokes": 12,
+    "meaning": "stick; paste; apply"
+  },
+  "塗": {
+    "on": "ト",
+    "kun": "ぬる・ぬり・まみれる",
+    "strokes": 13,
+    "meaning": "paint; plaster; daub; smear; coating"
+  },
+  "妬": {
+    "on": "ト・ツ",
+    "kun": "ねたむ・そねむ・つもる・ふさぐ",
+    "strokes": 8,
+    "meaning": "jealous; envy"
+  },
+  "斗": {
+    "on": "ト・トウ",
+    "kun": "",
+    "strokes": 4,
+    "meaning": "Big Dipper; ten sho (vol); sake dipper; dots and cross radical (no. 68)"
+  },
+  "賭": {
+    "on": "ト",
+    "kun": "かける・かけ",
+    "strokes": 15,
+    "meaning": "gamble; wager; bet"
+  },
+  "奴": {
+    "on": "ド",
+    "kun": "やつ・やっこ",
+    "strokes": 5,
+    "meaning": "guy; slave; manservant; fellow"
+  },
+  "刀": {
+    "on": "トウ",
+    "kun": "かたな・そり",
+    "strokes": 2,
+    "meaning": "sword; saber; knife"
+  },
+  "唐": {
+    "on": "トウ",
+    "kun": "から",
+    "strokes": 10,
+    "meaning": "T'ang; China; foreign"
+  },
+  "塔": {
+    "on": "トウ",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "pagoda; tower; steeple"
+  },
+  "搭": {
+    "on": "トウ",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "board; load (a vehicle); ride"
+  },
+  "桃": {
+    "on": "トウ",
+    "kun": "もも",
+    "strokes": 10,
+    "meaning": "peach"
+  },
+  "棟": {
+    "on": "トウ",
+    "kun": "むね・むな-",
+    "strokes": 12,
+    "meaning": "ridgepole; ridge"
+  },
+  "痘": {
+    "on": "トウ",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "pox; smallpox"
+  },
+  "藤": {
+    "on": "トウ・ドウ",
+    "kun": "ふじ",
+    "strokes": 18,
+    "meaning": "wisteria"
+  },
+  "謄": {
+    "on": "トウ",
+    "kun": "",
+    "strokes": 17,
+    "meaning": "mimeograph; copy"
+  },
+  "踏": {
+    "on": "トウ",
+    "kun": "ふむ・ふまえる",
+    "strokes": 15,
+    "meaning": "step; trample; carry through; appraise; evade payment"
+  },
+  "透": {
+    "on": "トウ",
+    "kun": "すく・すかす・すける・とうる・とうす",
+    "strokes": 10,
+    "meaning": "transparent; permeate; filter; penetrate"
+  },
+  "陶": {
+    "on": "トウ",
+    "kun": "すえ",
+    "strokes": 11,
+    "meaning": "pottery; porcelain"
+  },
+  "騰": {
+    "on": "トウ",
+    "kun": "あがる・のぼる",
+    "strokes": 20,
+    "meaning": "leaping up; jumping up; rising; advancing; going"
+  },
+  "闘": {
+    "on": "トウ",
+    "kun": "たたかう・あらそう",
+    "strokes": 18,
+    "meaning": "fight; war"
+  },
+  "憧": {
+    "on": "ショウ・トウ・ドウ",
+    "kun": "あこがれる",
+    "strokes": 15,
+    "meaning": "yearn after; long for; aspire to; admire; adore"
+  },
+  "瞳": {
+    "on": "ドウ・トウ",
+    "kun": "ひとみ",
+    "strokes": 17,
+    "meaning": "pupil (of eye)"
+  },
+  "銅": {
+    "on": "ドウ",
+    "kun": "あかがね",
+    "strokes": 14,
+    "meaning": "copper"
+  },
+  "匿": {
+    "on": "トク",
+    "kun": "かくまう",
+    "strokes": 10,
+    "meaning": "hide; shelter; shield"
+  },
+  "徳": {
+    "on": "トク",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "benevolence; virtue; goodness; commanding respect"
+  },
+  "督": {
+    "on": "トク",
+    "kun": "",
+    "strokes": 13,
+    "meaning": "coach; command; urge; lead; supervise"
+  },
+  "凸": {
+    "on": "トツ",
+    "kun": "でこ",
+    "strokes": 5,
+    "meaning": "convex; beetle brow; uneven"
+  },
+  "屯": {
+    "on": "トン",
+    "kun": "たむろ",
+    "strokes": 4,
+    "meaning": "barracks; police station; camp; ton"
+  },
+  "頓": {
+    "on": "トン・トツ",
+    "kun": "にわかに・とんと・つまずく・とみに・ぬかずく",
+    "strokes": 13,
+    "meaning": "suddenly; immediately; in a hurry; arrange; stay in place; bow; kowtow"
+  },
+  "曇": {
+    "on": "ドン",
+    "kun": "くもる",
+    "strokes": 16,
+    "meaning": "cloudy weather; cloud up"
+  },
+  "那": {
+    "on": "ナ・ダ",
+    "kun": "なに・なんぞ・いかん",
+    "strokes": 7,
+    "meaning": "what?"
+  },
+  "謎": {
+    "on": "メイ・ベイ",
+    "kun": "なぞ",
+    "strokes": 16,
+    "meaning": "riddle; puzzle; enigma; hint; tip"
+  },
+  "鍋": {
+    "on": "カ",
+    "kun": "なべ",
+    "strokes": 17,
+    "meaning": "pot; pan; kettle"
+  },
+  "縄": {
+    "on": "ジョウ",
+    "kun": "なわ・ただす",
+    "strokes": 15,
+    "meaning": "straw rope; cord"
+  },
+  "軟": {
+    "on": "ナン",
+    "kun": "やわらか・やわらかい",
+    "strokes": 11,
+    "meaning": "soft"
+  },
+  "尼": {
+    "on": "ニ",
+    "kun": "あま",
+    "strokes": 5,
+    "meaning": "nun"
+  },
+  "弐": {
+    "on": "ニ・ジ",
+    "kun": "ふたつ・そえ",
+    "strokes": 6,
+    "meaning": "II; two; second"
+  },
+  "匂": {
+    "on": "",
+    "kun": "におう・におい・におわせる",
+    "strokes": 4,
+    "meaning": "fragrant; stink; glow; insinuate; (kokuji)"
+  },
+  "虹": {
+    "on": "コウ",
+    "kun": "にじ",
+    "strokes": 9,
+    "meaning": "rainbow"
+  },
+  "如": {
+    "on": "ジョ・ニョ",
+    "kun": "ごとし",
+    "strokes": 6,
+    "meaning": "likeness; like; such as; as if; better; best; equal"
+  },
+  "尿": {
+    "on": "ニョウ",
+    "kun": "ゆばり・いばり・しと",
+    "strokes": 7,
+    "meaning": "urine"
+  },
+  "忍": {
+    "on": "ニン",
+    "kun": "しのぶ・しのばせる",
+    "strokes": 7,
+    "meaning": "endure; bear; put up with; conceal; secrete; spy; sneak"
+  },
+  "捻": {
+    "on": "ネン・ジョウ",
+    "kun": "ねじる・ねじる・ひねくる・ひねる",
+    "strokes": 11,
+    "meaning": "twirl; twist; play with"
+  },
+  "粘": {
+    "on": "ネン",
+    "kun": "ねばる",
+    "strokes": 11,
+    "meaning": "sticky; glutinous; greasy; persevere"
+  },
+  "把": {
+    "on": "ハ・ワ",
+    "kun": "",
+    "strokes": 7,
+    "meaning": "grasp; faggot; bunch; counter for bundles"
+  },
+  "覇": {
+    "on": "ハ・ハク",
+    "kun": "はたがしら",
+    "strokes": 19,
+    "meaning": "hegemony; supremacy; leadership; champion"
+  },
+  "派": {
+    "on": "ハ",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "faction; group; party; clique; sect; school"
+  },
+  "婆": {
+    "on": "バ",
+    "kun": "ばば・ばあ",
+    "strokes": 11,
+    "meaning": "old woman; grandma; wet nurse"
+  },
+  "罵": {
+    "on": "バ",
+    "kun": "ののしる",
+    "strokes": 15,
+    "meaning": "abuse; insult"
+  },
+  "廃": {
+    "on": "ハイ",
+    "kun": "すたれる・すたる",
+    "strokes": 12,
+    "meaning": "abolish; obsolete; cessation; discarding; abandon"
+  },
+  "排": {
+    "on": "ハイ",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "repudiate; exclude; expel; reject; line up; arrange"
+  },
+  "肺": {
+    "on": "ハイ",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "lungs"
+  },
+  "培": {
+    "on": "バイ",
+    "kun": "つちかう",
+    "strokes": 11,
+    "meaning": "cultivate; foster"
+  },
+  "媒": {
+    "on": "バイ",
+    "kun": "なこうど",
+    "strokes": 12,
+    "meaning": "mediator; go-between"
+  },
+  "賠": {
+    "on": "バイ",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "compensation; indemnify"
+  },
+  "陪": {
+    "on": "バイ",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "obeisance; follow; accompany; attend on"
+  },
+  "伯": {
+    "on": "ハク",
+    "kun": "",
+    "strokes": 7,
+    "meaning": "chief; count; earl; uncle; Brazil"
+  },
+  "剥": {
+    "on": "ハク・ホク",
+    "kun": "へぐ・へずる・むく・むける・はがれる・はぐ・はげる・はがす",
+    "strokes": 10,
+    "meaning": "come off; peel; fade; discolor"
+  },
+  "舶": {
+    "on": "ハク",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "liner; ship"
+  },
+  "漠": {
+    "on": "バク",
+    "kun": "",
+    "strokes": 13,
+    "meaning": "vague; obscure; desert; wide"
+  },
+  "縛": {
+    "on": "バク",
+    "kun": "しばる",
+    "strokes": 16,
+    "meaning": "truss; arrest; bind; tie; restrain"
+  },
+  "箸": {
+    "on": "チョ・チャク",
+    "kun": "はし",
+    "strokes": 15,
+    "meaning": "chopsticks"
+  },
+  "鉢": {
+    "on": "ハチ・ハツ",
+    "kun": "",
+    "strokes": 13,
+    "meaning": "bowl; rice tub; pot; crown"
+  },
+  "伐": {
+    "on": "バツ・ハツ・カ・ボチ",
+    "kun": "きる・そむく・うつ",
+    "strokes": 6,
+    "meaning": "fell; strike; attack; punish"
+  },
+  "閥": {
+    "on": "バツ",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "clique; lineage; pedigree; faction; clan"
+  },
+  "鳩": {
+    "on": "キュウ・ク",
+    "kun": "はと・あつめる",
+    "strokes": 13,
+    "meaning": "pigeon; dove"
+  },
+  "伴": {
+    "on": "ハン・バン",
+    "kun": "ともなう",
+    "strokes": 7,
+    "meaning": "consort; accompany; bring with; companion"
+  },
+  "帆": {
+    "on": "ハン",
+    "kun": "ほ",
+    "strokes": 6,
+    "meaning": "sail"
+  },
+  "搬": {
+    "on": "ハン",
+    "kun": "",
+    "strokes": 13,
+    "meaning": "conveyor; carry; transport"
+  },
+  "斑": {
+    "on": "ハン",
+    "kun": "ふ・まだら",
+    "strokes": 12,
+    "meaning": "spot; blemish; speck; patches"
+  },
+  "氾": {
+    "on": "ハン",
+    "kun": "ひろがる",
+    "strokes": 5,
+    "meaning": "spread out; wide"
+  },
+  "汎": {
+    "on": "ハン・ブ・フウ・ホウ・ホン",
+    "kun": "ただよう・ひろい",
+    "strokes": 6,
+    "meaning": "pan-"
+  },
+  "班": {
+    "on": "ハン",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "squad; corps; unit; group"
+  },
+  "畔": {
+    "on": "ハン",
+    "kun": "あぜ・くろ・ほとり",
+    "strokes": 10,
+    "meaning": "paddy ridge; levee"
+  },
+  "繁": {
+    "on": "ハン",
+    "kun": "しげる・しげく",
+    "strokes": 16,
+    "meaning": "luxuriant; thick; overgrown; frequency; complexity; trouble"
+  },
+  "藩": {
+    "on": "ハン",
+    "kun": "",
+    "strokes": 18,
+    "meaning": "clan; enclosure"
+  },
+  "範": {
+    "on": "ハン",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "pattern; example; model"
+  },
+  "盤": {
+    "on": "バン",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "tray; shallow bowl; platter; tub; board; phonograph record"
+  },
+  "蛮": {
+    "on": "バン",
+    "kun": "えびす",
+    "strokes": 12,
+    "meaning": "barbarian"
+  },
+  "卑": {
+    "on": "ヒ",
+    "kun": "いやしい・いやしむ・いやしめる",
+    "strokes": 9,
+    "meaning": "lowly; base; vile; vulgar; despise"
+  },
+  "妃": {
+    "on": "ヒ",
+    "kun": "きさき",
+    "strokes": 6,
+    "meaning": "queen; princess"
+  },
+  "扉": {
+    "on": "ヒ",
+    "kun": "とびら",
+    "strokes": 12,
+    "meaning": "front door; title page; front page"
+  },
+  "披": {
+    "on": "ヒ",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "expose; open"
+  },
+  "泌": {
+    "on": "ヒツ・ヒ",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "ooze; flow; soak in; penetrate; secrete"
+  },
+  "碑": {
+    "on": "ヒ",
+    "kun": "いしぶみ",
+    "strokes": 14,
+    "meaning": "tombstone; monument"
+  },
+  "秘": {
+    "on": "ヒ",
+    "kun": "ひめる・ひそか・かくす",
+    "strokes": 10,
+    "meaning": "secret; conceal"
+  },
+  "罷": {
+    "on": "ヒ",
+    "kun": "まかり-・やめる",
+    "strokes": 15,
+    "meaning": "quit; stop; leave; withdraw; go"
+  },
+  "肥": {
+    "on": "ヒ",
+    "kun": "こえる・こえ・こやす・こやし・ふとる",
+    "strokes": 8,
+    "meaning": "fertilizer; get fat; fertile; manure; pamper"
+  },
+  "避": {
+    "on": "ヒ",
+    "kun": "さける・よける",
+    "strokes": 16,
+    "meaning": "evade; avoid; avert; ward off; shirk; shun"
+  },
+  "尾": {
+    "on": "ビ",
+    "kun": "お",
+    "strokes": 7,
+    "meaning": "tail; end; counter for fish; lower slope of mountain"
+  },
+  "微": {
+    "on": "ビ",
+    "kun": "かすか",
+    "strokes": 13,
+    "meaning": "delicate; minuteness; insignificance"
+  },
+  "眉": {
+    "on": "ビ・ミ",
+    "kun": "まゆ",
+    "strokes": 9,
+    "meaning": "eyebrow"
+  },
+  "膝": {
+    "on": "シツ",
+    "kun": "ひざ",
+    "strokes": 15,
+    "meaning": "knee; lap"
+  },
+  "肘": {
+    "on": "チュウ",
+    "kun": "ひじ",
+    "strokes": 7,
+    "meaning": "elbow; arm"
+  },
+  "姫": {
+    "on": "キ",
+    "kun": "ひめ・ひめ-",
+    "strokes": 10,
+    "meaning": "princess"
+  },
+  "紐": {
+    "on": "チュウ・ジュウ",
+    "kun": "ひも",
+    "strokes": 10,
+    "meaning": "string; cord; braid; lace; tape; strap; ribbon"
+  },
+  "俵": {
+    "on": "ヒョウ",
+    "kun": "たわら",
+    "strokes": 10,
+    "meaning": "bag; bale; sack; counter for bags"
+  },
+  "漂": {
+    "on": "ヒョウ",
+    "kun": "ただよう",
+    "strokes": 14,
+    "meaning": "drift; float (on liquid)"
+  },
+  "描": {
+    "on": "ビョウ",
+    "kun": "えがく・かく",
+    "strokes": 11,
+    "meaning": "sketch; compose; write; draw; paint"
+  },
+  "苗": {
+    "on": "ビョウ・ミョウ",
+    "kun": "なえ・なわ-",
+    "strokes": 8,
+    "meaning": "seedling; sapling; shoot"
+  },
+  "賓": {
+    "on": "ヒン",
+    "kun": "まろうど・したがう",
+    "strokes": 15,
+    "meaning": "V.I.P.; guest"
+  },
+  "頻": {
+    "on": "ヒン",
+    "kun": "しきりに",
+    "strokes": 17,
+    "meaning": "repeatedly; recur"
+  },
+  "敏": {
+    "on": "ビン",
+    "kun": "さとい",
+    "strokes": 10,
+    "meaning": "cleverness; agile; alert"
+  },
+  "扶": {
+    "on": "フ",
+    "kun": "たすける",
+    "strokes": 7,
+    "meaning": "aid; help; assist"
+  },
+  "敷": {
+    "on": "フ",
+    "kun": "しく・-しき",
+    "strokes": 15,
+    "meaning": "spread; pave; sit; promulgate"
+  },
+  "斧": {
+    "on": "フ",
+    "kun": "おの",
+    "strokes": 8,
+    "meaning": "ax; hatchet"
+  },
+  "腐": {
+    "on": "フ",
+    "kun": "くさる・-くさる・くされる・くされ・くさらす・くさす",
+    "strokes": 14,
+    "meaning": "rot; decay; sour"
+  },
+  "膚": {
+    "on": "フ",
+    "kun": "はだ",
+    "strokes": 15,
+    "meaning": "skin; body; grain; texture; disposition"
+  },
+  "譜": {
+    "on": "フ",
+    "kun": "",
+    "strokes": 19,
+    "meaning": "musical score; music; note; staff; table; genealogy"
+  },
+  "赴": {
+    "on": "フ",
+    "kun": "おもむく",
+    "strokes": 9,
+    "meaning": "proceed; get; become; tend"
+  },
+  "附": {
+    "on": "フ",
+    "kun": "つける・つく",
+    "strokes": 8,
+    "meaning": "affixed; attach; refer to; append"
+  },
+  "侮": {
+    "on": "ブ",
+    "kun": "あなどる・あなずる",
+    "strokes": 8,
+    "meaning": "scorn; despise; make light of; contempt"
+  },
+  "伏": {
+    "on": "フク",
+    "kun": "ふせる・ふす",
+    "strokes": 6,
+    "meaning": "prostrated; bend down; bow; cover; lay (pipes)"
+  },
+  "覆": {
+    "on": "フク",
+    "kun": "おおう・くつがえす・くつがえる",
+    "strokes": 18,
+    "meaning": "capsize; cover; shade; mantle; be ruined"
+  },
+  "沸": {
+    "on": "フツ",
+    "kun": "わく・わかす",
+    "strokes": 8,
+    "meaning": "seethe; boil; ferment; uproar; breed"
+  },
+  "墳": {
+    "on": "フン",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "tomb; mound"
+  },
+  "憤": {
+    "on": "フン",
+    "kun": "いきどおる",
+    "strokes": 15,
+    "meaning": "aroused; resent; be indignant; anger"
+  },
+  "紛": {
+    "on": "フン",
+    "kun": "まぎれる・-まぎれ・まぎらす・まぎらわす・まぎらわしい",
+    "strokes": 10,
+    "meaning": "distract; be mistaken for; go astray; divert"
+  },
+  "雰": {
+    "on": "フン",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "atmosphere; fog"
+  },
+  "丙": {
+    "on": "ヘイ",
+    "kun": "ひのえ",
+    "strokes": 5,
+    "meaning": "third class; 3rd; 3rd calendar sign"
+  },
+  "併": {
+    "on": "ヘイ",
+    "kun": "あわせる",
+    "strokes": 8,
+    "meaning": "join; get together; unite; collective"
+  },
+  "塀": {
+    "on": "ヘイ・ベイ",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "fence; wall; (kokuji)"
+  },
+  "弊": {
+    "on": "ヘイ",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "abuse; evil; vice; breakage"
+  },
+  "蔽": {
+    "on": "ヘイ・ヘツ・フツ",
+    "kun": "おおう・おおい",
+    "strokes": 15,
+    "meaning": "cover; shade; mantle; capsize; be ruined"
+  },
+  "陛": {
+    "on": "ヘイ",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "highness; steps (of throne)"
+  },
+  "癖": {
+    "on": "ヘキ",
+    "kun": "くせ・くせに",
+    "strokes": 18,
+    "meaning": "mannerism; habit; vice; trait; fault; kink"
+  },
+  "蔑": {
+    "on": "ベツ",
+    "kun": "ないがしろ・なみする・くらい・さげすむ",
+    "strokes": 14,
+    "meaning": "ignore; despise; neglect; ridicule"
+  },
+  "偏": {
+    "on": "ヘン",
+    "kun": "かたよる",
+    "strokes": 11,
+    "meaning": "partial; side; left-side radical; inclining; biased"
+  },
+  "編": {
+    "on": "ヘン",
+    "kun": "あむ・-あみ",
+    "strokes": 15,
+    "meaning": "compilation; knit; plait; braid; twist; editing; completed poem; part of a book"
+  },
+  "遍": {
+    "on": "ヘン",
+    "kun": "あまねく",
+    "strokes": 12,
+    "meaning": "everywhere; times; widely; generally"
+  },
+  "弁": {
+    "on": "ベン・ヘン",
+    "kun": "かんむり・わきまえる・わける・はなびら・あらそう",
+    "strokes": 5,
+    "meaning": "valve; petal; braid; speech; dialect; discrimination; dispose of; distinguish; conical cap"
+  },
+  "舗": {
+    "on": "ホ",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "shop; store; pave"
+  },
+  "穂": {
+    "on": "スイ",
+    "kun": "ほ",
+    "strokes": 15,
+    "meaning": "ear; ear (grain); head; crest (wave)"
+  },
+  "墓": {
+    "on": "ボ",
+    "kun": "はか",
+    "strokes": 13,
+    "meaning": "grave; tomb"
+  },
+  "慕": {
+    "on": "ボ",
+    "kun": "したう",
+    "strokes": 14,
+    "meaning": "pining; yearn for; love dearly; adore"
+  },
+  "倣": {
+    "on": "ホウ",
+    "kun": "ならう",
+    "strokes": 10,
+    "meaning": "emulate; imitate"
+  },
+  "俸": {
+    "on": "ホウ",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "stipend; salary"
+  },
+  "奉": {
+    "on": "ホウ・ブ",
+    "kun": "たてまつる・まつる・ほうずる",
+    "strokes": 8,
+    "meaning": "observance; offer; present; dedicate"
+  },
+  "峰": {
+    "on": "ホウ",
+    "kun": "みね・ね",
+    "strokes": 10,
+    "meaning": "summit; peak"
+  },
+  "縫": {
+    "on": "ホウ",
+    "kun": "ぬう",
+    "strokes": 16,
+    "meaning": "sew; stitch; embroider"
+  },
+  "胞": {
+    "on": "ホウ",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "placenta; sac; sheath"
+  },
+  "芳": {
+    "on": "ホウ",
+    "kun": "かんばしい",
+    "strokes": 7,
+    "meaning": "perfume; balmy; favorable; fragrant"
+  },
+  "蜂": {
+    "on": "ホウ",
+    "kun": "はち",
+    "strokes": 13,
+    "meaning": "bee; wasp; hornet"
+  },
+  "褒": {
+    "on": "ホウ",
+    "kun": "ほめる",
+    "strokes": 15,
+    "meaning": "praise; extol"
+  },
+  "邦": {
+    "on": "ホウ",
+    "kun": "くに",
+    "strokes": 7,
+    "meaning": "home country; country; Japan"
+  },
+  "飽": {
+    "on": "ホウ",
+    "kun": "あきる・あかす・あく",
+    "strokes": 13,
+    "meaning": "sated; tired of; bored; satiate"
+  },
+  "乏": {
+    "on": "ボウ",
+    "kun": "とぼしい・ともしい",
+    "strokes": 4,
+    "meaning": "destitution; scarce; limited"
+  },
+  "傍": {
+    "on": "ボウ",
+    "kun": "かたわら・わき・おか-・はた・そば",
+    "strokes": 12,
+    "meaning": "bystander; side; besides; while; nearby; third person"
+  },
+  "剖": {
+    "on": "ボウ",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "divide"
+  },
+  "妨": {
+    "on": "ボウ",
+    "kun": "さまたげる",
+    "strokes": 7,
+    "meaning": "disturb; prevent; hamper; obstruct"
+  },
+  "房": {
+    "on": "ボウ",
+    "kun": "ふさ",
+    "strokes": 8,
+    "meaning": "tassel; tuft; fringe; bunch; lock (hair); segment (orange); house; room"
+  },
+  "某": {
+    "on": "ボウ",
+    "kun": "それがし・なにがし",
+    "strokes": 9,
+    "meaning": "so-and-so; one; a certain; that person"
+  },
+  "冒": {
+    "on": "ボウ",
+    "kun": "おかす",
+    "strokes": 9,
+    "meaning": "risk; face; defy; dare; damage; assume (a name)"
+  },
+  "紡": {
+    "on": "ボウ",
+    "kun": "つむぐ",
+    "strokes": 10,
+    "meaning": "spinning"
+  },
+  "膨": {
+    "on": "ボウ",
+    "kun": "ふくらむ・ふくれる",
+    "strokes": 16,
+    "meaning": "swell; get fat; thick"
+  },
+  "謀": {
+    "on": "ボウ・ム",
+    "kun": "はかる・たばかる・はかりごと",
+    "strokes": 16,
+    "meaning": "conspire; cheat; impose on; plan; devise; scheme; have in mind; deceive"
+  },
+  "貌": {
+    "on": "ボウ・バク",
+    "kun": "かたち・かたどる",
+    "strokes": 14,
+    "meaning": "form; appearance; countenance"
+  },
+  "頬": {
+    "on": "キョウ",
+    "kun": "ほお・ほほ",
+    "strokes": 15,
+    "meaning": "cheeks; jaw"
+  },
+  "僕": {
+    "on": "ボク",
+    "kun": "しもべ",
+    "strokes": 14,
+    "meaning": "me; I (male); servant; manservant"
+  },
+  "墨": {
+    "on": "ボク",
+    "kun": "すみ",
+    "strokes": 14,
+    "meaning": "black ink; India ink; ink stick; Mexico"
+  },
+  "撲": {
+    "on": "ボク",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "slap; strike; hit; beat; tell; speak"
+  },
+  "朴": {
+    "on": "ボク",
+    "kun": "ほう・ほお・えのき",
+    "strokes": 6,
+    "meaning": "crude; simple; plain; docile"
+  },
+  "睦": {
+    "on": "ボク・モク",
+    "kun": "むつまじい・むつむ・むつぶ",
+    "strokes": 13,
+    "meaning": "intimate; friendly; harmonious"
+  },
+  "没": {
+    "on": "ボツ・モツ",
+    "kun": "おぼれる・しずむ・ない",
+    "strokes": 7,
+    "meaning": "drown; sink; hide; fall into; disappear; die"
+  },
+  "堀": {
+    "on": "クツ",
+    "kun": "ほり",
+    "strokes": 11,
+    "meaning": "ditch; moat; canal"
+  },
+  "奔": {
+    "on": "ホン",
+    "kun": "はしる",
+    "strokes": 8,
+    "meaning": "run; bustle"
+  },
+  "翻": {
+    "on": "ホン・ハン",
+    "kun": "ひるがえる・ひるがえす",
+    "strokes": 18,
+    "meaning": "flip; turn over; wave; flutter; change (mind)"
+  },
+  "凡": {
+    "on": "ボン・ハン",
+    "kun": "およそ・おうよそ・すべて",
+    "strokes": 3,
+    "meaning": "commonplace; ordinary; mediocre"
+  },
+  "盆": {
+    "on": "ボン",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "basin; lantern festival; tray"
+  },
+  "摩": {
+    "on": "マ",
+    "kun": "まする・さする・する",
+    "strokes": 15,
+    "meaning": "chafe; rub; polish; grind; scrape"
+  },
+  "磨": {
+    "on": "マ",
+    "kun": "みがく・する",
+    "strokes": 16,
+    "meaning": "grind; polish; scour; improve; brush (teeth)"
+  },
+  "魔": {
+    "on": "マ",
+    "kun": "",
+    "strokes": 21,
+    "meaning": "witch; demon; evil spirit"
+  },
+  "麻": {
+    "on": "マ・マア",
+    "kun": "あさ",
+    "strokes": 11,
+    "meaning": "hemp; flax; numb"
+  },
+  "昧": {
+    "on": "マイ・バイ",
+    "kun": "くらい・むさぼる",
+    "strokes": 9,
+    "meaning": "dark; foolish"
+  },
+  "幕": {
+    "on": "マク・バク",
+    "kun": "とばり",
+    "strokes": 13,
+    "meaning": "curtain; bunting; act of play"
+  },
+  "膜": {
+    "on": "マク",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "membrane"
+  },
+  "枕": {
+    "on": "チン・シン",
+    "kun": "まくら",
+    "strokes": 8,
+    "meaning": "pillow"
+  },
+  "又": {
+    "on": "ユウ",
+    "kun": "また・また-・またの-",
+    "strokes": 2,
+    "meaning": "or again; furthermore; on the other hand"
+  },
+  "抹": {
+    "on": "マツ",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "rub; paint; erase"
+  },
+  "慢": {
+    "on": "マン",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "ridicule; laziness"
+  },
+  "漫": {
+    "on": "マン",
+    "kun": "みだりに・そぞろ",
+    "strokes": 14,
+    "meaning": "cartoon; involuntarily; unrestrained; in spite of oneself; corrupt"
+  },
+  "魅": {
+    "on": "ミ",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "fascination; charm; bewitch"
+  },
+  "岬": {
+    "on": "コウ",
+    "kun": "みさき",
+    "strokes": 8,
+    "meaning": "headland; cape; spit; promontory"
+  },
+  "密": {
+    "on": "ミツ",
+    "kun": "ひそか",
+    "strokes": 11,
+    "meaning": "secrecy; density (pop); minuteness; carefulness"
+  },
+  "蜜": {
+    "on": "ミツ・ビツ",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "honey; nectar; molasses"
+  },
+  "妙": {
+    "on": "ミョウ・ビョウ",
+    "kun": "たえ",
+    "strokes": 7,
+    "meaning": "exquisite; strange; queer; mystery; miracle; excellent; delicate; charming"
+  },
+  "矛": {
+    "on": "ム・ボウ",
+    "kun": "ほこ",
+    "strokes": 5,
+    "meaning": "halberd; arms; festival float"
+  },
+  "霧": {
+    "on": "ム・ボウ・ブ",
+    "kun": "きり",
+    "strokes": 19,
+    "meaning": "fog; mist"
+  },
+  "婿": {
+    "on": "セイ",
+    "kun": "むこ",
+    "strokes": 12,
+    "meaning": "bridegroom; son-in-law"
+  },
+  "冥": {
+    "on": "メイ・ミョウ",
+    "kun": "くらい",
+    "strokes": 10,
+    "meaning": "dark"
+  },
+  "銘": {
+    "on": "メイ",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "inscription; signature (of artisan)"
+  },
+  "滅": {
+    "on": "メツ",
+    "kun": "ほろびる・ほろぶ・ほろぼす",
+    "strokes": 13,
+    "meaning": "destroy; ruin; overthrow; perish"
+  },
+  "免": {
+    "on": "メン",
+    "kun": "まぬかれる・まぬがれる",
+    "strokes": 8,
+    "meaning": "excuse; dismissal"
+  },
+  "麺": {
+    "on": "メン・ベン",
+    "kun": "むぎこ",
+    "strokes": 16,
+    "meaning": "noodles; wheat flour"
+  },
+  "模": {
+    "on": "モ・ボ",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "imitation; copy; mock"
+  },
+  "茂": {
+    "on": "モ",
+    "kun": "しげる",
+    "strokes": 8,
+    "meaning": "overgrown; grow thick; be luxuriant"
+  },
+  "妄": {
+    "on": "モウ・ボウ",
+    "kun": "みだりに",
+    "strokes": 6,
+    "meaning": "delusion; unnecessarily; without authority; reckless"
+  },
+  "猛": {
+    "on": "モウ",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "fierce; rave; rush; become furious; wildness; strength"
+  },
+  "盲": {
+    "on": "モウ",
+    "kun": "めくら",
+    "strokes": 8,
+    "meaning": "blind; blind man; ignoramus"
+  },
+  "耗": {
+    "on": "モウ・コウ",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "decrease"
+  },
+  "黙": {
+    "on": "モク・ボク",
+    "kun": "だまる・もだす",
+    "strokes": 15,
+    "meaning": "silence; become silent; stop speaking; leave as is"
+  },
+  "餅": {
+    "on": "ヘイ・ヒョウ",
+    "kun": "もち・もちい",
+    "strokes": 14,
+    "meaning": "mochi rice cake"
+  },
+  "紋": {
+    "on": "モン",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "family crest; figures"
+  },
+  "冶": {
+    "on": "ヤ",
+    "kun": "いる",
+    "strokes": 7,
+    "meaning": "melting; smelting"
+  },
+  "弥": {
+    "on": "ミ・ビ",
+    "kun": "や・いや・いよいよ・わたる",
+    "strokes": 8,
+    "meaning": "all the more; increasingly"
+  },
+  "矢": {
+    "on": "シ",
+    "kun": "や",
+    "strokes": 5,
+    "meaning": "dart; arrow"
+  },
+  "厄": {
+    "on": "ヤク",
+    "kun": "",
+    "strokes": 4,
+    "meaning": "unlucky; misfortune; bad luck; disaster"
+  },
+  "躍": {
+    "on": "ヤク",
+    "kun": "おどる",
+    "strokes": 21,
+    "meaning": "leap; dance; skip"
+  },
+  "柳": {
+    "on": "リュウ",
+    "kun": "やなぎ",
+    "strokes": 9,
+    "meaning": "willow"
+  },
+  "愉": {
+    "on": "ユ",
+    "kun": "たのしい・たのしむ",
+    "strokes": 12,
+    "meaning": "pleasure; happy; rejoice"
+  },
+  "唯": {
+    "on": "ユイ・イ",
+    "kun": "ただ",
+    "strokes": 11,
+    "meaning": "solely; only; merely; simply"
+  },
+  "幽": {
+    "on": "ユウ",
+    "kun": "ふかい・かすか・くらい・しろい",
+    "strokes": 9,
+    "meaning": "seclude; confine to a room; deep; profound; secluded; faint; dark; tranquil; calm"
+  },
+  "悠": {
+    "on": "ユウ",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "permanence; distant; long time; leisure"
+  },
+  "憂": {
+    "on": "ユウ",
+    "kun": "うれえる・うれい・うい・うき",
+    "strokes": 15,
+    "meaning": "melancholy; grieve; lament; be anxious; sad; unhappy"
+  },
+  "猶": {
+    "on": "ユウ・ユ",
+    "kun": "なお",
+    "strokes": 12,
+    "meaning": "furthermore; still; yet"
+  },
+  "裕": {
+    "on": "ユウ",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "abundant; rich; fertile"
+  },
+  "雄": {
+    "on": "ユウ",
+    "kun": "お-・おす・おん",
+    "strokes": 12,
+    "meaning": "masculine; male; hero; leader; superiority; excellence"
+  },
+  "誉": {
+    "on": "ヨ",
+    "kun": "ほまれ・ほめる",
+    "strokes": 13,
+    "meaning": "reputation; praise; honor; glory"
+  },
+  "妖": {
+    "on": "ヨウ",
+    "kun": "あやしい・なまめく・わざわい",
+    "strokes": 7,
+    "meaning": "attractive; bewitching; calamity"
+  },
+  "庸": {
+    "on": "ヨウ",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "commonplace; ordinary; employment"
+  },
+  "揚": {
+    "on": "ヨウ",
+    "kun": "あげる・-あげ・あがる",
+    "strokes": 12,
+    "meaning": "raise; elevate; hoist; praise; extol; fry in deep fat"
+  },
+  "揺": {
+    "on": "ヨウ",
+    "kun": "ゆれる・ゆる・ゆらぐ・ゆるぐ・ゆする・ゆさぶる・ゆすぶる・うごく",
+    "strokes": 12,
+    "meaning": "swing; shake; sway; rock; tremble; vibrate"
+  },
+  "擁": {
+    "on": "ヨウ",
+    "kun": "",
+    "strokes": 16,
+    "meaning": "hug; embrace; possess; protect; lead"
+  },
+  "窯": {
+    "on": "ヨウ",
+    "kun": "かま",
+    "strokes": 15,
+    "meaning": "kiln; oven; furnace"
+  },
+  "謡": {
+    "on": "ヨウ",
+    "kun": "うたい・うたう",
+    "strokes": 16,
+    "meaning": "song; sing; ballad; noh chanting"
+  },
+  "抑": {
+    "on": "ヨク",
+    "kun": "おさえる",
+    "strokes": 7,
+    "meaning": "repress; well; now; in the first place; push; shove; press; seal; do in spite of"
+  },
+  "欲": {
+    "on": "ヨク",
+    "kun": "ほっする・ほしい",
+    "strokes": 11,
+    "meaning": "longing; covetousness; greed; passion; desire; craving"
+  },
+  "沃": {
+    "on": "ヨウ・ヨク・オク",
+    "kun": "そそぐ",
+    "strokes": 7,
+    "meaning": "fertility"
+  },
+  "翼": {
+    "on": "ヨク",
+    "kun": "つばさ",
+    "strokes": 17,
+    "meaning": "wing; plane; flank"
+  },
+  "羅": {
+    "on": "ラ",
+    "kun": "うすもの",
+    "strokes": 19,
+    "meaning": "gauze; thin silk; Rome; arrange; spread out"
+  },
+  "裸": {
+    "on": "ラ",
+    "kun": "はだか",
+    "strokes": 13,
+    "meaning": "naked; nude; uncovered; partially clothed"
+  },
+  "酪": {
+    "on": "ラク",
+    "kun": "",
+    "strokes": 13,
+    "meaning": "dairy products; whey; broth; fruit juice"
+  },
+  "藍": {
+    "on": "ラン",
+    "kun": "あい",
+    "strokes": 18,
+    "meaning": "indigo"
+  },
+  "蘭": {
+    "on": "ラン・ラ",
+    "kun": "",
+    "strokes": 19,
+    "meaning": "orchid; Holland"
+  },
+  "吏": {
+    "on": "リ",
+    "kun": "",
+    "strokes": 6,
+    "meaning": "officer; an official"
+  },
+  "履": {
+    "on": "リ",
+    "kun": "はく",
+    "strokes": 15,
+    "meaning": "perform; complete; footgear; shoes; boots; put on (the feet)"
+  },
+  "璃": {
+    "on": "リ",
+    "kun": "",
+    "strokes": 15,
+    "meaning": "glassy; lapis lazuli"
+  },
+  "痢": {
+    "on": "リ",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "diarrhea"
+  },
+  "硫": {
+    "on": "リュウ",
+    "kun": "",
+    "strokes": 12,
+    "meaning": "sulphur"
+  },
+  "隆": {
+    "on": "リュウ",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "hump; high; noble; prosperity"
+  },
+  "竜": {
+    "on": "リュウ・リョウ・ロウ",
+    "kun": "たつ・いせ",
+    "strokes": 10,
+    "meaning": "dragon; imperial"
+  },
+  "龍": {
+    "on": "リュウ・リョウ・ロウ",
+    "kun": "たつ",
+    "strokes": 16,
+    "meaning": "dragon; imperial"
+  },
+  "慮": {
+    "on": "リョ",
+    "kun": "おもんぱくる・おもんぱかる",
+    "strokes": 15,
+    "meaning": "prudence; thought; concern; consider; deliberate; fear"
+  },
+  "虜": {
+    "on": "リョ・ロ",
+    "kun": "とりこ・とりく",
+    "strokes": 13,
+    "meaning": "captive; barbarian; low epithet for the enemy"
+  },
+  "猟": {
+    "on": "リョウ",
+    "kun": "かり・かる",
+    "strokes": 11,
+    "meaning": "game-hunting; shooting; game; bag"
+  },
+  "糧": {
+    "on": "リョウ・ロウ",
+    "kun": "かて",
+    "strokes": 18,
+    "meaning": "provisions; food; bread"
+  },
+  "陵": {
+    "on": "リョウ",
+    "kun": "みささぎ",
+    "strokes": 11,
+    "meaning": "mausoleum; imperial tomb; mound; hill"
+  },
+  "倫": {
+    "on": "リン",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "ethics; companion"
+  },
+  "厘": {
+    "on": "リン",
+    "kun": "",
+    "strokes": 9,
+    "meaning": "rin; 1/10 sen; 1/10 bu"
+  },
+  "臨": {
+    "on": "リン",
+    "kun": "のぞむ",
+    "strokes": 18,
+    "meaning": "look to; face; meet; confront; attend; call on"
+  },
+  "瑠": {
+    "on": "ル・リュウ",
+    "kun": "",
+    "strokes": 14,
+    "meaning": "lapis lazuli"
+  },
+  "累": {
+    "on": "ルイ",
+    "kun": "",
+    "strokes": 11,
+    "meaning": "accumulate; involvement; trouble; tie up; continually"
+  },
+  "鈴": {
+    "on": "レイ・リン",
+    "kun": "すず",
+    "strokes": 13,
+    "meaning": "small bell; buzzer"
+  },
+  "隷": {
+    "on": "レイ",
+    "kun": "したがう・しもべ",
+    "strokes": 16,
+    "meaning": "slave; servant; prisoner; criminal; follower"
+  },
+  "零": {
+    "on": "レイ",
+    "kun": "ぜろ・こぼす・こぼれる",
+    "strokes": 13,
+    "meaning": "zero; spill; overflow; nothing; cipher"
+  },
+  "霊": {
+    "on": "レイ・リョウ",
+    "kun": "たま",
+    "strokes": 15,
+    "meaning": "spirits; soul"
+  },
+  "麗": {
+    "on": "レイ",
+    "kun": "うるわしい・うららか",
+    "strokes": 19,
+    "meaning": "lovely; beautiful; graceful; resplendent"
+  },
+  "暦": {
+    "on": "レキ・リャク",
+    "kun": "こよみ",
+    "strokes": 14,
+    "meaning": "calendar; almanac"
+  },
+  "劣": {
+    "on": "レツ",
+    "kun": "おとる",
+    "strokes": 6,
+    "meaning": "inferiority; be inferior to; be worse"
+  },
+  "烈": {
+    "on": "レツ",
+    "kun": "はげしい",
+    "strokes": 10,
+    "meaning": "ardent; violent; vehement; furious; severe; extreme"
+  },
+  "裂": {
+    "on": "レツ",
+    "kun": "さく・さける・-ぎれ",
+    "strokes": 12,
+    "meaning": "split; rend; tear"
+  },
+  "簾": {
+    "on": "レン",
+    "kun": "すだれ・す",
+    "strokes": 19,
+    "meaning": "bamboo screen; rattan blind"
+  },
+  "錬": {
+    "on": "レン",
+    "kun": "ねる",
+    "strokes": 16,
+    "meaning": "tempering; refine; drill; train; polish"
+  },
+  "呂": {
+    "on": "ロ・リョ",
+    "kun": "せぼね",
+    "strokes": 7,
+    "meaning": "spine; backbone"
+  },
+  "炉": {
+    "on": "ロ",
+    "kun": "いろり",
+    "strokes": 8,
+    "meaning": "hearth; furnace; kiln; reactor"
+  },
+  "賂": {
+    "on": "ロ",
+    "kun": "まいない・まいなう",
+    "strokes": 13,
+    "meaning": "bribe"
+  },
+  "露": {
+    "on": "ロ・ロウ",
+    "kun": "つゆ",
+    "strokes": 21,
+    "meaning": "dew; tears; expose; Russia"
+  },
+  "弄": {
+    "on": "ロウ・ル",
+    "kun": "いじくる・ろうする・いじる・ひねくる・たわむれる・もてあそぶ",
+    "strokes": 7,
+    "meaning": "play with; tamper; trifle with"
+  },
+  "朗": {
+    "on": "ロウ",
+    "kun": "ほがらか・あきらか",
+    "strokes": 10,
+    "meaning": "melodious; clear; bright; serene; cheerful"
+  },
+  "楼": {
+    "on": "ロウ",
+    "kun": "たかどの",
+    "strokes": 13,
+    "meaning": "watchtower; lookout; high building"
+  },
+  "浪": {
+    "on": "ロウ",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "wandering; waves; billows; reckless; unrestrained"
+  },
+  "漏": {
+    "on": "ロウ",
+    "kun": "もる・もれる・もらす",
+    "strokes": 14,
+    "meaning": "leak; escape; time"
+  },
+  "狼": {
+    "on": "ロウ",
+    "kun": "おおかみ",
+    "strokes": 10,
+    "meaning": "wolf"
+  },
+  "郎": {
+    "on": "ロウ・リョウ",
+    "kun": "おとこ",
+    "strokes": 9,
+    "meaning": "son; counter for sons"
+  },
+  "麓": {
+    "on": "ロク",
+    "kun": "ふもと",
+    "strokes": 19,
+    "meaning": "foot of a mountain"
+  },
+  "論": {
+    "on": "ロン",
+    "kun": "あげつらう",
+    "strokes": 15,
+    "meaning": "argument; discourse"
+  },
+  "賄": {
+    "on": "ワイ",
+    "kun": "まかなう",
+    "strokes": 13,
+    "meaning": "bribe; board; supply; finance"
+  },
+  "脇": {
+    "on": "キョウ",
+    "kun": "わき・わけ",
+    "strokes": 10,
+    "meaning": "armpit; the other way; another place; flank; supporting role"
+  },
+  "惑": {
+    "on": "ワク",
+    "kun": "まどう",
+    "strokes": 12,
+    "meaning": "beguile; delusion; perplexity"
+  },
+  "椀": {
+    "on": "ワン",
+    "kun": "はち",
+    "strokes": 12,
+    "meaning": "wooden or lacquered bowl"
+  },
+  "湾": {
+    "on": "ワン",
+    "kun": "いりえ",
+    "strokes": 12,
+    "meaning": "gulf; bay; inlet"
+  },
+  "傲": {
+    "on": "ゴウ",
+    "kun": "おごる・あなどる",
+    "strokes": 13,
+    "meaning": "be proud"
+  },
+  "刹": {
+    "on": "セチ・セツ・サツ",
+    "kun": "",
+    "strokes": 8,
+    "meaning": "temple"
+  },
+  "哺": {
+    "on": "ホ",
+    "kun": "はぐくむ・ふくむ",
+    "strokes": 10,
+    "meaning": "nurse; suckle"
+  },
+  "喩": {
+    "on": "ユ",
+    "kun": "たとえる・さとす",
+    "strokes": 12,
+    "meaning": "metaphor; compare"
+  },
+  "嗅": {
+    "on": "キュウ",
+    "kun": "かぐ",
+    "strokes": 13,
+    "meaning": "smell; sniff; scent"
+  },
+  "嘲": {
+    "on": "チョウ・トウ",
+    "kun": "あざける",
+    "strokes": 15,
+    "meaning": "ridicule; insult"
+  },
+  "毀": {
+    "on": "キ",
+    "kun": "こぼつ・こわす・こぼれる・こわれる・そしる・やぶる",
+    "strokes": 13,
+    "meaning": "break; destroy; censure; be chipped; be scratched; be broken; be ruined"
+  },
+  "奢": {
+    "on": "シャ",
+    "kun": "おごる・おごり",
+    "strokes": 12,
+    "meaning": "extravagance; luxury"
+  },
+  "彙": {
+    "on": "イ",
+    "kun": "はりねずみ",
+    "strokes": 13,
+    "meaning": "same kind; collect; classify; category; hedgehog"
+  },
+  "慄": {
+    "on": "リツ",
+    "kun": "ふるえる・おそれる・おののく",
+    "strokes": 13,
+    "meaning": "fear"
+  },
+  "憬": {
+    "on": "ケイ",
+    "kun": "あこがれる",
+    "strokes": 15,
+    "meaning": "yearn for; aspire to; admire"
+  },
+  "拉": {
+    "on": "ラツ・ラ・ロウ",
+    "kun": "らっする・ひしぐ・くだく",
+    "strokes": 8,
+    "meaning": "Latin; kidnap; crush"
+  },
+  "捏": {
+    "on": "ネツ・テツ・ネチ",
+    "kun": "こねる・ねる・つくねる",
+    "strokes": 10,
+    "meaning": "knead; mix"
+  },
+  "摯": {
+    "on": "シ",
+    "kun": "いたる・つかむ・にえ",
+    "strokes": 15,
+    "meaning": "gift; seriousness"
+  },
+  "棘": {
+    "on": "キョク",
+    "kun": "いばら・とげ",
+    "strokes": 12,
+    "meaning": "thorn; splinter; spine; biting words; briers"
+  },
+  "鬱": {
+    "on": "ウツ",
+    "kun": "うっする・ふさぐ・しげる",
+    "strokes": 29,
+    "meaning": "gloom; depression; melancholy; luxuriant"
+  },
+  "炒": {
+    "on": "ソウ・ショウ",
+    "kun": "いる・いためる",
+    "strokes": 8,
+    "meaning": "broil; parch; roast; fry"
+  },
+  "瘍": {
+    "on": "ヨウ",
+    "kun": "かさ",
+    "strokes": 14,
+    "meaning": "swelling; boil; tumor"
+  },
+  "籠": {
+    "on": "ロウ・ル",
+    "kun": "かご・こめる・こもる・こむ",
+    "strokes": 22,
+    "meaning": "basket; devote oneself; seclude oneself; cage; coop; implied"
+  },
+  "緻": {
+    "on": "チ",
+    "kun": "こまかい",
+    "strokes": 16,
+    "meaning": "fine (i.e. not coarse)"
+  },
+  "羞": {
+    "on": "シュウ",
+    "kun": "はじる・すすめる・はずかしい",
+    "strokes": 11,
+    "meaning": "feel ashamed"
+  },
+  "貪": {
+    "on": "タン・ドン・トン",
+    "kun": "むさぼる",
+    "strokes": 11,
+    "meaning": "covet; indulge in"
+  },
+  "踪": {
+    "on": "ソウ・ショウ",
+    "kun": "あと",
+    "strokes": 15,
+    "meaning": "remains; clue; footprint"
+  },
+  "辣": {
+    "on": "ラツ",
+    "kun": "からい",
+    "strokes": 14,
+    "meaning": "pungent; spicy; harsh; cruel; severe"
+  },
+  "錮": {
+    "on": "コ",
+    "kun": "ふさぐ",
+    "strokes": 16,
+    "meaning": "confinement; to tie"
+  },
+  "謁": {
+    "on": "エツ",
+    "kun": "まみえる",
+    "strokes": 15,
+    "meaning": "audience; audience with a ruler"
+  },
+  "朕": {
+    "on": "チン",
+    "kun": "",
+    "strokes": 10,
+    "meaning": "imperial we"
+  }
+}

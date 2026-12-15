@@ -28,9 +28,12 @@ import { matchesVocabulary, vocabularySearchPlaceholder } from "./vocabularySear
 import supplementalGrammarExamples from "./grammarSupplementalExamples.js";
 import MockExam from "./MockExam.jsx";
 import ReadingPractice from "./ReadingPractice.jsx";
+import { vocabularyExamples } from './vocabularyExamples.js';
 import ListeningPractice from './ListeningPractice.jsx';
 import Practice from "./Practice.jsx";
 const AwsApp = React.lazy(() => import("./AwsApp.jsx"));
+const N1App = React.lazy(() => import('./N1App.jsx'));
+const N4App = React.lazy(() => import('./N4App.jsx'));
 import StudyControlsHost from "./StudyControlsHost.jsx";
 import StudyAccess from "./StudyAccess.jsx";
 import StudyLoading from './StudyLoading.jsx';
@@ -158,6 +161,7 @@ function GrammarDetails({ card, showReadings, showKanji, showMyanmar, showJapane
 
 function Flashcard({
   card,
+  practiceMode = false,
   showReadings,
   showKanji,
   showMyanmar,
@@ -176,6 +180,25 @@ function Flashcard({
       </p>
       <GrammarDetails card={card} showReadings={showReadings} showKanji={showKanji} showMyanmar={showMyanmar} showJapanese={showJapanese} showMoreButton />
     </div>
+  );
+  if (practiceMode) return (
+    <button
+      type="button"
+      className={`flashcard vocab-card vocab-practice-card ${flipped ? "flipped" : ""}`}
+      onClick={() => setFlipped((value) => !value)}
+      aria-label={flipped ? "Show vocabulary" : "Show Myanmar meaning"}
+      aria-pressed={flipped}
+    >
+      <span className="flash-inner">
+        <span className="face front" aria-hidden={flipped}>
+          {chapterLabel && <span className="chapter-tag">{chapterTitle(chapterLabel, showMyanmar, showReadings, showJapanese, showKanji)}</span>}
+          <strong lang="ja">{display(card.term)}</strong>
+        </span>
+        <span className="face back" aria-hidden={!flipped}>
+          {flipped && <span className="meaning" lang="my">{card.meaning}</span>}
+        </span>
+      </span>
+    </button>
   );
   return (
     <button
@@ -204,6 +227,10 @@ function Flashcard({
           )}
         </span>
         <span className="face back">
+          {Array.isArray(card.examples) ? vocabularyExamples(card).map((example, index) => <React.Fragment key={index}>
+            <span className="example" lang="ja">{display(example.japanese)}</span>
+            {showMyanmar && example.myanmar && <span className="mm sentence" lang="my">{example.myanmar}</span>}
+          </React.Fragment>) : <>
           <span className="label" data-japanese>
             Japanese Example
           </span>
@@ -224,6 +251,7 @@ function Flashcard({
           {!card.generated && (
             <span className="source-note">Example from your Word study file</span>
           )}
+          </>}
         </span>
       </span>
     </button>
@@ -245,12 +273,10 @@ function VocabularyBook({ entries, showReadings, showKanji, showMyanmar, showJap
             {showMyanmar && <span lang="my">{card.meaning}</span>}
           </p>
           {card.studyTab === "Grammar" ? <GrammarDetails card={card} showReadings={showReadings} showKanji={showKanji} showMyanmar={showMyanmar} showJapanese={showJapanese} showExamples={showExamples} /> : <>
-          {showExamples && showJapanese && card.exampleJapanese && (
-            <p className="book-example" lang="ja">e.g. {vocabularyText(card.exampleJapanese,showReadings,showKanji)}</p>
-          )}
-          {showExamples && showMyanmar && card.exampleMyanmar && (
-            <p className="book-translation" lang="my">{card.exampleMyanmar}</p>
-          )}
+          {showExamples && vocabularyExamples(card).map((example, index) => <React.Fragment key={index}>
+            {showJapanese && example.japanese && <p className="book-example" lang="ja">e.g. {vocabularyText(example.japanese,showReadings,showKanji)}</p>}
+            {showMyanmar && example.myanmar && <p className="book-translation" lang="my">{example.myanmar}</p>}
+          </React.Fragment>)}
           </>}
           {manageMode && isEditor && (
             <div className="item-actions">
@@ -516,9 +542,14 @@ const baseStudyTabs = [
 ];
 
 function App({ level }) {
+  const cloud = useCloudContent(level);
+  return <StudyDashboard level={level} cloud={cloud} />;
+}
+
+export function StudyDashboard({ level, cloud }) {
   const account=useContext(StudyAccountContext);
   const canView=(subject,tab)=>account?.canViewTab?account.canViewTab(subject,tab):true;
-  const studyTabs = (level === "n3" ? ["Vocab", "Grammar", "Kanji", "Listening", "Reading", "Mock exam", "Practice"] : baseStudyTabs).filter(tab=>canView(level,tab));
+  const studyTabs = (level === "n3" ? ["Vocab", "Grammar", "Kanji", "Listening", "Reading", "Mock exam", "Practice"] : level === "n4" ? ["Vocab", "Grammar", "Kanji"] : level === "n1" ? ["Vocab", "Kanji"] : baseStudyTabs).filter(tab=>canView(level,tab));
   const studyRoutes = routesForLevel(level);
   useEffect(() => { document.title = `JLPT ${level.toUpperCase()}`; }, [level]);
   useEffect(() => {
@@ -565,7 +596,7 @@ function App({ level }) {
     setTab("vocabulary");
     setEditor(null);
     setDeleteType(null);
-    setShowReadings(["Grammar", "Kanji"].includes(studyTab) || (level === "n3" && studyTab === "Vocab"));
+    setShowReadings(["Grammar", "Kanji"].includes(studyTab) || (["n1", "n3", "n4"].includes(level) && studyTab === "Vocab"));
     setShowKanji(true);
     setShowKanjiReadings(studyTab === "Kanji");
     if (["Grammar", "Kanji"].includes(studyTab)) {
@@ -588,7 +619,7 @@ function App({ level }) {
   const bookMode = (studyTab === "Kanji" ? kanjiMode : studyTab === "Grammar" ? grammarMode : vocabMode) === "book";
   const setStudyMode = studyTab === "Kanji" ? setKanjiMode : studyTab === "Grammar" ? setGrammarMode : setVocabMode;
   const [showKanji, setShowKanji] = useState(true);
-  const [showReadings, setShowReadings] = useState(() => ["Grammar", "Kanji"].includes(studyTab) || (level === "n3" && studyTab === "Vocab"));
+  const [showReadings, setShowReadings] = useState(() => ["Grammar", "Kanji"].includes(studyTab) || (["n1", "n3", "n4"].includes(level) && studyTab === "Vocab"));
   const [showKanjiReadings, setShowKanjiReadings] = useState(true);
   const [showKakikata, setShowKakikata] = useState(() => {
     if (["Grammar", "Kanji"].includes(studyTab)) return true;
@@ -618,7 +649,6 @@ function App({ level }) {
   const [positionMode, setPositionMode] = useState(false);
   const [exerciseSectionId, setExerciseSectionId] = useState(null);
   const [chapterExerciseScope, setChapterExerciseScope] = useState("");
-  const cloud = useCloudContent(level);
   const { content, updateContent: setContent } = cloud;
   const chapters = content.baselineChapters;
   const kanjiChapterOptions = getKanjiChapterOptions(content.baselineKanjiChapters);
@@ -1019,9 +1049,9 @@ function App({ level }) {
           </p><StudyAccountControls /></div>
           <h1>JLPT {level.toUpperCase()}</h1>
           <nav className="level-switch" aria-label="JLPT level">
-            {["n3", "n2", "aws"].filter(item=>Object.keys(routesForLevel(item)).some(tab=>canView(item,tab))).map((item) => <a key={item} href={canView(item,studyTab)&&routesForLevel(item)[studyTab] || Object.entries(routesForLevel(item)).find(([tab])=>canView(item,tab))?.[1]} aria-current={item === level ? "page" : undefined}>{item === "aws" ? "AWS" : `JLPT ${item.toUpperCase()}`}</a>)}
+            {["n4", "n3", "n2", "n1", "aws"].filter(item=>Object.keys(routesForLevel(item)).some(tab=>canView(item,tab))).map((item) => <a key={item} href={canView(item,studyTab)&&routesForLevel(item)[studyTab] || Object.entries(routesForLevel(item)).find(([tab])=>canView(item,tab))?.[1]} aria-current={item === level ? "page" : undefined}>{item === "aws" ? "AWS" : `JLPT ${item.toUpperCase()}`}</a>)}
           </nav>
-          <p className="subtitle">Japanese · Myanmar · flashcards by chapter</p>
+          <p className="subtitle">{level === 'n1' ? 'Kanji Master · Speed Master · study by chapter' : 'Japanese · Myanmar · flashcards by chapter'}</p>
         </div>
         {cloud.isEditor && <fieldset className="content-actions" aria-label="Manage study content" disabled={!cloud.canEdit}>
           {["Vocab", "Grammar", "Kanji"].includes(studyTab) ? <>
@@ -1264,7 +1294,7 @@ function App({ level }) {
                       <section className="cards">
                         {vocabResults.map(({ card, chapter }, i) => (
                           <div className={`managed-item card-layout-${card.layout || "standard"} search-hit`} key={`${chapter.id}-${card._id ?? card.term}-${i}`}>
-                            <Flashcard card={card} showReadings={showReadings} showKanji={showKanji} showMyanmar={showMyanmar} showJapanese={showJapanese} chapterLabel={chapter.title} />
+                            <Flashcard practiceMode={level === "n3" && studyTab === "Vocab"} card={card} showReadings={showReadings} showKanji={showKanji} showMyanmar={showMyanmar} showJapanese={showJapanese} chapterLabel={chapter.title} />
                             {manageMode && cloud.isEditor && (
                               <div className="item-actions">
                                 <button type="button" onClick={() => openEditor("card", "edit", card)}>Edit</button>
@@ -1316,7 +1346,7 @@ function App({ level }) {
                           <section className="cards">
                             {sectionCards.map(({ card }, i) => (
                               <div className={`managed-item card-layout-${card.layout || "standard"}`} key={card._id}>
-                                <Flashcard card={card} showReadings={showReadings} showKanji={showKanji} showMyanmar={showMyanmar} showJapanese={showJapanese} />
+                                <Flashcard practiceMode={level === "n3" && studyTab === "Vocab"} card={card} showReadings={showReadings} showKanji={showKanji} showMyanmar={showMyanmar} showJapanese={showJapanese} />
                                 {positionMode && !shuffleVocabulary && cloud.isEditor && (
                                   <div className="card-position-actions" role="group" aria-label={`Position of ${card.term}`}>
                                     <button type="button" disabled={i === 0} onClick={() => moveCard(card._id, -1)} aria-label={`Move ${card.term} backward`}>
@@ -1390,6 +1420,7 @@ function App({ level }) {
               isActive={studyTab === "Kanji"}
               showJapanese={showJapanese}
               mode={kanjiMode}
+              practiceMode={level === "n3"}
               allExercises={allExercises}
               showMyanmar={showMyanmar}
               showReadings={showReadings} showKanji={showKanji}
@@ -1424,7 +1455,7 @@ function App({ level }) {
                 <section className="cards">
                   {customCardsByTab[label].map((card) => (
                     <div className={`managed-item card-layout-${card.layout || "standard"}`} key={card._id}>
-                      <Flashcard card={card} showReadings={showReadings} showKanji={showKanji} showMyanmar={showMyanmar} showJapanese={showJapanese} />
+                      <Flashcard practiceMode={level === "n3" && studyTab === "Vocab"} card={card} showReadings={showReadings} showKanji={showKanji} showMyanmar={showMyanmar} showJapanese={showJapanese} />
                       {manageMode && cloud.isEditor && (
                         <div className="item-actions">
                           <button type="button" onClick={() => openEditor("card", "edit", card)}>Edit</button>
@@ -1484,7 +1515,7 @@ function App({ level }) {
           <div className="controls-panel" id="study-controls-panel">
             <p className="controls-title">Study View</p>
               <div className="vocab-mode-switch" role="group" aria-label={`${studyTab} display mode`}>
-                <button type="button" aria-pressed={!bookMode} onClick={() => setStudyMode("card")}>Card mode</button>
+                <button type="button" aria-pressed={!bookMode} onClick={() => setStudyMode("card")}>{studyTab === "Vocab" || (level === "n3" && studyTab === "Kanji") ? "Practice mode" : "Card mode"}</button>
                 <button type="button" aria-pressed={bookMode} onClick={() => setStudyMode("book")}>Book mode</button>
               </div>
             <button
@@ -1538,10 +1569,10 @@ function App({ level }) {
                 Example sentences <span>{showBookExamples ? "Shown" : "Hidden"}</span>
               </button>
             )}
-            {studyTab === "Kanji" && <button type="button" aria-pressed={showKakikata} onClick={() => setShowKakikata(value => !value)}>
+            {studyTab === "Kanji" && !(level === "n3" && !bookMode) && <button type="button" aria-pressed={showKakikata} onClick={() => setShowKakikata(value => !value)}>
               Kakikata <span>{showKakikata ? "ON" : "OFF"}</span>
             </button>}
-            {studyTab === "Kanji" && (
+            {studyTab === "Kanji" && !(level === "n3" && !bookMode) && (
               <button
                 type="button"
                 aria-pressed={showKanjiReadings}
@@ -1570,8 +1601,9 @@ function App({ level }) {
     </main>
   );
 }
-createRoot(document.getElementById("root")).render(
+const rootElement = document.getElementById('root');
+if (rootElement) createRoot(rootElement).render(
   <React.StrictMode>
-    <StudyAccess><React.Suspense fallback={<StudyLoading phase="content" />}>{levelFromPath(window.location.pathname) === "aws" ? <AwsApp /> : <App level={levelFromPath(window.location.pathname)} />}</React.Suspense></StudyAccess>
+    <StudyAccess><React.Suspense fallback={<StudyLoading phase="content" />}>{levelFromPath(window.location.pathname) === "aws" ? <AwsApp /> : levelFromPath(window.location.pathname) === "n4" ? <N4App Dashboard={StudyDashboard} /> : levelFromPath(window.location.pathname) === "n1" ? <N1App Dashboard={StudyDashboard} /> : <App level={levelFromPath(window.location.pathname)} />}</React.Suspense></StudyAccess>
   </React.StrictMode>,
 );

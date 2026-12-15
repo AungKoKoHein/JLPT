@@ -6,10 +6,16 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "node --test scripts/*.test.mjs",
+    "test:n1:browser": "node scripts/n1-study-browser.mjs",
+    "build:n1:catalog": "python scripts/build-n1-catalog.py",
+    "audit:aws": "node scripts/audit-aws-platform.mjs",
+    "test:aws:browser": "node scripts/aws-platform-browser.mjs",
+    "audit:aws:languages": "node scripts/audit-aws-study-translations.mjs",
+    "test:aws:languages:browser": "node scripts/aws-language-browser.mjs",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "dev": "vite",
-    "prebuild": "node scripts/practice-furigana.test.mjs",
+    "prebuild": "node scripts/practice-furigana.test.mjs && node scripts/audit-aws-study-translations.mjs --check",
     "build": "vite build",
     "preview": "vite preview"
   },

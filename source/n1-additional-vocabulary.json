@@ -1,0 +1,59 @@
+[
+  {
+    "chapterId": "n1-speed-master-07",
+    "card": {
+      "id": "n1-speed-master-07-p28-reviewed-1",
+      "sourceTerm": "意気込みを語る",
+      "term": "意気込みを語る",
+      "meaning": "စိတ်အားထက်သန်မှုကို ပြောပြသည်",
+      "generated": true,
+      "exampleJapanese": "",
+      "exampleMyanmar": "",
+      "sourceReferences": [
+        {
+          "book": "N1 Speed Master Vocab",
+          "page": 28,
+          "pdfPage": 29
+        }
+      ]
+    }
+  },
+  {
+    "chapterId": "n1-speed-master-36",
+    "card": {
+      "id": "n1-speed-master-36-p94-reviewed-1",
+      "sourceTerm": "パソコンに取り込む",
+      "term": "パソコンに取り込む",
+      "meaning": "ကွန်ပျူတာထဲသို့ ဒေတာကို ထည့်သွင်းသည်",
+      "generated": true,
+      "exampleJapanese": "",
+      "exampleMyanmar": "",
+      "sourceReferences": [
+        {
+          "book": "N1 Speed Master Vocab",
+          "page": 94,
+          "pdfPage": 95
+        }
+      ]
+    }
+  },
+  {
+    "chapterId": "n1-speed-master-60",
+    "card": {
+      "id": "n1-speed-master-60-p148-reviewed-1",
+      "sourceTerm": "腰が低い",
+      "term": "腰が低い",
+      "meaning": "နှိမ့်ချ၍ ယဉ်ကျေးသော သဘောထားရှိသည်",
+      "generated": true,
+      "exampleJapanese": "",
+      "exampleMyanmar": "",
+      "sourceReferences": [
+        {
+          "book": "N1 Speed Master Vocab",
+          "page": 148,
+          "pdfPage": 149
+        }
+      ]
+    }
+  }
+]

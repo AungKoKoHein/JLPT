@@ -40,7 +40,7 @@
           "mode": { ".validate": "newData.val() === 'all' || newData.val() === 'selected'" },
           "tabs": {
             ".validate": "newData.hasChildren()",
-            "$tab": { ".validate": "newData.isBoolean() && ($tab === 'n3-vocab' || $tab === 'n3-grammar' || $tab === 'n3-kanji' || $tab === 'n3-listening' || $tab === 'n3-reading' || $tab === 'n3-mock-exam' || $tab === 'n3-practice' || $tab === 'n2-vocab' || $tab === 'n2-grammar' || $tab === 'n2-kanji' || $tab === 'n2-reading' || $tab === 'n2-mock-exam' || $tab === 'aws-part-1' || $tab === 'aws-part-2' || $tab === 'aws-part-3' || $tab === 'aws-part-4' || $tab === 'aws-practice' || $tab === 'aws-mock-exam')" }
+            "$tab": { ".validate": "newData.isBoolean() && ($tab === 'n1-vocab' || $tab === 'n1-kanji' || $tab === 'n1' || $tab === 'n3-vocab' || $tab === 'n3-grammar' || $tab === 'n3-kanji' || $tab === 'n3-listening' || $tab === 'n3-reading' || $tab === 'n3-mock-exam' || $tab === 'n3-practice' || $tab === 'n2-vocab' || $tab === 'n2-grammar' || $tab === 'n2-kanji' || $tab === 'n2-reading' || $tab === 'n2-mock-exam' || $tab === 'aws-part-1' || $tab === 'aws-part-2' || $tab === 'aws-part-3' || $tab === 'aws-part-4' || $tab === 'aws-service-guide' || $tab === 'aws-architecture-diagrams' || $tab === 'aws-hands-on-labs' || $tab === 'aws-practice' || $tab === 'aws-mock-exam')" }
           },
           "$other": { ".validate": false }
         }
@@ -99,6 +99,19 @@
           "$other": {
             ".validate": false
           }
+        }
+      }
+    },
+    "practicePresence": {
+      ".read": "auth != null && auth.token.auth_time * 1000 > now - 604800000 && (root.child('editors').child(auth.uid).val() === true || root.child('practiceAdmins').child(auth.uid).val() === true)",
+      "$uid": {
+        ".write": "auth != null && auth.token.auth_time * 1000 > now - 604800000 && (root.child('editors').child(auth.uid).val() === true || root.child('practiceAdmins').child(auth.uid).val() === true) && !newData.exists()",
+        "$connection": {
+          ".write": "auth != null && auth.token.auth_time * 1000 > now - 604800000 && auth.uid === $uid && (!newData.exists() || root.child('practiceUsers').child(auth.uid).child('active').val() === true)",
+          ".validate": "newData.hasChildren(['online', 'lastSeen'])",
+          "online": { ".validate": "newData.isBoolean()" },
+          "lastSeen": { ".validate": "newData.isNumber() && newData.val() === now" },
+          "$other": { ".validate": false }
         }
       }
     },

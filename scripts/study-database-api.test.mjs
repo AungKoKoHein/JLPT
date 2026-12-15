@@ -56,6 +56,19 @@ test('transaction versions and conflicts survive the relay unchanged', async () 
   assert.deepEqual(res.body, { sessionId: 'other' });
 });
 
+test('presence paths work through compatibility mode while Firebase still authorizes them', async () => {
+  for (const path of ['practicePresence', 'practicePresence/viewer', 'practicePresence/viewer/-connection']) {
+    const handler = createStudyDatabaseHandler({ request: async (url) => {
+      assert.equal(new URL(url).pathname, `/${path}.json`);
+      assert.equal(new URL(url).searchParams.get('auth'), 'test-token');
+      return Response.json(null);
+    } });
+    const res = response();
+    await handler(request({ path, method: 'GET' }), res);
+    assert.equal(res.statusCode, 200);
+  }
+});
+
 test('database outages return a safe error without leaking upstream URLs or credentials', async () => {
   const handler = createStudyDatabaseHandler({ request: async () => { throw Error('secret diagnostic'); } });
   const res = response();

@@ -1,5 +1,10 @@
 # Kanji reading sources
 
+The N1 import in `src/n1KanjiDictionary.json` and `src/n1Catalog.json` also
+derives character readings, English glosses and stroke counts from KANJIDIC2.
+The EDRDG attribution and CC BY-SA 4.0 terms below apply to that derived data.
+The user-supplied book scans and excerpts are separate reference material.
+
 The N2 Soumatome import in `migrations/n2-soumatome-catalog.json` also uses the
 locally available KANJIDIC2 XML for character on/kun readings and stroke counts.
 It retains dictionary prefix/suffix hyphens, removes okurigana separator dots,

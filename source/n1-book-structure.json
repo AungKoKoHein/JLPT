@@ -1,0 +1,582 @@
+{
+  "kanji": [
+    {
+      "number": 1,
+      "title": "行為−1",
+      "first": 12,
+      "last": 16
+    },
+    {
+      "number": 2,
+      "title": "行為−2",
+      "first": 18,
+      "last": 22
+    },
+    {
+      "number": 3,
+      "title": "人間関係",
+      "first": 28,
+      "last": 32
+    },
+    {
+      "number": 4,
+      "title": "食・住",
+      "first": 34,
+      "last": 38
+    },
+    {
+      "number": 5,
+      "title": "状態−1",
+      "first": 44,
+      "last": 48
+    },
+    {
+      "number": 6,
+      "title": "状態−2",
+      "first": 50,
+      "last": 54
+    },
+    {
+      "number": 7,
+      "title": "自然−1",
+      "first": 60,
+      "last": 64
+    },
+    {
+      "number": 8,
+      "title": "自然−2",
+      "first": 66,
+      "last": 70
+    },
+    {
+      "number": 9,
+      "title": "仕事",
+      "first": 76,
+      "last": 80
+    },
+    {
+      "number": 10,
+      "title": "教育",
+      "first": 82,
+      "last": 86
+    },
+    {
+      "number": 11,
+      "title": "文化−1",
+      "first": 92,
+      "last": 96
+    },
+    {
+      "number": 12,
+      "title": "文化−2",
+      "first": 98,
+      "last": 102
+    },
+    {
+      "number": 13,
+      "title": "体",
+      "first": 108,
+      "last": 112
+    },
+    {
+      "number": 14,
+      "title": "司法・行政",
+      "first": 114,
+      "last": 118
+    },
+    {
+      "number": 15,
+      "title": "付き合い",
+      "first": 128,
+      "last": 129
+    },
+    {
+      "number": 16,
+      "title": "仕事・役所",
+      "first": 130,
+      "last": 134
+    },
+    {
+      "number": 17,
+      "title": "時間・数学・形状・接続詞",
+      "first": 138,
+      "last": 141
+    },
+    {
+      "number": 18,
+      "title": "文化−3",
+      "first": 142,
+      "last": 145
+    },
+    {
+      "number": 19,
+      "title": "着物",
+      "first": 152,
+      "last": 155
+    },
+    {
+      "number": 20,
+      "title": "犯罪・戦争",
+      "first": 156,
+      "last": 160
+    },
+    {
+      "number": 21,
+      "title": "建物",
+      "first": 164,
+      "last": 165
+    },
+    {
+      "number": 22,
+      "title": "生活",
+      "first": 166,
+      "last": 169
+    },
+    {
+      "number": 23,
+      "title": "行為・感情・思考",
+      "first": 176,
+      "last": 180
+    },
+    {
+      "number": 24,
+      "title": "海・山",
+      "first": 182,
+      "last": 185
+    },
+    {
+      "number": 25,
+      "title": "人・様子",
+      "first": 188,
+      "last": 190
+    },
+    {
+      "number": 26,
+      "title": "体",
+      "first": 192,
+      "last": 195
+    },
+    {
+      "number": 27,
+      "title": "地名",
+      "first": 202,
+      "last": 202
+    },
+    {
+      "number": 28,
+      "title": "言葉で覚える",
+      "first": 204,
+      "last": 205
+    },
+    {
+      "number": 29,
+      "title": "身分",
+      "first": 206,
+      "last": 207
+    },
+    {
+      "number": 30,
+      "title": "難読編",
+      "first": 214,
+      "last": 219
+    }
+  ],
+  "vocab": [
+    {
+      "number": 1,
+      "title": "外見・性格・様子",
+      "first": 16,
+      "last": 17
+    },
+    {
+      "number": 2,
+      "title": "感情・気持ち",
+      "first": 18,
+      "last": 19
+    },
+    {
+      "number": 3,
+      "title": "動作・態度",
+      "first": 20,
+      "last": 21
+    },
+    {
+      "number": 4,
+      "title": "人と人",
+      "first": 22,
+      "last": 23
+    },
+    {
+      "number": 5,
+      "title": "体調・健康・治療",
+      "first": 24,
+      "last": 25
+    },
+    {
+      "number": 6,
+      "title": "意見・考え",
+      "first": 26,
+      "last": 27
+    },
+    {
+      "number": 7,
+      "title": "意志・態度",
+      "first": 28,
+      "last": 29
+    },
+    {
+      "number": 8,
+      "title": "読む・書く・聞く・話す",
+      "first": 30,
+      "last": 31
+    },
+    {
+      "number": 9,
+      "title": "文化・芸術",
+      "first": 34,
+      "last": 35
+    },
+    {
+      "number": 10,
+      "title": "スポーツ",
+      "first": 36,
+      "last": 37
+    },
+    {
+      "number": 11,
+      "title": "衣食住",
+      "first": 38,
+      "last": 39
+    },
+    {
+      "number": 12,
+      "title": "評価",
+      "first": 40,
+      "last": 41
+    },
+    {
+      "number": 13,
+      "title": "ものの様子・変化",
+      "first": 42,
+      "last": 43
+    },
+    {
+      "number": 14,
+      "title": "国と社会①",
+      "first": 44,
+      "last": 45
+    },
+    {
+      "number": 15,
+      "title": "国と社会②",
+      "first": 46,
+      "last": 47
+    },
+    {
+      "number": 16,
+      "title": "経済・産業",
+      "first": 48,
+      "last": 49
+    },
+    {
+      "number": 17,
+      "title": "商品・サービス",
+      "first": 52,
+      "last": 53
+    },
+    {
+      "number": 18,
+      "title": "仕事・ビジネス",
+      "first": 54,
+      "last": 55
+    },
+    {
+      "number": 19,
+      "title": "教育・研究・科学",
+      "first": 56,
+      "last": 57
+    },
+    {
+      "number": 20,
+      "title": "職業・身分・立場",
+      "first": 58,
+      "last": 59
+    },
+    {
+      "number": 21,
+      "title": "事件・犯罪・裁判",
+      "first": 60,
+      "last": 61
+    },
+    {
+      "number": 22,
+      "title": "事故・安全",
+      "first": 62,
+      "last": 63
+    },
+    {
+      "number": 23,
+      "title": "自然",
+      "first": 64,
+      "last": 65
+    },
+    {
+      "number": 24,
+      "title": "色・形・場所",
+      "first": 66,
+      "last": 67
+    },
+    {
+      "number": 25,
+      "title": "時間",
+      "first": 70,
+      "last": 71
+    },
+    {
+      "number": 26,
+      "title": "副詞①―時期・頻度",
+      "first": 72,
+      "last": 73
+    },
+    {
+      "number": 27,
+      "title": "副詞②―様子",
+      "first": 74,
+      "last": 75
+    },
+    {
+      "number": 28,
+      "title": "副詞③―強調・程度",
+      "first": 76,
+      "last": 77
+    },
+    {
+      "number": 29,
+      "title": "形容詞①―い形容詞",
+      "first": 78,
+      "last": 79
+    },
+    {
+      "number": 30,
+      "title": "形容詞②―な形容詞",
+      "first": 80,
+      "last": 81
+    },
+    {
+      "number": 31,
+      "title": "動詞①",
+      "first": 82,
+      "last": 83
+    },
+    {
+      "number": 32,
+      "title": "動詞②",
+      "first": 84,
+      "last": 85
+    },
+    {
+      "number": 33,
+      "title": "する動詞①",
+      "first": 88,
+      "last": 89
+    },
+    {
+      "number": 34,
+      "title": "する動詞②",
+      "first": 90,
+      "last": 91
+    },
+    {
+      "number": 35,
+      "title": "する動詞③",
+      "first": 92,
+      "last": 93
+    },
+    {
+      "number": 36,
+      "title": "複合動詞",
+      "first": 94,
+      "last": 95
+    },
+    {
+      "number": 37,
+      "title": "いろいろな意味を持つ言葉①",
+      "first": 96,
+      "last": 97
+    },
+    {
+      "number": 38,
+      "title": "いろいろな意味を持つ言葉②",
+      "first": 98,
+      "last": 99
+    },
+    {
+      "number": 39,
+      "title": "名詞①",
+      "first": 100,
+      "last": 101
+    },
+    {
+      "number": 40,
+      "title": "名詞②",
+      "first": 102,
+      "last": 103
+    },
+    {
+      "number": 41,
+      "title": "類義語①―動詞",
+      "first": 106,
+      "last": 107
+    },
+    {
+      "number": 42,
+      "title": "類義語②―形容詞・副詞",
+      "first": 108,
+      "last": 109
+    },
+    {
+      "number": 43,
+      "title": "類義語③―名詞",
+      "first": 110,
+      "last": 111
+    },
+    {
+      "number": 44,
+      "title": "対義語①―動詞",
+      "first": 112,
+      "last": 113
+    },
+    {
+      "number": 45,
+      "title": "対義語②―形容詞",
+      "first": 114,
+      "last": 115
+    },
+    {
+      "number": 46,
+      "title": "対義語③―名詞",
+      "first": 116,
+      "last": 117
+    },
+    {
+      "number": 47,
+      "title": "カタカナ語①",
+      "first": 118,
+      "last": 119
+    },
+    {
+      "number": 48,
+      "title": "カタカナ語②",
+      "first": 120,
+      "last": 121
+    },
+    {
+      "number": 49,
+      "title": "擬音語・擬態語①",
+      "first": 124,
+      "last": 125
+    },
+    {
+      "number": 50,
+      "title": "擬音語・擬態語②",
+      "first": 126,
+      "last": 127
+    },
+    {
+      "number": 51,
+      "title": "似ている・混ざっている",
+      "first": 128,
+      "last": 129
+    },
+    {
+      "number": 52,
+      "title": "自動詞・他動詞",
+      "first": 130,
+      "last": 131
+    },
+    {
+      "number": 53,
+      "title": "漢語と和語①",
+      "first": 132,
+      "last": 133
+    },
+    {
+      "number": 54,
+      "title": "漢語と和語②",
+      "first": 134,
+      "last": 135
+    },
+    {
+      "number": 55,
+      "title": "熟語・慣用句①",
+      "first": 136,
+      "last": 137
+    },
+    {
+      "number": 56,
+      "title": "熟語・慣用句②",
+      "first": 138,
+      "last": 139
+    },
+    {
+      "number": 57,
+      "title": "慣用句①",
+      "first": 142,
+      "last": 143
+    },
+    {
+      "number": 58,
+      "title": "慣用句②",
+      "first": 144,
+      "last": 145
+    },
+    {
+      "number": 59,
+      "title": "慣用句③",
+      "first": 146,
+      "last": 147
+    },
+    {
+      "number": 60,
+      "title": "慣用句④",
+      "first": 148,
+      "last": 149
+    },
+    {
+      "number": 61,
+      "title": "基本漢字①",
+      "first": 150,
+      "last": 151
+    },
+    {
+      "number": 62,
+      "title": "基本漢字②",
+      "first": 152,
+      "last": 153
+    },
+    {
+      "number": 63,
+      "title": "基本漢字③",
+      "first": 154,
+      "last": 155
+    },
+    {
+      "number": 64,
+      "title": "基本漢字④",
+      "first": 156,
+      "last": 157
+    },
+    {
+      "number": 65,
+      "title": "基本漢字⑤",
+      "first": 158,
+      "last": 159
+    },
+    {
+      "number": 66,
+      "title": "知ってる？",
+      "first": 160,
+      "last": 161
+    }
+  ]
+}

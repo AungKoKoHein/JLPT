@@ -1,6 +1,6 @@
 const databaseOrigin = 'https://akkh-jlpt-default-rtdb.asia-southeast1.firebasedatabase.app';
 const key = '[A-Za-z0-9_-]{1,128}';
-const allowedPath = new RegExp(`^(?:practiceUsers(?:/${key})?|(?:editors|practiceAdmins)/${key}|practiceSessions/${key}/slots(?:/[0-4])?|mockExamRecords/${key}(?:/${key})?|jlpt/(?:n2/)?content|n3Practice/sets)$`);
+const allowedPath = new RegExp(`^(?:practiceUsers(?:/${key})?|practicePresence(?:/${key}(?:/${key})?)?|(?:editors|practiceAdmins)/${key}|practiceSessions/${key}/slots(?:/[0-4])?|mockExamRecords/${key}(?:/${key})?|jlpt/(?:n2/)?content|n3Practice/sets)$`);
 
 // Forward only to our database, using the caller's token rather than Admin SDK
 // credentials. Firebase rules remain the authority for every read and write.

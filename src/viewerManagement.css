@@ -114,3 +114,9 @@
   .viewer-directory-card .practice-user-table tr { margin-bottom:12px; padding:10px; border:1px solid var(--line); border-radius:10px; }
   .viewer-account-dialog .exam-confirm-body { padding:18px; }
 }
+
+.viewer-presence { display:flex; align-items:center; gap:5px; margin-bottom:6px; font-size:11px; color:var(--muted); }
+.viewer-presence::before { content:""; width:7px; height:7px; border-radius:50%; background:var(--muted); }
+.viewer-presence.online { color:var(--accent); }
+.viewer-presence.online::before { background:var(--accent); }
+.kanji-study-number { display:inline-block; margin-right:8px; font-size:inherit; font-weight:700; color:var(--accent); }

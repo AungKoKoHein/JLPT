@@ -1,0 +1,37 @@
+.aws-guide { width:100%; max-width:1200px; margin:20px auto; padding:clamp(16px,2.5vw,28px); border:1px solid var(--line); border-radius:14px; background:var(--surface); color:var(--ink); line-height:1.7; }
+/* These are content sections, not the site's page banner or full-height article. */
+.aws-guide > header { display:block; min-height:0; height:auto; padding:0 0 18px; margin:0 0 18px; border:0; border-bottom:1px solid var(--line); border-radius:0; background:none; color:var(--ink); box-shadow:none; text-align:left; }
+.aws-guide > header .aws-kicker { margin:0 0 4px; color:var(--muted); font-size:11px; line-height:1.5; letter-spacing:.08em; }
+.aws-guide > header h2 { margin:0 0 8px; max-width:none; font-size:clamp(21px,2.2vw,27px); line-height:1.5; color:var(--ink); letter-spacing:-.02em; }
+.aws-guide > header p { max-width:90ch; margin:6px 0 0; font-size:14px; color:var(--muted); }
+.aws-guide article { min-height:0; height:auto; box-shadow:none; }
+.aws-guide h2,.aws-guide h3,.aws-guide h4 { line-height:1.55; overflow-wrap:break-word; word-break:normal; }
+.aws-guide p { margin:10px 0; line-height:1.85; }
+.aws-supplement p { line-height:2.15; }
+.aws-guide a,.aws-supplement a { color:var(--accent); overflow-wrap:anywhere; }
+.aws-guide-filters { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr); gap:12px; margin:16px 0; }
+.aws-guide label { display:flex; flex-direction:column; gap:7px; font-size:13px; }
+.aws-guide :is(input:not([type=checkbox]),select) { width:100%; box-sizing:border-box; min-width:0; padding:10px; border:1px solid var(--line); border-radius:8px; background:var(--surface); color:var(--ink); font:inherit; }
+.aws-guide-list { display:grid; grid-auto-rows:max-content; align-items:start; gap:12px; }
+.aws-guide-card { min-width:0; min-height:0; align-self:start; padding:18px; border:1px solid var(--line); border-radius:10px; }
+.aws-guide-card > h3,.aws-guide-card-meta h3 { margin:0; font-size:17px; line-height:1.6; color:var(--ink); }
+.aws-guide-card > h3 { margin-bottom:12px; }
+.aws-guide-card > details:last-child { margin-bottom:0; }
+.aws-guide-card-meta > label { flex-shrink:0; }
+.aws-guide-card-meta { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; color:var(--muted); font-size:12px; }
+.aws-guide-card-meta label { display:flex; flex-direction:row; align-items:center; }
+.aws-guide summary { cursor:pointer; padding:6px 0; }
+.aws-guide summary h3 { display:inline; font-size:17px; }
+.aws-guide summary > p { margin:8px 0 0; color:var(--muted); }
+.aws-guide-expanded { margin-top:20px; border-top:1px solid var(--line); padding-top:16px; }
+.aws-supplement { padding:20px 0; border-top:1px solid var(--line); line-height:2.1; }
+.aws-supplement section { margin:24px 0; }.aws-supplement h4 { margin:0 0 10px; }.aws-supplement li { margin:12px 0; }
+.aws-official-links { font-size:12px; }.aws-guide footer { margin-top:28px; color:var(--muted); font-size:12px; }
+.aws-diagram-scroll { overflow:auto; max-width:100%; margin-bottom:12px; border:1px solid var(--line); border-radius:8px; background:var(--surface-muted); }
+.aws-architecture-svg { display:block; width:100%; min-width:640px; height:auto; color:var(--ink); }
+.aws-architecture-svg text { fill:var(--ink); font-family:inherit; font-size:13px; }.aws-architecture-svg .diagram-context { font-size:10px; fill:var(--muted); }
+.aws-architecture-svg .diagram-node { fill:var(--surface); stroke:var(--accent); stroke-width:1.5; }.aws-architecture-svg .diagram-edge { stroke:var(--accent); stroke-width:1.7; fill:none; }.aws-architecture-svg .diagram-boundary { fill:none; stroke:var(--muted); stroke-dasharray:6 4; }
+.aws-diagram-modal { width:min(1400px,94vw); max-width:94vw; max-height:90dvh; overflow:auto; border:1px solid var(--line); background:var(--surface); color:var(--ink); border-radius:14px; padding:20px; }.aws-diagram-modal::backdrop { background:#0009; }
+.aws-lab-warning { padding:16px; border:1px solid var(--line); border-left:4px solid #c48520; border-radius:8px; background:var(--surface-muted); }
+.aws-guide button { cursor:pointer; }.aws-guide button:disabled { cursor:not-allowed; opacity:.55; }.aws-guide :is(button,summary,input,select):focus-visible { outline:3px solid var(--focus); outline-offset:3px; }
+@media(max-width:720px) { .aws-guide-filters { grid-template-columns:1fr; }.aws-guide-card { padding:14px; }.aws-guide { margin:14px 0; }.aws-guide-list { gap:12px; } }

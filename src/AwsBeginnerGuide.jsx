@@ -1,3 +1,4 @@
+import { AwsLocalized } from './AwsLanguage.jsx';
 import React from 'react';
 import { awsBeginnerLessons, awsFoundationTopics, awsBeginnerSources } from './awsBeginnerLessons.js';
 
@@ -11,7 +12,7 @@ const partGuides = {
 export default function AwsBeginnerGuide({ chapter, part, chapters, onOpenChapter, canOpenChapter }) {
   const guide = awsBeginnerLessons[chapter.id];
   if (!guide) return null;
-  return <section className="aws-beginner-guide" lang="my" aria-labelledby={`aws-beginner-${chapter.id}`}>
+  return <AwsLocalized><section className="aws-beginner-guide" lang="my" aria-labelledby={`aws-beginner-${chapter.id}`}>
     <header><span className="aws-kicker">BEGINNER GUIDE</span><h3 id={`aws-beginner-${chapter.id}`}>အစမှ စတင်လေ့လာမည့်သူများအတွက်</h3><p>{partGuides[part]}</p></header>
     <details className="aws-foundation-guide" open={chapter.id === 1}>
       <summary>Cloud ကို မသိသေးလျှင် ဒီနေရာမှ စပါ</summary>
@@ -31,5 +32,5 @@ export default function AwsBeginnerGuide({ chapter, part, chapters, onOpenChapte
     <aside className="aws-beginner-mistake"><strong>မကြာခဏ မှားနားလည်တတ်သည့်အချက်</strong><p>{guide.mistake}</p></aside>
     <div className="aws-beginner-check"><h4>နားလည်မှုကို ကိုယ်တိုင်စစ်ကြည့်ပါ</h4><p>{guide.question}</p><details key={chapter.id}><summary>အဖြေနှင့် အကြောင်းရင်းကို ကြည့်မည်</summary><p>{guide.answer}</p></details></div>
     <p className="aws-beginner-next">မိမိစကားဖြင့် ဥပမာကို ပြန်ရှင်းနိုင်ပြီဆိုလျှင် အောက်ပါ အသေးစိတ်သင်ခန်းစာကို ဆက်ဖတ်ပါ။ ပြီးလျှင် Exercises တွင် လေ့ကျင့်ပြီး မှားသောအဖြေ၏ အကြောင်းရင်းကို ပြန်ဖတ်ပါ။ မရှင်းသေးလျှင် စကားလုံးများနှင့် ဥပမာအဆင့်များကို ပြန်ကြည့်ပါ။</p>
-  </section>;
+  </section></AwsLocalized>;
 }

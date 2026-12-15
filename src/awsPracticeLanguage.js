@@ -32,14 +32,16 @@ export const awsPracticeLabels = {
   progress: t('လေ့ကျင့်မှု တိုးတက်မှု', 'Practice progress', '練習の進捗'),
   selectQuestion: t('မေးခွန်းရွေးရန်', 'Select question', '問題を選択'),
   machine: t('အလိုအလျောက် ဘာသာပြန်ထားသည်။ AWS နည်းပညာဝေါဟာရများကို မူရင်းအတိုင်း ထားနိုင်သည်။', 'Machine translated. AWS technical terms may remain in English.', '機械翻訳です。AWSの技術用語は英語のままの場合があります。'),
+  authored: t('လေ့ကျင့်ရန် သီးသန့်ရေးသားထားသော မေးခွန်းဖြစ်သည်။ တရားဝင် AWS မေးခွန်းမဟုတ်ပါ။', 'An original practice question, independently written in three languages. Not an official AWS question.', '3言語で独自に作成した練習問題です。AWS公式問題ではありません。'),
   pending: t('ဤမေးခွန်း၏ ဘာသာပြန် မရရှိသေးပါ။ မူရင်း အင်္ဂလိပ်စာကို ပြထားသည်။', 'Translation is not available for this question. Showing the English original.', 'この問題の翻訳はまだありません。英語の原文を表示しています。'),
 };
 
 export function localizeAwsQuestion(question, language) {
-  const translated = translations[question.id]?.[language];
-  return translated ? { ...question, ...translated } : question;
+  const translated = question.localized?.[language] || translations[question.id]?.[language];
+  return translated ? { ...question, ...translated, explanation: translated.explanation || question.explanation || '',
+    ...(question.answerReviewedAt && translated.explanation ? { rationaleLanguage: language } : {}) } : question;
 }
 
 export function hasAwsPracticeTranslation(question, language) {
-  return language === 'en' || Boolean(translations[question.id]?.[language]);
+  return language === 'en' || Boolean(question.localized?.[language] || translations[question.id]?.[language]);
 }

@@ -1,23 +1,19 @@
 import { awsQuestions } from './awsPractice.js';
+import { awsOriginalQuestions } from './awsOriginalQuestions.js';
+import { questionReview } from './awsQuestionReview.js';
 
 export const awsMockDomains = [
-  { id: 'security', label: 'Secure architectures', count: 18 },
-  { id: 'resilience', label: 'Resilient architectures', count: 16 },
-  { id: 'performance', label: 'High-performing architectures', count: 14 },
-  { id: 'cost', label: 'Cost-optimized architectures', count: 12 },
+  { id: 'security', label: 'Secure architectures', count: 15 },
+  { id: 'resilience', label: 'Resilient architectures', count: 13 },
+  { id: 'performance', label: 'High-performing architectures', count: 12 },
+  { id: 'cost', label: 'Cost-optimized architectures', count: 10 },
 ];
-// Infer the primary domain from the scenario's requirements, not its answer key.
-export function awsQuestionDomain(question) {
-  const text = question.prompt.join(' ').toLowerCase();
-  const rules = [
-    ['cost', /cost|cheapest|least expensive|budget|economical|pricing/g],
-    ['security', /secur|encrypt|permission|unauthorized|authentication|authorization|compliance|sensitive|iam|credentials|private access/g],
-    ['resilience', /availab|resilien|disaster|recovery|failover|fault|durab|backup|recover|rpo|rto|decoupl/g],
-    ['performance', /performance|latency|throughput|iops|fast|scal|cache|real.time/g],
-  ];
-  const ranked = rules.map(([id, pattern]) => ({ id, score: [...text.matchAll(pattern)].length }))
-    .sort((a, b) => b.score - a.score);
-  return ranked[0].score ? ranked[0].id : 'performance';
+export const awsExamMinutes = { standard: 130, esl: 160 };
+export function awsQuestionDomain(question) { return questionReview(question).domain; }
+export function awsExamEligible(question) {
+  return !question.sourceIssue && questionReview(question).domainReviewed && questionReview(question).answerReviewed
+    && !questionReview(question).issue && Array.isArray(question.answers)
+    && question.answers.length === question.selectCount;
 }
 function shuffle(items, random) {
   const result = [...items];
@@ -27,11 +23,16 @@ function shuffle(items, random) {
   }
   return result;
 }
-export function createAwsMockExam(random = Math.random, bank = awsQuestions) {
-  const selected = awsMockDomains.flatMap(domain => {
-    const pool = bank.filter(q => !q.sourceIssue && Array.isArray(q.answers) && q.answers.length === q.selectCount && awsQuestionDomain(q) === domain.id);
-    if (pool.length < domain.count) throw new Error(`Not enough questions for ${domain.label}`);
-    return shuffle(pool, random).slice(0, domain.count).map(q => ({ ...q, examDomain: domain.id }));
+export function createAwsMockExam(random = Math.random, bank = [...awsQuestions, ...awsOriginalQuestions]) {
+  const eligible = bank.filter(awsExamEligible);
+  const scored = awsMockDomains.flatMap(domain => {
+    const pool = eligible.filter(q => awsQuestionDomain(q) === domain.id);
+    if (pool.length < domain.count) throw new Error(`Not enough reviewed-domain questions for ${domain.label}`);
+    return shuffle(pool, random).slice(0, domain.count).map(q => ({ ...q, examDomain: domain.id, simulatedScored: true }));
   });
-  return shuffle(selected, random);
+  const ids = new Set(scored.map(q => q.id));
+  const remaining = shuffle(eligible.filter(q => !ids.has(q.id)), random);
+  if (remaining.length < 15) throw new Error('Not enough unique questions for simulated unscored content');
+  const unscored = remaining.slice(0, 15).map(q => ({ ...q, examDomain: awsQuestionDomain(q), simulatedScored: false }));
+  return shuffle([...scored, ...unscored], random);
 }

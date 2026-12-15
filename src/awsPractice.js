@@ -1,5 +1,6 @@
 import bank from './awsPracticeBank.json' with { type: 'json' };
 import keys from './awsAnswerKeys.json' with { type: 'json' };
+import { awsReviewedAnswers } from './awsReviewedAnswers.js';
 export const awsPracticeTitle = bank.title;
 // Preserve the previously reviewed explanation; every question now has a key.
 const verifiedAnswers = {
@@ -12,7 +13,13 @@ const verifiedAnswers = {
     ],
   },
 };
-export const awsQuestions = bank.questions.map(q => ({ ...q, ...keys.answers[q.number], ...verifiedAnswers[q.number] }));
+export const awsQuestions = bank.questions.map(q => {
+  const original = { ...q, ...keys.answers[q.number], ...verifiedAnswers[q.number] };
+  const review = awsReviewedAnswers[q.number];
+  if (!review) return original;
+  return { ...original, ...review, explanation: original.explanation || review.explanation,
+    references: [...new Map([...(original.references || []), ...review.references].map(reference => [reference.url, reference])).values()] };
+});
 export function toggleAwsAnswer(selected, letter, count) {
   if (selected.includes(letter)) return selected.filter(value => value !== letter);
   if (count === 1) return [letter];
