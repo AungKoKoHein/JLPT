@@ -1,6 +1,7 @@
 import translations from './awsPracticeTranslations.json' with { type: 'json' };
 import { plainAwsMyanmar } from './awsPlainMyanmar.js';
 import { japaneseAwsTechnicalTerms } from './awsTechnicalTerms.js';
+import { bilingualAwsMyanmar } from './awsMyanmarGlossary.js';
 
 export const awsPracticeLanguages = ['my', 'en', 'ja'];
 const t = (my, en, ja) => ({ my, en, ja });
@@ -51,8 +52,8 @@ export function localizeAwsQuestion(question, language) {
   if (language !== 'my') return localized;
   return {
     ...localized,
-    prompt: Array.isArray(localized.prompt) ? localized.prompt.map(plainAwsMyanmar) : plainAwsMyanmar(localized.prompt),
-    explanation: plainAwsMyanmar(localized.explanation),
+    prompt: Array.isArray(localized.prompt) ? localized.prompt.map(text=>bilingualAwsMyanmar(plainAwsMyanmar(text))) : bilingualAwsMyanmar(plainAwsMyanmar(localized.prompt)),
+    explanation: bilingualAwsMyanmar(plainAwsMyanmar(localized.explanation)),
   };
 }
 

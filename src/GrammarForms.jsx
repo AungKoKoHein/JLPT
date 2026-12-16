@@ -1,6 +1,7 @@
 import React, { useId, useState } from 'react';
 import { vocabularyText } from './vocabularyText.js';
 import './grammarForms.css';
+import GrammarRule from './GrammarRule.jsx';
 
 function FormTable({ form, showReadings, showKanji, showMyanmar, showJapanese }) {
   const [expanded, setExpanded] = useState(false);
@@ -12,7 +13,7 @@ function FormTable({ form, showReadings, showKanji, showMyanmar, showJapanese })
       {showJapanese && <h4 lang="ja">{display(form.title)}</h4>}
       <span className="grammar-form-count">{form.rows.length} {showMyanmar ? 'ပုံစံ' : 'forms'}</span>
     </div>
-    {showMyanmar && <p className="grammar-form-rule" lang="my">{form.ruleMyanmar}</p>}
+    {showMyanmar && <GrammarRule className="grammar-form-rule" text={form.ruleMyanmar} />}
     {showJapanese && <>
       <div className="grammar-form-scroll" tabIndex={0} role="region" aria-label={`${form.title} table`}>
         <table id={tableId} className="grammar-form-table" lang="ja">

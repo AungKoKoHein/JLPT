@@ -47,7 +47,7 @@ try {
     else await click(label);
     await until(`document.title==='JLPT N4' && document.querySelector('.study-tabs [aria-selected="true"]')?.textContent.trim()===${JSON.stringify(label)}`);
     assert.equal(await evaluate(`location.pathname`),'/n4/'+tab);
-    assert.deepEqual(await evaluate(`[...document.querySelectorAll('.study-tabs [role="tab"]')].map(x=>x.textContent.trim())`),['Vocab','Grammar','Kanji']);
+    assert.deepEqual(await evaluate(`[...document.querySelectorAll('.study-tabs [role="tab"]')].map(x=>x.textContent.trim())`),['Vocab','Grammar','Kanji','けいs collections']);
     if(tab==='kanji') {
       await until(`document.querySelectorAll('.kanji-study-card,.kanji-card').length>0`);
       await evaluate(`document.querySelector('[aria-controls="study-controls-panel"]').click()`);
@@ -101,8 +101,8 @@ try {
         await until(`${panel}.querySelectorAll('.book-entry').length===${expected} && ${panel}.querySelector('button[aria-current="true"]')?.getAttribute('aria-label').startsWith(${JSON.stringify('Chapter '+chapter.number+':')})`);
       }
     } else {
-      assert.equal(await evaluate(`document.querySelector('[role="tabpanel"]:not([hidden])').querySelectorAll('.book-entry,.vocab-card,.kanji-study-card,.kanji-card').length`),0);
-      assert.ok(await evaluate(`!!document.querySelector('[role="tabpanel"]:not([hidden]) .empty')`));
+      await until(`document.querySelector('[role="tabpanel"]:not([hidden])').querySelectorAll('.book-entry,.vocab-card').length===49`);
+      assert.ok(await evaluate(`!document.querySelector('[role="tabpanel"]:not([hidden]) .empty')`));
     }
     assert.equal(await evaluate(`document.querySelectorAll('button').length>0`),true);
     for (const width of [1440,768,390]) {
@@ -110,11 +110,15 @@ try {
       assert.ok(await evaluate(`document.documentElement.scrollWidth<=innerWidth+1`),`${tab} fits ${width}px`);
     }
   }
+  await click('けいs collections');
+  await until(`location.pathname==='/n4/forms'`);
+  assert.ok(await evaluate(`document.querySelector('[role="tabpanel"]:not([hidden])').querySelectorAll('.grammar-rule-group').length>=3`));
+  assert.ok(await evaluate(`document.querySelector('[role="tabpanel"]:not([hidden])').querySelectorAll('mark').length>10`));
   await click('Vocab');
   await until(`location.pathname==='/n4/vocab'`);
   await click('Grammar');
   await until(`location.pathname==='/n4/grammar'`);
   assert.ok(await evaluate(`!!document.querySelector('a[aria-current="page"][href^="/n4/"]')`));
   assert.equal(await evaluate(`document.querySelectorAll('.kanji-example-usage-note').length`),0);
-  console.log('PASS: all 25 N4 grammar lessons and form reference; tables expand; book/card modes; Kanji exercises and answer key; empty vocabulary; layouts at 1440/768/390/360px.');
+  console.log('PASS: all 25 N4 grammar lessons and form reference; tables expand; book/card modes; Kanji exercises and answer key; PDF vocabulary, highlighted/grouped form rules; layouts at 1440/768/390/360px.');
 } finally { socket?.close(); chrome.kill(); server.httpServer?.closeAllConnections(); await server.close(); }

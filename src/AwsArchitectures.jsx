@@ -1,3 +1,4 @@
+import AwsDiagramFlow from './AwsDiagramFlow.jsx';
 import AwsPlainWalkthrough from './AwsPlainWalkthrough.jsx';
 import { AwsLocalized, useAwsLanguage } from './AwsLanguage.jsx';
 import React, { useId, useRef, useState } from 'react';
@@ -5,24 +6,7 @@ import { awsArchitectures } from './awsArchitectures.js';
 import './awsStudyGuide.css';
 
 export function AwsArchitectureDiagram({ diagram }) {
-  const unique = useId().replaceAll(':', '');
-  const height = Math.max(...diagram.nodes.map(node => node.y + 140));
-  return <AwsLocalized><div className="aws-diagram-scroll" role="region" aria-label={`${diagram.title} diagram; scroll horizontally`} tabIndex={0}>
-    <svg className="aws-architecture-svg" viewBox={`0 0 940 ${height}`} role="img" aria-labelledby={`${unique}-title ${unique}-desc`}>
-      <title id={`${unique}-title`}>{diagram.title}</title><desc id={`${unique}-desc`}>{diagram.nodes.map(node => <React.Fragment key={node.id}>{node.name}{': '}{node.boundary}{'. '}</React.Fragment>)}{diagram.edges.map((edge,index) => <React.Fragment key={index}>{diagram.nodes[Number(edge.from)].name}{' → '}{diagram.nodes[Number(edge.to)].name}{': '}{edge.label}{'. '}</React.Fragment>)}</desc>
-      <defs><marker id={`${unique}-arrow`} viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="currentColor" /></marker></defs>
-      <text x="20" y="28">{diagram.title}</text>
-      {diagram.edges.map((edge, index) => {
-        const a = diagram.nodes[Number(edge.from)], b = diagram.nodes[Number(edge.to)];
-        const horizontal = a.x !== b.x;
-        const forward = b.x > a.x;
-        const x1 = a.x + (horizontal ? forward ? 250 : 0 : 125), x2 = b.x + (horizontal ? forward ? 0 : 250 : 125);
-        const y1 = a.y + (horizontal ? 66 : b.y > a.y ? 102 : 32), y2 = b.y + (horizontal ? 66 : b.y > a.y ? 32 : 102);
-        return <g key={index}><path className="diagram-edge" d={`M${x1},${y1} C${(x1+x2)/2},${y1} ${(x1+x2)/2},${y2} ${x2},${y2}`} markerEnd={`url(#${unique}-arrow)`} /><text className="diagram-context" x={(x1+x2)/2} y={(y1+y2)/2-7} textAnchor="middle">{edge.label}</text></g>;
-      })}
-      {diagram.nodes.map(node => <g key={node.id} transform={`translate(${node.x},${node.y})`}><rect className="diagram-boundary" width="270" height="120" x="-10" y="0" rx="8" /><text className="diagram-context" x="5" y="20">{node.boundary}</text><rect className="diagram-node" y="32" width="250" height="70" rx="9" /><text x="125" y="62" textAnchor="middle">{node.name.length > 33 ? <><tspan x="125" dy="-5">{node.name.split(' ').slice(0,3).join(' ')}</tspan><tspan x="125" dy="20">{node.name.split(' ').slice(3).join(' ')}</tspan></> : node.name}</text></g>)}
-    </svg>
-  </div></AwsLocalized>;
+  return <AwsDiagramFlow diagram={diagram} />;
 }
 
 function ArchitectureCard({ diagram }) {

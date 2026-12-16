@@ -1,5 +1,6 @@
 import React from 'react';
 import { studyNotesForQuestion } from './awsQuestionStudyNotes.js';
+import { bilingualAwsMyanmar } from './awsMyanmarGlossary.js';
 
 export default function AwsQuestionStudyHelp({ question, language }) {
   if (!['my', 'en'].includes(language)) return null;
@@ -15,6 +16,6 @@ export default function AwsQuestionStudyHelp({ question, language }) {
       <li>မဖြစ်မနေလိုတဲ့အချက်ကို ရှာပါ။ ဥပမာ data မပျောက်ရဘူး၊ ချက်ချင်းဖတ်ရမယ်၊ app code မပြင်နိုင်ဘူးဆိုတာတွေ။</li>
       <li>ရွေးချယ်စရာတစ်ခုချင်းက အဲဒီလိုအပ်ချက်ကို ဘယ်လိုဖြည့်ပေးလဲ ပြန်ပြောကြည့်ပါ။ Service က ကောင်းပေမယ့် ဒီမေးခွန်းနဲ့ မကိုက်တာ ဖြစ်နိုင်တယ်။</li>
     </ol>}
-    {notes.map(note => <div key={note.title}><h4>{note.title}</h4><p>{note.text}</p></div>)}
+    {notes.map(note => <div key={note.title}><h4>{language === 'my' ? bilingualAwsMyanmar(note.title) : note.title}</h4><p>{language === 'my' ? bilingualAwsMyanmar(note.text) : note.text}</p></div>)}
   </section>;
 }

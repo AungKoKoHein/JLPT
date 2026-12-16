@@ -1,3 +1,4 @@
+import GrammarRule from './GrammarRule.jsx';
 import { explainStudyExercises } from "./studyExerciseExplanations.js";
 import { n4GrammarExercises } from './n4GrammarExercises.js';
 import { kanjiChapterTitle } from './chapterMyanmar.js';
@@ -162,7 +163,7 @@ function GrammarDetails({ card, showReadings, showKanji, showMyanmar, showJapane
         {showMyanmar && example.myanmar && <p lang="my">{example.myanmar}</p>}
       </div>
     ))}
-    {showMyanmar && card.grammarExplanation && !(card.formTables?.length && card.examples?.length === 0) && <p className="grammar-explanation" lang="my">{card.grammarExplanation}</p>}
+    {showMyanmar && card.grammarExplanation && !(card.formTables?.length && card.examples?.length === 0) && <GrammarRule className="grammar-explanation" text={card.grammarExplanation} />}
   </>;
 }
 

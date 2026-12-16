@@ -5,6 +5,7 @@ import overrides from './awsStudyTranslationOverrides.json';
 import { preserveAwsTechnicalTerms, isAwsTechnicalTerm, japaneseAwsTechnicalTerms } from './awsTechnicalTerms.js';
 import './awsLanguage.css';
 import { plainAwsMyanmar } from './awsPlainMyanmar.js';
+import { bilingualAwsMyanmar } from './awsMyanmarGlossary.js';
 
 const identity = value => value;
 const AwsLanguageContext = createContext({ language: null, translate: identity, setLanguage: () => {}, loading: false, error: false });
@@ -45,8 +46,8 @@ export function AwsLanguageProvider({ children }) {
     if(typeof text === 'string' && /^(?:Note|日本語ノート|日本語総まとめ)$/.test(text.trim())) return 'Note';
     if(isAwsTechnicalTerm(text))return language === 'ja' ? japaneseAwsTechnicalTerms(text) : text;
     if(language === 'ja') return japaneseAwsTechnicalTerms(translateAwsStudyText(text, dictionary, templates));
-    const translated = preserveAwsTechnicalTerms(translateAwsStudyText(text, dictionary, templates));
-    return language === 'my' ? plainAwsMyanmar(translated) : translated;
+    const translated = translateAwsStudyText(text, dictionary, templates);
+    return language === 'my' ? bilingualAwsMyanmar(plainAwsMyanmar(translated)) : preserveAwsTechnicalTerms(translated);
   }, [dictionary, language]);
   const value = useMemo(() => ({ language, translate, setLanguage: load, loading, error }), [language, translate, load, loading, error]);
   return <AwsLanguageContext.Provider value={value}>{children}</AwsLanguageContext.Provider>;

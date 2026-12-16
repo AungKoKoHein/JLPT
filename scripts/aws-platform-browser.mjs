@@ -74,10 +74,14 @@ try {
   assert.deepEqual(duplicateIds,[]);
   await click('Architecture Diagrams');
   await until(`document.querySelectorAll('.aws-architecture-svg').length >= 18`);
+  assert.ok(await evaluate(`[...document.querySelectorAll('.diagram-edge')].every(path=>document.getElementById(path.getAttribute('marker-end').slice(5,-1)))`),'All arrows reference real markers');
+  assert.ok(await evaluate(`[...document.querySelectorAll('.diagram-node-label')].every(label=>label.scrollHeight<=label.clientHeight+1)`),'Node labels fit their boxes');
+  await evaluate(`document.querySelector('.diagram-flow-steps button').click()`);
+  assert.ok(await evaluate(`document.querySelector('.diagram-flow-steps button').getAttribute('aria-pressed')==='true'`));
   await language('my');
   assert.equal(await evaluate(`document.querySelectorAll('.aws-guide-card > .aws-beginner-guide').length`),18);
   await language('en');
-  await evaluate(`document.querySelector('.aws-guide-card button').click()`);
+  await evaluate(`document.querySelector('.aws-guide-card > button.secondary-button').click()`);
   assert.ok(await evaluate(`document.querySelector('dialog[open]')?.matches(':modal')`));
   await evaluate(`document.querySelector('dialog[open] button').click()`);
   for(const width of [1440,768,390]){

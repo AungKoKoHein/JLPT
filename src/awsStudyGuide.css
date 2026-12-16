@@ -35,3 +35,14 @@
 .aws-lab-warning { padding:16px; border:1px solid var(--line); border-left:4px solid #c48520; border-radius:8px; background:var(--surface-muted); }
 .aws-guide button { cursor:pointer; }.aws-guide button:disabled { cursor:not-allowed; opacity:.55; }.aws-guide :is(button,summary,input,select):focus-visible { outline:3px solid var(--focus); outline-offset:3px; }
 @media(max-width:720px) { .aws-guide-filters { grid-template-columns:1fr; }.aws-guide-card { padding:14px; }.aws-guide { margin:14px 0; }.aws-guide-list { gap:12px; } }
+.diagram-boundary-label { font-size: 12px; color: var(--muted); line-height: 1.4; overflow-wrap: anywhere; }
+.diagram-node-label { display: flex; align-items: center; justify-content: center; text-align: center; height: 100%; color: var(--ink); font-size: 14px; line-height: 1.4; overflow-wrap: anywhere; }
+.diagram-step-number { fill: var(--surface); stroke: var(--accent); stroke-width: 2; }
+.diagram-step-active .diagram-edge { stroke-width: 3.5; }
+.diagram-flow-steps { padding-left: 1.5rem; }
+.diagram-flow-steps li { margin-bottom: 1rem; }
+.diagram-flow-steps button { display: flex; flex-direction: column; align-items: flex-start; gap: .4rem; width: 100%; text-align: left; white-space: normal; }
+.diagram-flow-steps button[aria-pressed="true"] { outline: 2px solid var(--accent); }
+.diagram-flow-steps p { line-height: 1.8; }
+.diagram-boundary-label, .diagram-node-label { font-family: system-ui, sans-serif; }
+.diagram-flow-steps button { background: var(--surface); color: var(--ink); border: 1px solid var(--line); padding: .75rem; border-radius: 6px; cursor: pointer; font: inherit; }
