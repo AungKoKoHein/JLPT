@@ -1,3 +1,4 @@
+import AwsQuestionStudyHelp from './AwsQuestionStudyHelp.jsx';
 import { AwsLocalized } from './AwsLanguage.jsx';
 import React, { useContext, useEffect, useRef, useState } from 'react';
 import { awsQuestions, awsPracticeTitle, awsAnswerStatus, toggleAwsAnswer } from './awsPractice.js';
@@ -117,7 +118,7 @@ export default function AwsPracticeSession({ language = 'en', onLanguageChange }
           })}</div>
         </fieldset>
         <p className="aws-selection-count" role="status">{selected.length} / {question.selectCount} {text('selected')}</p>
-        {checked && question.explanation && <details key={question.id} className="aws-explanation"><summary>{text('explanation')}</summary><p style={{whiteSpace:'pre-line'}} lang={question.rationaleLanguage || (hasAwsPracticeTranslation(question, activeLanguage) ? activeLanguage : 'en')}>{question.explanation}</p>{question.reviewExplanation && question.reviewExplanation !== question.explanation && <section lang="en"><h4>Per-option review</h4><p style={{whiteSpace:'pre-line'}}>{question.reviewExplanation}</p></section>}<ul>{question.references.map(reference => <li key={reference.url}><a href={reference.url} target="_blank" rel="noreferrer">{reference.title}</a></li>)}</ul></details>}
+        {checked && question.explanation && <details key={question.id} className="aws-explanation"><summary>{text('explanation')}</summary><p style={{whiteSpace:'pre-line'}} lang={question.rationaleLanguage || (hasAwsPracticeTranslation(question, activeLanguage) ? activeLanguage : 'en')}>{question.explanation}</p><AwsQuestionStudyHelp question={question} language={activeLanguage} />{question.reviewExplanation && question.reviewExplanation !== question.explanation && <section lang="en"><h4>Per-option review</h4><p style={{whiteSpace:'pre-line'}}>{question.reviewExplanation}</p></section>}<ul>{question.references.map(reference => <li key={reference.url}><a href={reference.url} target="_blank" rel="noreferrer">{reference.title}</a></li>)}</ul></details>}
         <div className="aws-actions">
           {checked && <button type="button" className="secondary-button" onClick={() => { setAnswers(current => ({ ...current, [question.id]: [] })); setSubmitted(current => ({ ...current, [question.id]: false })); }}>{text('retry')}</button>}
         </div>

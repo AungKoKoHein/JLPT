@@ -1,4 +1,5 @@
 import { explainStudyExercises } from "./studyExerciseExplanations.js";
+import { n4GrammarExercises } from './n4GrammarExercises.js';
 import { kanjiChapterTitle } from './chapterMyanmar.js';
 import { displayKanji, hideReadings } from "./studyText.js";
 import { vocabularyText } from './vocabularyText.js';
@@ -27,6 +28,7 @@ import { kanjiExamples } from "./kanjiContent.js";
 import { matchesVocabulary, vocabularySearchPlaceholder } from "./vocabularySearch.js";
 import supplementalGrammarExamples from "./grammarSupplementalExamples.js";
 import GrammarForms from "./GrammarForms.jsx";
+import N4FormsCollection from "./N4FormsCollection.jsx";
 import MockExam from "./MockExam.jsx";
 import ReadingPractice from "./ReadingPractice.jsx";
 import { vocabularyExamples } from './vocabularyExamples.js';
@@ -554,7 +556,7 @@ function App({ level }) {
 export function StudyDashboard({ level, cloud }) {
   const account=useContext(StudyAccountContext);
   const canView=(subject,tab)=>account?.canViewTab?account.canViewTab(subject,tab):true;
-  const studyTabs = (level === "n3" ? ["Vocab", "Grammar", "Kanji", "Listening", "Reading", "Mock exam", "Practice"] : level === "n4" ? ["Vocab", "Grammar", "Kanji"] : level === "n1" ? ["Vocab", "Kanji"] : baseStudyTabs).filter(tab=>canView(level,tab));
+  const studyTabs = (level === "n3" ? ["Vocab", "Grammar", "Kanji", "Listening", "Reading", "Mock exam", "Practice"] : level === "n4" ? ["Vocab", "Grammar", "Kanji", "けいs collections"] : level === "n1" ? ["Vocab", "Kanji"] : baseStudyTabs).filter(tab=>canView(level,tab));
   const studyRoutes = routesForLevel(level);
   useEffect(() => { document.title = `JLPT ${level.toUpperCase()}`; }, [level]);
   useEffect(() => {
@@ -591,7 +593,7 @@ export function StudyDashboard({ level, cloud }) {
     }
     return () => window.removeEventListener("popstate", onPopState);
   }, []);
-  const isChapterStudy = !["Kanji", "Mock exam"].includes(studyTab) && !(level === "n3" && ["Listening", "Reading", "Practice"].includes(studyTab));
+  const isChapterStudy = !["Kanji", "Mock exam", "けいs collections"].includes(studyTab) && !(level === "n3" && ["Listening", "Reading", "Practice"].includes(studyTab));
   const studyLabel = studyTab === "Vocab" ? "vocabulary" : studyTab.toLowerCase();
   useEffect(() => {
     setChapterQuery("");
@@ -789,7 +791,7 @@ export function StudyDashboard({ level, cloud }) {
   );
 
   const allExercises = useMemo(() => explainStudyExercises(resolveExercises(
-    level === "n2" ? [...n2KanjiLessonExercises(content.baselineKanjiChapters), ...content.baselineExercises] : content.baselineExercises,
+    level === "n2" ? [...n2KanjiLessonExercises(content.baselineKanjiChapters), ...content.baselineExercises] : level === "n4" ? [...n4GrammarExercises, ...content.baselineExercises] : content.baselineExercises,
     content,
     chapterOptions.flatMap((chapter) => chapter.subchapters ?? []),
   ), level === "n3" ? allVocabularyCards.filter(card => card.studyTab === "Grammar") : [], resolveKanjiCards(content), allVocabularyCards), [content, chapterOptions, level, allVocabularyCards]);
@@ -1408,6 +1410,12 @@ export function StudyDashboard({ level, cloud }) {
           </article>
         </div>
       </section>
+      {level === "n4" && studyTabs.includes("けいs collections") && <section
+        role="tabpanel" id={`study-panel-${studyTabs.indexOf("けいs collections")}`}
+        aria-labelledby={`study-tab-${studyTabs.indexOf("けいs collections")}`}
+        hidden={studyTab !== "けいs collections"} tabIndex={0}>
+        <N4FormsCollection />
+      </section>}
       {studyTabs.map((label, index) => label !== "Kanji" ? null : (
         <section
           key={label}

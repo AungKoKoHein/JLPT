@@ -1,3 +1,4 @@
+import AwsPlainWalkthrough from './AwsPlainWalkthrough.jsx';
 import { AwsLocalized, useAwsLanguage } from './AwsLanguage.jsx';
 import React, { useId, useRef, useState } from 'react';
 import { awsArchitectures } from './awsArchitectures.js';
@@ -26,7 +27,7 @@ export function AwsArchitectureDiagram({ diagram }) {
 
 function ArchitectureCard({ diagram }) {
   const dialog = useRef(null);
-  return <AwsLocalized><article className="aws-guide-card"><h3>{diagram.title}</h3><AwsArchitectureDiagram diagram={diagram} /><button type="button" className="secondary-button" onClick={() => dialog.current.showModal()}>ပုံချဲ့ကြည့်ရန်</button>
+  return <AwsLocalized><article className="aws-guide-card"><h3>{diagram.title}</h3><AwsPlainWalkthrough diagram={diagram.id} /><AwsArchitectureDiagram diagram={diagram} /><button type="button" className="secondary-button" onClick={() => dialog.current.showModal()}>ပုံချဲ့ကြည့်ရန်</button>
     <dialog ref={dialog} className="aws-diagram-modal" aria-label={diagram.title}><button type="button" onClick={() => dialog.current.close()}>ပိတ်ရန်</button><AwsArchitectureDiagram diagram={diagram} /></dialog>
     <details><summary>အစိတ်အပိုင်းများ၊ ပျက်ကွက်မှုနှင့် ဒီဇိုင်းရွေးချယ်မှု</summary><p>{diagram.why}</p><ol>{diagram.nodes.map(node => <li key={node.id}><strong>{node.name}</strong> — {node.explanation}</li>)}</ol>{Object.entries({ failure:'ပျက်ကွက်ချိန်', security:'လုံခြုံရေး', performance:'စွမ်းဆောင်ရည်', cost:'ကုန်ကျစရိတ်' }).map(([key,label]) => <section key={key}><h4>{label}</h4><p>{diagram[key]}</p></section>)}<a href={diagram.references[0]} target="_blank" rel="noreferrer">AWS documentation</a></details>
   </article></AwsLocalized>;

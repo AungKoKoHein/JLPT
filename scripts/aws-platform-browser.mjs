@@ -43,11 +43,23 @@ try {
 
   await until(`document.querySelector('.aws-guide-filters') !== null`);
   await until(`document.querySelector('[data-aws-language-select]')?.getAttribute('aria-busy')==='false' && document.querySelector('main')?.dataset.awsLanguage==='en'`);
+  const language = async value => {
+    await evaluate(`(()=>{const select=document.querySelector('[data-aws-language-select]');select.value=${JSON.stringify(value)};select.dispatchEvent(new Event('change',{bubbles:true}));})()`);
+    await until(`document.querySelector('[data-aws-language-select]')?.getAttribute('aria-busy')==='false' && document.querySelector('main')?.dataset.awsLanguage===${JSON.stringify(value)}`);
+  };
   const setInput=async(selector,value)=>evaluate(`(()=>{const input=document.querySelector(${JSON.stringify(selector)});Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(input,${JSON.stringify(value)});input.dispatchEvent(new Event('input',{bubbles:true}));})()`);
   await setInput('.aws-guide input[type=search]','Amazon DynamoDB');
   await until(`document.querySelectorAll('.aws-guide-card').length === 1`);
   await evaluate(`document.querySelector('.aws-guide-card summary').click()`);
   await until(`document.querySelector('.aws-supplement') !== null`);
+  await language('my');
+  assert.ok(await evaluate(`document.querySelector('.aws-guide-expanded [data-aws-language-fixed]')?.textContent.includes('DynamoDB')`),'Myanmar service example is visible');
+  await language('ja');
+  assert.ok(await evaluate(`/[\u3040-\u30ff\u3400-\u9fff]/.test(document.querySelector('.aws-guide-expanded').textContent)`),'Japanese technical text is rendered');
+  assert.ok(await evaluate(`!document.querySelector('.aws-guide-expanded').textContent.split(/[^A-Za-z]+/).some(word=>['Encryption','Database','Partition','Cache'].includes(word))`),'Japanese mode does not force technical vocabulary back to English');
+  await language('en');
+  assert.ok(await evaluate(`document.querySelector('.aws-guide-expanded [data-aws-language-fixed]')?.textContent.includes('A simple example of this topic')`),'English service example is visible');
+  assert.ok(await evaluate(`!/[\u1000-\u109f]/.test(document.querySelector('.aws-guide-expanded [data-aws-language-fixed]').textContent)`),'English example contains no Myanmar copy');
   await evaluate(`document.querySelector('.aws-guide-card input[type=checkbox]').click()`);
   assert.ok(await evaluate(`document.querySelector('.aws-guide-card input[type=checkbox]').checked`));
   await evaluate(`window.setCheckAccount('second-aws-account')`);
@@ -62,6 +74,9 @@ try {
   assert.deepEqual(duplicateIds,[]);
   await click('Architecture Diagrams');
   await until(`document.querySelectorAll('.aws-architecture-svg').length >= 18`);
+  await language('my');
+  assert.equal(await evaluate(`document.querySelectorAll('.aws-guide-card > .aws-beginner-guide').length`),18);
+  await language('en');
   await evaluate(`document.querySelector('.aws-guide-card button').click()`);
   assert.ok(await evaluate(`document.querySelector('dialog[open]')?.matches(':modal')`));
   await evaluate(`document.querySelector('dialog[open] button').click()`);
@@ -78,6 +93,9 @@ try {
   }
   await click('Hands-on Labs');
   await until(`document.querySelectorAll('.aws-guide-card').length === 13`);
+  await language('my');
+  assert.equal(await evaluate(`document.querySelectorAll('.aws-guide-card > .aws-beginner-guide').length`),13);
+  await language('en');
   await evaluate(`document.querySelector('.aws-guide-card details').open=true`);
   assert.ok(await evaluate(`document.querySelector('.aws-lab-warning')!==null`));
   for(const width of [1440,768,390]){
@@ -120,6 +138,10 @@ try {
       assert.ok(await evaluate(`document.documentElement.scrollWidth<=innerWidth`),`${theme} practice fits at ${width}`);
     }
   }
+  await evaluate(`history.pushState({}, '', '/aws/part-1');dispatchEvent(new PopStateEvent('popstate'))`);
+  await until(`document.querySelector('.aws-beginner-guide')?.textContent.includes('Start with what your app must do.')`);
+  assert.ok(await evaluate(`document.querySelector('.aws-beginner-guide').textContent.includes('Who updates the operating system inside an EC2 instance?')`),'English chapter uses its authored self-check');
+  assert.ok(await evaluate(`document.documentElement.scrollWidth<=innerWidth`),'English lesson fits on mobile');
   console.log('PASS: filters, bookmarks, incorrect review, original questions, dark mode.');
   console.log('PASS: Service Guide search/details/completion, unique IDs, 18 diagrams/zoom, 13 labs/costs, 160-minute 65-question mock and 50-scored results; mobile/tablet/desktop fit.');
 } finally {socket?.close();chrome.kill();await server.close();}

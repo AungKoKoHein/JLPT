@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import { awsQuestions, awsPracticeTitle, toggleAwsAnswer, awsAnswerStatus } from '../src/awsPractice.js';
 import { awsPracticeLanguages, awsPracticeLabels, hasAwsPracticeTranslation, localizeAwsQuestion } from '../src/awsPracticeLanguage.js';
 import translationGlossary from '../src/awsPracticeTranslationGlossary.json' with { type: 'json' };
+import { japaneseAwsTechnicalTerms } from '../src/awsTechnicalTerms.js';
 
 test('practice languages preserve question identities, answer order, and grading', () => {
   assert.deepEqual(awsPracticeLanguages, ['my', 'en', 'ja']);
@@ -75,7 +76,7 @@ test('all 684 practice questions have complete Myanmar and Japanese text', () =>
           if (!ordinary.has(acronym)) assert.ok(target.includes(acronym), `${context} field ${index} missing ${acronym}`);
         }
         for (const service of [...translationGlossary.serviceNames, ...(language === 'my' ? translationGlossary.myanmarTerms : [])]) {
-          if (source.includes(service)) assert.ok(target.includes(service), `${context} field ${index} missing ${service}`);
+          if (source.includes(service)) assert.ok(target.includes(service) || (language === 'ja' && target.includes(japaneseAwsTechnicalTerms(service))), `${context} field ${index} missing ${service}`);
         }
         if (language === 'my') {
           for (const correction of translationGlossary.myanmarCorrections) {

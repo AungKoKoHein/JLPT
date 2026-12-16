@@ -1,0 +1,12 @@
+export const awsPlainEnglishQuestionNotes = [
+  ['Queues and repeated work', 'A shop should not ship an order twice just because it receives the same order slip twice. Queue messages can also repeat. Use an order ID or another check to avoid repeating completed work. This is idempotency.'],
+  ['Staying available and sharing reads', 'A standby for failure recovery and a replica for report queries serve different purposes. Replica data can be slightly behind. A live copy also does not guarantee recovery from an accidental deletion.'],
+  ['Recovery time and data loss', 'If a shop can be offline for one hour, that is an RTO target. If it can lose at most five minutes of orders, that is an RPO target. Fast recovery from an old backup can still lose too much data.'],
+  ['Getting in and being allowed to act', 'Entering a room and being allowed to edit its records are different permissions. Likewise, assuming a role and using that role to change data are separate checks. An applicable explicit Deny can still block the action.'],
+  ['A route is not permission', 'A road can lead to a house while its door remains locked. Routes provide network paths; traffic rules control access. Check the return path too.'],
+  ['Keeping an answer nearby', 'A cache can keep a frequently requested price near the app instead of asking the database every time. It can be faster, but an old price may remain after an update. Decide how current the answer must be.'],
+  ['Encryption and access control', 'Locking a document and deciding who may open it are separate jobs. Encryption does not fix permission given to the wrong person. KMS-encrypted data may require both data access and suitable key permissions.'],
+  ['Three ways to measure storage speed', 'IOPS counts operations per second. Throughput measures data moved per second. Latency is the wait for an operation. Reading many tiny records and copying one large video have different needs.'],
+  ['A lower price must still fit the workload', 'Spot can suit a report that can pause and restart safely. Work that cannot tolerate interruption needs a different plan. Measure steady use before making a long-term commitment.'],
+  ['Consider retrieval as well as storage', 'Frequently viewed pictures and rarely opened old invoices may need different storage classes. Check how quickly data is needed, how often it is read and what retrieval can cost.'],
+];

@@ -30,7 +30,7 @@ test('all collected AWS study strings have bundled target languages and reviewed
   assert.equal(normalizeAwsTranslation('၈၊ ၁။','en'),'8, 1.');
   assert.equal(normalizeAwsTranslation('၈၊ ၁။','my'),'၈၊ ၁။');
 });
-test('technical terminology stays English, including native Japanese notes and Myanmar explanations', () => {
+test('English terminology normalization remains available for English and Myanmar output', () => {
   for(const [english,aliases] of awsTechnicalTerms) {
     assert.equal(isAwsTechnicalTerm(english),true);
     assert.equal(preserveAwsTechnicalTerms(english),english);

@@ -1,0 +1,36 @@
+{
+  "source": "N4 Minna Vocab.pdf",
+  "sha256": "767f54f97623dcb3546d6d0affa4a343a177f68f815ae420945c4f20eb54bdcf",
+  "lessons": 25,
+  "cards": 928,
+  "lessonCounts": {
+    "26": 49,
+    "27": 44,
+    "28": 53,
+    "29": 52,
+    "30": 48,
+    "31": 40,
+    "32": 48,
+    "33": 36,
+    "34": 37,
+    "35": 39,
+    "36": 35,
+    "37": 38,
+    "38": 32,
+    "39": 37,
+    "40": 47,
+    "41": 38,
+    "42": 36,
+    "43": 28,
+    "44": 33,
+    "45": 25,
+    "46": 21,
+    "47": 29,
+    "48": 19,
+    "49": 28,
+    "50": 36
+  },
+  "notes": [
+    "Replaces the DOCX import. Words and meanings aligned using PDF coordinates. Source Myanmar spelling preserved."
+  ]
+}

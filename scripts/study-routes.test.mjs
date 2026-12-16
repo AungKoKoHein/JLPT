@@ -25,8 +25,8 @@ test("root and unrecognized paths fall back to vocabulary", () => {
   assert.equal(studyTabFromPath("/unknown"), "Vocab");
 });
 
-test('N4 has only three empty study routes and does not fall back to an existing database', () => {
-  assert.deepEqual(routesForLevel('n4'), { Vocab: '/n4/vocab', Grammar: '/n4/grammar', Kanji: '/n4/kanji' });
+test('N4 study routes include the forms collection and do not fall back to an existing database', () => {
+  assert.deepEqual(routesForLevel('n4'), { Vocab: '/n4/vocab', Grammar: '/n4/grammar', Kanji: '/n4/kanji', 'けいs collections': '/n4/forms' });
   assert.equal(studyTabFromPath('/n4'), 'Vocab');
   assert.notEqual(levelFromPath('/n40/vocab'), 'n4');
   for (const [tab, route] of Object.entries(routesForLevel('n4'))) {

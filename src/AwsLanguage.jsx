@@ -2,8 +2,9 @@ import React, { createContext, useCallback, useContext, useEffect, useId, useMem
 import { awsStudyLanguages, awsStudyLanguageKey, readAwsStudyLanguage, translateAwsStudyText, compileAwsStudyTemplates, normalizeAwsTranslation } from './awsStudyLanguage.js';
 import templateSources from './awsStudyTranslationTemplates.json';
 import overrides from './awsStudyTranslationOverrides.json';
-import { preserveAwsTechnicalTerms, isAwsTechnicalTerm } from './awsTechnicalTerms.js';
+import { preserveAwsTechnicalTerms, isAwsTechnicalTerm, japaneseAwsTechnicalTerms } from './awsTechnicalTerms.js';
 import './awsLanguage.css';
+import { plainAwsMyanmar } from './awsPlainMyanmar.js';
 
 const identity = value => value;
 const AwsLanguageContext = createContext({ language: null, translate: identity, setLanguage: () => {}, loading: false, error: false });
@@ -42,9 +43,11 @@ export function AwsLanguageProvider({ children }) {
   useEffect(() => { load(language); return () => { generation.current++; }; }, []);
   const translate = useCallback(text => {
     if(typeof text === 'string' && /^(?:Note|日本語ノート|日本語総まとめ)$/.test(text.trim())) return 'Note';
-    if(isAwsTechnicalTerm(text))return text;
-    return preserveAwsTechnicalTerms(translateAwsStudyText(text, dictionary, templates));
-  }, [dictionary]);
+    if(isAwsTechnicalTerm(text))return language === 'ja' ? japaneseAwsTechnicalTerms(text) : text;
+    if(language === 'ja') return japaneseAwsTechnicalTerms(translateAwsStudyText(text, dictionary, templates));
+    const translated = preserveAwsTechnicalTerms(translateAwsStudyText(text, dictionary, templates));
+    return language === 'my' ? plainAwsMyanmar(translated) : translated;
+  }, [dictionary, language]);
   const value = useMemo(() => ({ language, translate, setLanguage: load, loading, error }), [language, translate, load, loading, error]);
   return <AwsLanguageContext.Provider value={value}>{children}</AwsLanguageContext.Provider>;
 }

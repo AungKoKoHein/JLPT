@@ -1,4 +1,5 @@
 import { AwsLocalized, useAwsLanguage } from './AwsLanguage.jsx';
+import AwsPlainExample from './AwsPlainExample.jsx';
 import React, { useContext, useEffect, useId, useState } from 'react';
 import { StudyAccountContext } from './StudyAccount.jsx';
 import { awsServices, awsServiceCategories, chapterPart, chapterServiceSections, serviceSupplements } from './awsServiceCatalog.js';
@@ -45,6 +46,7 @@ function ServiceEntry({ service, complete, onToggle, onOpenChapter, canOpenChapt
     <div className="aws-guide-card-meta"><span>{service.category} · {['', 'အရင်လေ့လာရန်', 'နောက်တစ်ဆင့်', 'အကျဉ်းချုပ်သိရန်'][service.priority]}</span><label><input type="checkbox" checked={complete} onChange={onToggle} /> လေ့လာပြီး</label></div>
     <details onToggle={event => setOpen(event.currentTarget.open)}><summary><h3>{service.name}</h3><p lang="my">{service.summary}</p></summary>
       {open && <div className="aws-guide-expanded">
+        <AwsPlainExample chapter={service.chapter} />
         <aside className="aws-chapter-japanese" data-aws-note lang="ja"><h4>Note</h4><p>{service.ja}</p></aside>
         {serviceSupplements(service).map(item => <AwsSupplement key={item.id} item={item} />)}
         <h4 lang="my">မူလအခန်းမှ ဆက်စပ်ရှင်းလင်းချက်</h4>

@@ -1,11 +1,12 @@
 import React from 'react';
 import { normalizeContent } from './cloudContent.js';
 import catalog from './n4Catalog.json' with { type: 'json' };
-import grammar from './n4GrammarCatalog.json' with { type: 'json' };
+import grammar from './n4GrammarPresentation.js';
+import vocabulary from './n4VocabularyCatalog.json' with { type: 'json' };
 
-// N4 Kanji and Grammar use the supplied books; Vocabulary remains empty.
+// Use the shared study interface with the supplied N4 book catalogs.
 const cloud = {
-  level: 'n4', content: normalizeContent({ ...catalog, ...grammar }),
+  level: 'n4', content: normalizeContent({ ...catalog, ...grammar, baselineChapters: vocabulary.baselineChapters }),
   loaded: true, connected: true, isEditor: false, canEdit: false,
   saving: false, error: '', message: '', updateContent: async () => false,
 };

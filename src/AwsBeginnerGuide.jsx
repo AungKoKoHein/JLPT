@@ -1,6 +1,9 @@
-import { AwsLocalized } from './AwsLanguage.jsx';
+import { AwsLocalized, useAwsLanguage } from './AwsLanguage.jsx';
 import React from 'react';
 import { awsBeginnerLessons, awsFoundationTopics, awsBeginnerSources } from './awsBeginnerLessons.js';
+import { awsPlainLessons } from './awsPlainLessons.js';
+import { awsPlainEnglishLessons } from './awsPlainEnglishLessons.js';
+import { awsPlainEnglishTerms, awsPlainEnglishFoundations } from './awsPlainEnglishTerms.js';
 
 const partGuides = {
   'Part 1': 'ပထမဆုံး cloud နှင့် app တစ်ခု၏ အလုပ်လုပ်ပုံကို လေ့လာပါ။ ထို့နောက် လူနှင့် program ကို ခွင့်ပြုချက်ပေးခြင်း၊ network ခွဲခြင်း၊ data ကာကွယ်ခြင်းကို Chapter 1 မှ 9 အထိ အစဉ်လိုက် သင်ယူပါ။',
@@ -10,14 +13,22 @@ const partGuides = {
 };
 
 export default function AwsBeginnerGuide({ chapter, part, chapters, onOpenChapter, canOpenChapter }) {
-  const guide = awsBeginnerLessons[chapter.id];
+  const { language } = useAwsLanguage();
+  const original = awsBeginnerLessons[chapter.id];
+  const lesson = language === 'my' ? awsPlainLessons[chapter.id] : language === 'en' ? awsPlainEnglishLessons[chapter.id] : null;
+  const guide = lesson && original ? {
+    ...original, goal: lesson[0], steps: [lesson[1], lesson[2]],
+    question: lesson[3], answer: lesson[4],
+    terms: original.terms.map(([term, explanation]) => [term, language === 'en' ? awsPlainEnglishTerms[term] ?? explanation : explanation]),
+  } : original;
+  const foundationTopics = language === 'en' ? awsPlainEnglishFoundations : awsFoundationTopics;
   if (!guide) return null;
   return <AwsLocalized><section className="aws-beginner-guide" lang="my" aria-labelledby={`aws-beginner-${chapter.id}`}>
     <header><span className="aws-kicker">BEGINNER GUIDE</span><h3 id={`aws-beginner-${chapter.id}`}>အစမှ စတင်လေ့လာမည့်သူများအတွက်</h3><p>{partGuides[part]}</p></header>
     <details className="aws-foundation-guide" open={chapter.id === 1}>
       <summary>Cloud ကို မသိသေးလျှင် ဒီနေရာမှ စပါ</summary>
       <p>ဤအခြေခံရှင်းလင်းချက်များကို အရင်ဖတ်ပြီး စာရွက်ပေါ်တွင် app ပုံဆွဲကြည့်ပါ။ AWS account ဖွင့်ခြင်း သို့မဟုတ် resource တည်ဆောက်ခြင်း မလိုဘဲ လေ့လာနိုင်ပါသည်။</p>
-      <dl>{awsFoundationTopics.map(([term, explanation]) => <React.Fragment key={term}><dt>{term}</dt><dd>{explanation}</dd></React.Fragment>)}</dl>
+      <dl>{foundationTopics.map(([term, explanation]) => <React.Fragment key={term}><dt>{term}</dt><dd>{explanation}</dd></React.Fragment>)}</dl>
       <p>ဥပမာဆိုင်တစ်ခုတည်းကို အခြေခံ၍ လေ့လာပါမည်။ Part 1 တွင် ဆိုင်ကို ကာကွယ်မည်၊ Part 2 တွင် ပျက်လျှင် ဆက်အလုပ်လုပ်နိုင်အောင် လုပ်မည်၊ Part 3 တွင် မြန်အောင်လုပ်မည်၊ Part 4 တွင် လိုအပ်ချက်မပျက်ဘဲ စရိတ်ကို ပြင်ဆင်မည်။</p>
       <ul className="aws-beginner-sources">{awsBeginnerSources.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.title} · AWS</a></li>)}</ul>
     </details>
